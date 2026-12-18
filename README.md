@@ -35,7 +35,9 @@ Nguồn: [`metrics.json`](<G7 Result/GDS_3/runs/wokwi/final/metrics.json>), côn
 | 2 · Lõi | Khung test của thầy trên `apb_uart`: 20 test P, 10 test D của nhóm, 108 test H mã hoá, mỗi bộ 3 seed | 60/60, 90/90, 324/324; statement 99,03 %, branch 98,70 %, FSM 100 % |
 | 3 · Hệ thống | Chỉ qua chân Tiny Tapeout: SPI → APB → UART ([`tb_tt_um_hust_apb_uart.v`](sim/tb/tb_tt_um_hust_apb_uart.v), [cocotb](tt/test/test.py)) | 56/56 trên RTL; 168/168 trên netlist GDS #3 kèm SDF 3 corner; cocotb 2/2 trên RTL và netlist |
 
-Mutation test: 8 lỗi cài cố ý vào bản sao RTL đều làm ít nhất một test FAIL. Thử trên phần cứng (DE2-115 + ESP32-S3, 168 cấu hình UART + 15 bài chức năng): 183/183 PASS, trình bày trong slide nộp kèm.
+Mutation test: 8 lỗi cài cố ý vào bản sao RTL đều làm ít nhất một test FAIL.
+
+**Kiểm thử phần cứng trên DE2-115 và ESP32-S3.** Hai lượt liên tiếp đều đạt **183/183 PASS** mỗi lượt, gồm 168 cấu hình UART (2 400–115 200 baud) và 15 bài chức năng. FPGA chạy ở 25 MHz, SPI ở 500 kHz. [Cấu hình và firmware ESP-IDF](fpga/esp32s3_validation/README.md) · [Log lượt 1](fpga/esp32s3_validation/hardware.txt#L321-L322) · [Log lượt 2](fpga/esp32s3_validation/hardware.txt#L572-L573)
 
 ### So với thị trường
 
@@ -103,6 +105,7 @@ Giải thích từng khối, bản đồ thanh ghi, bảng BAUD ở 25 MHz, FSM 
 | [`rtl/`](rtl/) | RTL có thể tổng hợp của lõi UART, cầu SPI và Tiny Tapeout wrapper |
 | [`scripts/`](scripts/) | `run_all.sh`: chạy lại G2–G8, test cocotb của Tiny Tapeout và FPGA trên Linux bằng một lệnh, `env.sh`: đường dẫn công cụ |
 | [`fpga/de2_115/`](fpga/de2_115/) | Chạy `tt_um_hust_apb_uart` trên kit DE2-115 (Cyclone IV E): top cho kit, project Quartus, testbench cả top, [hướng dẫn nạp và demo](fpga/de2_115/README.md) |
+| [`fpga/esp32s3_validation/`](fpga/esp32s3_validation/) | Kiểm thử `fpga_top` cấu hình B bằng ESP32-S3, gồm sơ đồ đấu nối, firmware ESP-IDF và log phần cứng |
 | [`formal/`](formal/) | Cấu hình EQY: RTL ≡ netlist wrapper (G6), RTL hiện tại ≡ RTL của GDS #3 (G7) |
 | [`tt/`](tt/) | Repo Tiny Tapeout G7 đã dùng ra GDS #3: `info.yaml`, datasheet, test cocotb (RTL và gate-level), workflow |
 | [`docs/`](docs/) | [Hướng dẫn đọc code](docs/HUONG_DAN_DOC_CODE.md): từng khối, bản đồ thanh ghi, bảng BAUD ở 25 MHz, FSM TX/RX, khung SPI |
