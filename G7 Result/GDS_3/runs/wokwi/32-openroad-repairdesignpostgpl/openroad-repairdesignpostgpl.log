@@ -1,0 +1,167 @@
+Reading timing models for corner max_tt_025C_1v80…
+Reading timing library for the 'max_tt_025C_1v80' corner at '/home/runner/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…
+Reading timing models for corner min_ss_100C_1v60…
+Reading timing library for the 'min_ss_100C_1v60' corner at '/home/runner/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib'…
+Reading timing models for corner nom_tt_025C_1v80…
+Reading timing library for the 'nom_tt_025C_1v80' corner at '/home/runner/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…
+[WARNING STA-1140] /home/runner/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib line 1, library sky130_fd_sc_hd__tt_025C_1v80 already exists.
+Reading timing models for corner max_ff_n40C_1v95…
+Reading timing library for the 'max_ff_n40C_1v95' corner at '/home/runner/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib'…
+Reading timing models for corner nom_ff_n40C_1v95…
+Reading timing library for the 'nom_ff_n40C_1v95' corner at '/home/runner/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib'…
+[WARNING STA-1140] /home/runner/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib line 1, library sky130_fd_sc_hd__ff_n40C_1v95 already exists.
+Reading timing models for corner max_ss_100C_1v60…
+Reading timing library for the 'max_ss_100C_1v60' corner at '/home/runner/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib'…
+[WARNING STA-1140] /home/runner/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib line 1, library sky130_fd_sc_hd__ss_100C_1v60 already exists.
+Reading timing models for corner min_tt_025C_1v80…
+Reading timing library for the 'min_tt_025C_1v80' corner at '/home/runner/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…
+[WARNING STA-1140] /home/runner/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib line 1, library sky130_fd_sc_hd__tt_025C_1v80 already exists.
+Reading timing models for corner nom_ss_100C_1v60…
+Reading timing library for the 'nom_ss_100C_1v60' corner at '/home/runner/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib'…
+[WARNING STA-1140] /home/runner/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib line 1, library sky130_fd_sc_hd__ss_100C_1v60 already exists.
+Reading timing models for corner min_ff_n40C_1v95…
+Reading timing library for the 'min_ff_n40C_1v95' corner at '/home/runner/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib'…
+[WARNING STA-1140] /home/runner/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib line 1, library sky130_fd_sc_hd__ff_n40C_1v95 already exists.
+Reading OpenROAD database at '/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/runs/wokwi/28-openroad-globalplacement/tt_um_hust_apb_uart.odb'…
+Reading design constraints file at '/nix/store/8y4m6wgn5kqlbig1qwnwbxijqqp0jwib-python3-3.13.9-env/lib/python3.13/site-packages/librelane/scripts/base.sdc'…
+[INFO] Using clock clk…
+[INFO] Setting output delay to: 8.0
+[INFO] Setting input delay to: 8.0
+[INFO] Setting load to: 0.033442
+[INFO] Setting clock uncertainty to: 0.25
+[INFO] Setting clock transition to: 0.1499999999999999944488848768742172978818416595458984375
+[INFO] Setting timing derate to: 5.0%
+[INFO RSZ-0027] Inserted 6 sky130_fd_sc_hd__clkdlybuf4s25_1 input buffers.
++ repair_design -verbose -max_wire_length 0.0 -slew_margin 20.0 -cap_margin 20.0
+Iteration |   Area    | Resized | Buffers | Nets repaired | Remaining
+---------------------------------------------------------------------
+        0 |     +0.0% |       0 |       0 |             0 |       870
+       10 |     +0.0% |       0 |       0 |             0 |       860
+       20 |     +0.0% |       0 |       0 |             0 |       850
+       30 |     +0.0% |       0 |       0 |             0 |       840
+       40 |     +0.1% |       0 |       1 |             1 |       830
+       50 |     +0.1% |       0 |       1 |             1 |       820
+       60 |     +0.1% |       0 |       1 |             1 |       810
+       70 |     +0.1% |       0 |       1 |             1 |       800
+       80 |     +0.3% |       0 |       3 |             2 |       790
+       90 |     +0.3% |       0 |       3 |             2 |       780
+      100 |     +0.4% |       0 |       4 |             3 |       770
+      110 |     +0.4% |       0 |       4 |             3 |       760
+      120 |     +0.5% |       0 |       5 |             4 |       750
+      130 |     +0.5% |       0 |       5 |             4 |       740
+      140 |     +0.5% |       0 |       5 |             4 |       730
+      150 |     +0.5% |       0 |       5 |             4 |       720
+      160 |     +0.5% |       0 |       5 |             4 |       710
+      170 |     +0.5% |       0 |       5 |             4 |       700
+      180 |     +0.5% |       0 |       5 |             4 |       690
+      190 |     +0.5% |       0 |       6 |             5 |       680
+      200 |     +0.5% |       0 |       6 |             5 |       670
+      210 |     +0.7% |       0 |       8 |             6 |       660
+      220 |     +0.8% |       0 |       9 |             7 |       650
+      230 |     +1.4% |       0 |      15 |             9 |       640
+      240 |     +1.4% |       0 |      15 |             9 |       630
+      250 |     +1.4% |       0 |      15 |             9 |       620
+      260 |     +1.4% |       0 |      15 |             9 |       610
+      270 |     +1.6% |       0 |      18 |            10 |       600
+      280 |     +1.6% |       0 |      18 |            10 |       590
+      290 |     +1.6% |       0 |      18 |            10 |       580
+      300 |     +1.8% |       0 |      20 |            11 |       570
+      310 |     +1.8% |       0 |      20 |            11 |       560
+      320 |     +2.0% |       0 |      22 |            12 |       550
+      330 |     +2.0% |       0 |      22 |            12 |       540
+      340 |     +2.0% |       0 |      22 |            12 |       530
+      350 |     +2.0% |       0 |      23 |            13 |       520
+      360 |     +2.0% |       0 |      23 |            13 |       510
+      370 |     +2.0% |       0 |      23 |            13 |       500
+      380 |     +2.0% |       0 |      23 |            13 |       490
+      390 |     +2.0% |       0 |      23 |            13 |       480
+      400 |     +2.0% |       0 |      23 |            13 |       470
+      410 |     +2.0% |       0 |      23 |            13 |       460
+      420 |     +2.0% |       0 |      23 |            13 |       450
+      430 |     +2.0% |       0 |      23 |            13 |       440
+      440 |     +2.0% |       0 |      23 |            13 |       430
+      450 |     +2.0% |       0 |      23 |            13 |       420
+      460 |     +2.0% |       0 |      23 |            13 |       410
+      470 |     +2.0% |       0 |      23 |            13 |       400
+      480 |     +2.2% |       0 |      26 |            15 |       390
+      490 |     +2.2% |       0 |      26 |            15 |       380
+      500 |     +2.2% |       0 |      26 |            15 |       370
+      510 |     +2.2% |       0 |      26 |            15 |       360
+      520 |     +2.2% |       0 |      26 |            15 |       350
+      530 |     +2.2% |       0 |      26 |            15 |       340
+      540 |     +2.2% |       0 |      26 |            15 |       330
+      550 |     +2.2% |       0 |      26 |            15 |       320
+      560 |     +2.2% |       0 |      26 |            15 |       310
+      570 |     +2.2% |       0 |      26 |            15 |       300
+      580 |     +2.2% |       0 |      26 |            15 |       290
+      590 |     +2.6% |       2 |      31 |            19 |       280
+      600 |     +2.6% |       2 |      31 |            19 |       270
+      610 |     +2.6% |       2 |      31 |            19 |       260
+      620 |     +2.6% |       2 |      31 |            19 |       250
+      630 |     +2.7% |       2 |      32 |            20 |       240
+      640 |     +2.7% |       2 |      32 |            20 |       230
+      650 |     +2.8% |       2 |      33 |            21 |       220
+      660 |     +2.8% |       2 |      33 |            21 |       210
+      670 |     +2.8% |       2 |      33 |            21 |       200
+      680 |     +2.8% |       2 |      33 |            21 |       190
+      690 |     +2.8% |       2 |      33 |            21 |       180
+      700 |     +2.8% |       2 |      33 |            21 |       170
+      710 |     +2.8% |       2 |      33 |            21 |       160
+      720 |     +2.8% |       2 |      33 |            21 |       150
+      730 |     +2.8% |       2 |      33 |            21 |       140
+      740 |     +2.8% |       2 |      33 |            21 |       130
+      750 |     +2.8% |       2 |      33 |            21 |       120
+      760 |     +2.8% |       2 |      33 |            21 |       110
+      770 |     +2.8% |       2 |      33 |            21 |       100
+      780 |     +2.8% |       2 |      33 |            21 |        90
+      790 |     +2.8% |       2 |      33 |            21 |        80
+      800 |     +2.8% |       2 |      33 |            21 |        70
+      810 |     +2.8% |       2 |      33 |            21 |        60
+      820 |     +6.3% |       2 |      76 |            22 |        50
+      830 |     +6.3% |       2 |      76 |            22 |        40
+      840 |     +6.3% |       2 |      76 |            22 |        30
+      850 |     +6.3% |       2 |      76 |            22 |        20
+      860 |     +6.3% |       2 |      76 |            22 |        10
+      870 |     +6.3% |       2 |      76 |            22 |         0
+    final |     +6.3% |       2 |      76 |            22 |         0
+---------------------------------------------------------------------
+[INFO RSZ-0034] Found 9 slew violations.
+[INFO RSZ-0035] Found 17 fanout violations.
+[INFO RSZ-0039] Resized 2 instances.
+[INFO RSZ-0038] Inserted 76 buffers in 22 nets.
+[INFO RSZ-0042] Inserted 17 tie sky130_fd_sc_hd__conb_1 instances.
+[WARNING RSZ-0020] found 2 floating nets.
+ VGND
+ VPWR
++ detailed_placement -max_displacement  500 100 
+Placement Analysis
+---------------------------------
+total displacement       3466.7 u
+average displacement        2.9 u
+max displacement           21.3 u
+original HPWL           16411.1 u
+legalized HPWL          20222.4 u
+delta HPWL                   23 %
+
+[INFO DPL-0020] Mirrored 321 instances
+[INFO DPL-0021] HPWL before           20222.4 u
+[INFO DPL-0022] HPWL after            19607.0 u
+[INFO DPL-0023] HPWL delta               -3.0 %
+Setting global connections for newly added cells…
+[INFO] Setting global connections...
+[INFO ODB-0403] 396 connections made, 0 conflicts skipped.
+Updating metrics…
+Cell type report:                       Count       Area
+  Fill cell                                78     292.78
+  Tap cell                                225     281.52
+  Buffer                                    7      35.03
+  Timing Repair Buffer                     82     736.96
+  Inverter                                 26      97.59
+  Sequential cell                         202    5307.59
+  Multi-Input combinational cell          593    5615.39
+  Total                                  1213   12366.86
+Writing OpenROAD database to '/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/runs/wokwi/32-openroad-repairdesignpostgpl/tt_um_hust_apb_uart.odb'…
+Writing netlist to '/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/runs/wokwi/32-openroad-repairdesignpostgpl/tt_um_hust_apb_uart.nl.v'…
+Writing powered netlist to '/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/runs/wokwi/32-openroad-repairdesignpostgpl/tt_um_hust_apb_uart.pnl.v'…
+Writing layout to '/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/runs/wokwi/32-openroad-repairdesignpostgpl/tt_um_hust_apb_uart.def'…
+Writing timing constraints to '/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/runs/wokwi/32-openroad-repairdesignpostgpl/tt_um_hust_apb_uart.sdc'…

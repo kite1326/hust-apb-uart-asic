@@ -1,0 +1,15 @@
+read_verilog rtl/apb_regs.v
+read_verilog rtl/apb_slave.v
+read_verilog rtl/apb_uart.v
+read_verilog rtl/baud_gen.v
+read_verilog rtl/rx_controller.v
+read_verilog rtl/rx_datapath.v
+read_verilog rtl/spi2apb.v
+read_verilog rtl/tt_um_hust_apb_uart.v
+read_verilog rtl/tx_controller.v
+read_verilog rtl/tx_datapath.v
+read_verilog rtl/uart_rx.v
+read_verilog rtl/uart_tx.v
+synth -top apb_uart
+check -assert
+write_verilog -noattr build/sim/netlist/apb_uart_netlist.v

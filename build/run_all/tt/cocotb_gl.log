@@ -1,0 +1,30 @@
+rm -f results.xml
+"make" -f Makefile results.xml
+make[1]: Entering directory '/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/cocotb_gl'
+mkdir -p sim_build/gl
+/home/tuan-kiet/eda-tools/oss-cad-suite/bin/iverilog -o sim_build/gl/sim.vvp -s tb -g2012 -DGL_TEST -DFUNCTIONAL -DUSE_POWER_PINS -DSIM -DUNIT_DELAY=#1 -I/home/tuan-kiet/Downloads/tks_final/rtl -f sim_build/gl/cmds.f  /home/tuan-kiet/.ciel/sky130A/libs.ref/sky130_fd_sc_hd/verilog/primitives.v /home/tuan-kiet/.ciel/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v /home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/cocotb_gl/gate_level_netlist.v /home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/cocotb_gl/tb.v
+rm -f results.xml
+COCOTB_TEST_MODULES=test COCOTB_TESTCASE= COCOTB_TEST_FILTER= COCOTB_TOPLEVEL=tb TOPLEVEL_LANG=verilog \
+         /home/tuan-kiet/eda-tools/oss-cad-suite/bin/vvp -M /home/tuan-kiet/eda-tools/oss-cad-suite/lib/python3.11/site-packages/cocotb-2.1.0.dev0+41564633-py3.11-linux-x64.egg/cocotb/libs -m libcocotbvpi_icarus   sim_build/gl/sim.vvp -fst   
+     -.--ns INFO     gpi                                ../gpi/GpiCommon.cpp:216  in gpi_load_users                  Running entry func 'initialize' from loaded library '/home/tuan-kiet/eda-tools/oss-cad-suite/lib/python3.11/site-packages/cocotb-2.1.0.dev0+41564633-py3.11-linux-x64.egg/cocotb/libs/libcocotb.so'
+     -.--ns INFO     gpi                                ..mbed/gpi_embed.cpp:96   in initialize                      Using Python 3.11.6 interpreter at /home/tuan-kiet/eda-tools/oss-cad-suite/bin/tabbypy3
+     0.00ns INFO     cocotb                             Running on Icarus Verilog version 14.0 (devel)
+     0.00ns INFO     cocotb                             Seeding Python random module with 1797438938
+     0.00ns INFO     cocotb                             Initialized cocotb v2.1.0.dev0+41564633 from /home/tuan-kiet/eda-tools/oss-cad-suite/lib/python3.11/site-packages/cocotb-2.1.0.dev0+41564633-py3.11-linux-x64.egg/cocotb
+     0.00ns INFO     cocotb                             Running tests
+     0.00ns INFO     cocotb.regression                  running test.reset_idle (1/2)
+   761.00ns INFO     cocotb.tb                          APB-UART reset/idle test PASS
+   761.00ns INFO     cocotb.regression                  test.reset_idle passed
+   761.00ns INFO     cocotb.regression                  running test.spi_apb_uart_flow (2/2)
+994108.00ns INFO     cocotb.tb                          SPI -> APB -> UART flow test PASS
+994108.00ns INFO     cocotb.regression                  test.spi_apb_uart_flow passed
+994108.00ns INFO     cocotb.regression                  **************************************************************************************
+                                                        ** TEST                          STATUS  SIM TIME (ns)  REAL TIME (s)  RATIO (ns/s) **
+                                                        **************************************************************************************
+                                                        ** test.reset_idle                PASS         761.00           0.02      42871.45  **
+                                                        ** test.spi_apb_uart_flow         PASS      993347.00           2.03     489076.92  **
+                                                        **************************************************************************************
+                                                        ** TESTS=2 PASS=2 FAIL=0 SKIP=0             994108.00           2.05     484310.76  **
+                                                        **************************************************************************************
+FST info: dumpfile tb.fst opened for output.
+make[1]: Leaving directory '/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/cocotb_gl'

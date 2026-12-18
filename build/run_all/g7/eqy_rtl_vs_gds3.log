@@ -1,0 +1,607 @@
+EQY 22:40:21 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] read_gold: starting process "yosys -ql /home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3/gold.log /home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3/gold.ys"
+EQY 22:40:21 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] read_gold: finished (returncode=0)
+EQY 22:40:21 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] read_gate: starting process "yosys -ql /home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3/gate.log /home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3/gate.ys"
+EQY 22:40:21 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] read_gate: finished (returncode=0)
+EQY 22:40:21 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] combine: starting process "yosys -ql /home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3/combine.log /home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3/combine.ys"
+EQY 22:40:22 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] combine: finished (returncode=0)
+EQY 22:40:22 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] partition: starting process "cd /home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3; yosys -ql partition.log partition.ys"
+EQY 22:40:22 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] partition: finished (returncode=0)
+EQY 22:40:22 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: starting process "make -j16 -C /home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3 -f strategies.mk"
+EQY 22:40:22 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: make: Entering directory '/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3'
+EQY 22:40:22 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.baud_reload'..
+EQY 22:40:22 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.baud_write'..
+EQY 22:40:22 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.cfg'..
+EQY 22:40:22 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.ctrl_write'..
+EQY 22:40:22 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.div_frac'..
+EQY 22:40:22 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.div_int'..
+EQY 22:40:22 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.frame_err'..
+EQY 22:40:22 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.ier'..
+EQY 22:40:22 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.irq'..
+EQY 22:40:22 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.overrun'..
+EQY 22:40:22 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.parity_err'..
+EQY 22:40:22 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.reg_rdata.0'..
+EQY 22:40:22 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.reg_rdata.16'..
+EQY 22:40:22 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.reg_rdata.17'..
+EQY 22:40:22 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.reg_rdata.18'..
+EQY 22:40:22 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.reg_rdata.19'..
+EQY 22:40:22 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.reg_rdata.16' using strategy 'sby'
+EQY 22:40:22 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.reg_rdata.20'..
+EQY 22:40:22 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.reg_rdata.18' using strategy 'sby'
+EQY 22:40:22 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.reg_rdata.21'..
+EQY 22:40:22 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.reg_rdata.17' using strategy 'sby'
+EQY 22:40:22 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.reg_rdata.22'..
+EQY 22:40:22 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.reg_rdata.19' using strategy 'sby'
+EQY 22:40:22 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.reg_rdata.23'..
+EQY 22:40:22 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.ctrl_write' using strategy 'sby'
+EQY 22:40:22 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.reg_rdata.24'..
+EQY 22:40:22 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.baud_reload' using strategy 'sby'
+EQY 22:40:22 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.baud_write' using strategy 'sby'
+EQY 22:40:22 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.reg_rdata.25'..
+EQY 22:40:22 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.reg_rdata.26'..
+EQY 22:40:22 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.irq' using strategy 'sby'
+EQY 22:40:22 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.reg_rdata.27'..
+EQY 22:40:22 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.overrun' using strategy 'sby'
+EQY 22:40:22 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.reg_rdata.28'..
+EQY 22:40:22 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.frame_err' using strategy 'sby'
+EQY 22:40:22 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.parity_err' using strategy 'sby'
+EQY 22:40:22 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.reg_rdata.29'..
+EQY 22:40:22 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.reg_rdata.30'..
+EQY 22:40:22 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.div_frac' using strategy 'sby'
+EQY 22:40:22 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.reg_rdata.31'..
+EQY 22:40:22 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.ier' using strategy 'sby'
+EQY 22:40:22 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.rts_n'..
+EQY 22:40:22 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.cfg' using strategy 'sby'
+EQY 22:40:22 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.rts_reset_hold'..
+EQY 22:40:22 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.reg_rdata.0' using strategy 'sby'
+EQY 22:40:22 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.rx_done'..
+EQY 22:40:22 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.div_int' using strategy 'sby'
+EQY 22:40:22 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.rxdata_read'..
+EQY 22:40:23 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.reg_rdata.20' using strategy 'sby'
+EQY 22:40:23 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.rxdata_reg'..
+EQY 22:40:23 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.reg_rdata.21' using strategy 'sby'
+EQY 22:40:23 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.reg_rdata.23' using strategy 'sby'
+EQY 22:40:23 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.soft_rst'..
+EQY 22:40:23 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.reg_rdata.25' using strategy 'sby'
+EQY 22:40:23 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.start_tx'..
+EQY 22:40:23 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.reg_rdata.22' using strategy 'sby'
+EQY 22:40:23 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.tx_data'..
+EQY 22:40:23 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.access'..
+EQY 22:40:23 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.reg_rdata.26' using strategy 'sby'
+EQY 22:40:23 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.baud_int_next.10'..
+EQY 22:40:23 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.reg_rdata.27' using strategy 'sby'
+EQY 22:40:23 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.baud_int_next'..
+EQY 22:40:23 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.reg_rdata.29' using strategy 'sby'
+EQY 22:40:23 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.err_e1'..
+EQY 22:40:23 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.reg_rdata.30' using strategy 'sby'
+EQY 22:40:23 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.reg_rdata.24' using strategy 'sby'
+EQY 22:40:23 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.err_e2'..
+EQY 22:40:23 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.err_e3'..
+EQY 22:40:23 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.reg_rdata.28' using strategy 'sby'
+EQY 22:40:23 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.err_e4'..
+EQY 22:40:23 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.reg_rdata.31' using strategy 'sby'
+EQY 22:40:23 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.err_e5'..
+EQY 22:40:23 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.rts_n' using strategy 'sby'
+EQY 22:40:23 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.prdata'..
+EQY 22:40:23 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.rts_reset_hold' using strategy 'sby'
+EQY 22:40:23 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.pready'..
+EQY 22:40:23 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.rxdata_read' using strategy 'sby'
+EQY 22:40:23 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.pslverr'..
+EQY 22:40:23 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.rx_done' using strategy 'sby'
+EQY 22:40:23 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_rd_en'..
+EQY 22:40:23 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.soft_rst' using strategy 'sby'
+EQY 22:40:23 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_sel'..
+EQY 22:40:23 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.access' using strategy 'sby'
+EQY 22:40:23 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wdata.0'..
+EQY 22:40:23 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.start_tx' using strategy 'sby'
+EQY 22:40:23 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wdata.1'..
+EQY 22:40:23 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.err_e3' using strategy 'sby'
+EQY 22:40:23 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wdata.10'..
+EQY 22:40:23 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.err_e1' using strategy 'sby'
+EQY 22:40:23 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wdata.11'..
+EQY 22:40:23 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.baud_int_next' using strategy 'sby'
+EQY 22:40:23 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.baud_int_next.10' using strategy 'sby'
+EQY 22:40:23 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.err_e2' using strategy 'sby'
+EQY 22:40:23 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wdata.12'..
+EQY 22:40:23 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wdata.13'..
+EQY 22:40:23 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wdata.14'..
+EQY 22:40:23 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.err_e4' using strategy 'sby'
+EQY 22:40:23 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wdata.15'..
+EQY 22:40:23 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.rxdata_reg' using strategy 'sby'
+EQY 22:40:23 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wdata.16'..
+EQY 22:40:23 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.tx_data' using strategy 'sby'
+EQY 22:40:23 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wdata.17'..
+EQY 22:40:23 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.err_e5' using strategy 'sby'
+EQY 22:40:23 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wdata.18'..
+EQY 22:40:23 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.pready' using strategy 'sby'
+EQY 22:40:23 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wdata.19'..
+EQY 22:40:23 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.prdata' using strategy 'sby'
+EQY 22:40:23 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wdata.2'..
+EQY 22:40:23 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_rd_en' using strategy 'sby'
+EQY 22:40:23 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wdata.20'..
+EQY 22:40:23 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.pslverr' using strategy 'sby'
+EQY 22:40:23 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wdata.21'..
+EQY 22:40:24 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wdata.0' using strategy 'sby'
+EQY 22:40:24 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wdata.22'..
+EQY 22:40:24 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wdata.11' using strategy 'sby'
+EQY 22:40:24 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wdata.23'..
+EQY 22:40:24 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wdata.14' using strategy 'sby'
+EQY 22:40:24 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wdata.24'..
+EQY 22:40:24 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wdata.1' using strategy 'sby'
+EQY 22:40:24 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wdata.25'..
+EQY 22:40:24 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wdata.12' using strategy 'sby'
+EQY 22:40:24 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wdata.26'..
+EQY 22:40:24 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wdata.10' using strategy 'sby'
+EQY 22:40:24 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wdata.27'..
+EQY 22:40:24 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_sel' using strategy 'sby'
+EQY 22:40:24 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wdata.28'..
+EQY 22:40:24 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wdata.15' using strategy 'sby'
+EQY 22:40:24 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wdata.29'..
+EQY 22:40:24 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wdata.13' using strategy 'sby'
+EQY 22:40:24 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wdata.3'..
+EQY 22:40:24 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wdata.16' using strategy 'sby'
+EQY 22:40:24 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wdata.30'..
+EQY 22:40:24 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wdata.18' using strategy 'sby'
+EQY 22:40:24 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wdata.17' using strategy 'sby'
+EQY 22:40:24 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wdata.31'..
+EQY 22:40:24 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wdata.4'..
+EQY 22:40:24 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wdata.19' using strategy 'sby'
+EQY 22:40:24 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wdata.5'..
+EQY 22:40:24 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wdata.2' using strategy 'sby'
+EQY 22:40:24 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wdata.6'..
+EQY 22:40:24 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wdata.20' using strategy 'sby'
+EQY 22:40:24 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wdata.7'..
+EQY 22:40:24 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wdata.21' using strategy 'sby'
+EQY 22:40:24 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wdata.8'..
+EQY 22:40:24 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wdata.22' using strategy 'sby'
+EQY 22:40:24 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wdata.9'..
+EQY 22:40:24 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wdata.26' using strategy 'sby'
+EQY 22:40:24 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wr_en'..
+EQY 22:40:24 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wdata.24' using strategy 'sby'
+EQY 22:40:24 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wstrb.0'..
+EQY 22:40:24 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wdata.25' using strategy 'sby'
+EQY 22:40:24 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wstrb.1'..
+EQY 22:40:24 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wdata.23' using strategy 'sby'
+EQY 22:40:24 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wstrb.2'..
+EQY 22:40:24 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wdata.29' using strategy 'sby'
+EQY 22:40:24 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wstrb.3'..
+EQY 22:40:24 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wdata.27' using strategy 'sby'
+EQY 22:40:24 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.soft_rst_req'..
+EQY 22:40:24 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wdata.28' using strategy 'sby'
+EQY 22:40:24 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.start_tx_req'..
+EQY 22:40:24 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wdata.3' using strategy 'sby'
+EQY 22:40:24 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_baud_gen.acc'..
+EQY 22:40:24 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wdata.30' using strategy 'sby'
+EQY 22:40:24 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_baud_gen.cnt'..
+EQY 22:40:24 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wdata.31' using strategy 'sby'
+EQY 22:40:24 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_baud_gen.cycles_per_tick'..
+EQY 22:40:24 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wdata.4' using strategy 'sby'
+EQY 22:40:24 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_baud_gen.frac_sum'..
+EQY 22:40:24 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wdata.6' using strategy 'sby'
+EQY 22:40:24 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_baud_gen.tick'..
+EQY 22:40:24 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wdata.5' using strategy 'sby'
+EQY 22:40:24 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_uart_rx.rx_busy'..
+EQY 22:40:24 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wdata.8' using strategy 'sby'
+EQY 22:40:24 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_uart_rx.u_controller.clear_frame'..
+EQY 22:40:24 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wdata.7' using strategy 'sby'
+EQY 22:40:24 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_uart_rx.u_controller.clear_ticks'..
+EQY 22:40:25 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wdata.9' using strategy 'sby'
+EQY 22:40:25 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_uart_rx.u_controller.next_state'..
+EQY 22:40:25 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wr_en' using strategy 'sby'
+EQY 22:40:25 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_uart_rx.u_controller.rx_busy'..
+EQY 22:40:25 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wstrb.0' using strategy 'sby'
+EQY 22:40:25 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_uart_rx.u_controller.sample_data'..
+EQY 22:40:25 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wstrb.2' using strategy 'sby'
+EQY 22:40:25 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_uart_rx.u_controller.sample_parity'..
+EQY 22:40:25 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wstrb.1' using strategy 'sby'
+EQY 22:40:25 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_uart_rx.u_controller.sample_stop'..
+EQY 22:40:25 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wstrb.3' using strategy 'sby'
+EQY 22:40:25 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.soft_rst_req' using strategy 'sby'
+EQY 22:40:25 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_uart_rx.u_controller.state'..
+EQY 22:40:25 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_uart_rx.u_datapath.bit_idx'..
+EQY 22:40:25 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.start_tx_req' using strategy 'sby'
+EQY 22:40:25 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_uart_rx.u_datapath.bit_sample'..
+EQY 22:40:25 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_baud_gen.acc' using strategy 'sby'
+EQY 22:40:25 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_uart_rx.u_datapath.first_stop_done'..
+EQY 22:40:25 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_baud_gen.frac_sum' using strategy 'sby'
+EQY 22:40:25 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_uart_rx.u_datapath.last_data'..
+EQY 22:40:25 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_baud_gen.cycles_per_tick' using strategy 'sby'
+EQY 22:40:25 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_uart_rx.u_datapath.last_index.0'..
+EQY 22:40:25 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_uart_rx.rx_busy' using strategy 'sby'
+EQY 22:40:25 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_uart_rx.u_datapath.last_index.1'..
+EQY 22:40:25 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_baud_gen.tick' using strategy 'sby'
+EQY 22:40:25 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_uart_rx.u_datapath.last_index.2'..
+EQY 22:40:25 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_uart_rx.u_controller.clear_frame' using strategy 'sby'
+EQY 22:40:25 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_uart_rx.u_datapath.last_stop'..
+EQY 22:40:25 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_uart_rx.u_controller.clear_ticks' using strategy 'sby'
+EQY 22:40:25 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_uart_rx.u_datapath.rx_data'..
+EQY 22:40:25 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_baud_gen.cnt' using strategy 'sby'
+EQY 22:40:25 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_uart_rx.u_datapath.rx_frame_err'..
+EQY 22:40:25 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_uart_rx.u_controller.sample_stop' using strategy 'sby'
+EQY 22:40:25 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_uart_rx.u_datapath.rx_low'..
+EQY 22:40:25 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_uart_rx.u_controller.sample_parity' using strategy 'sby'
+EQY 22:40:25 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_uart_rx.u_datapath.rx_parity_err'..
+EQY 22:40:25 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_uart_rx.u_controller.rx_busy' using strategy 'sby'
+EQY 22:40:25 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_uart_rx.u_datapath.rx_previous_tick'..
+EQY 22:40:25 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_uart_rx.u_controller.sample_data' using strategy 'sby'
+EQY 22:40:25 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_uart_rx.u_datapath.rx_sync'..
+EQY 22:40:25 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_uart_rx.u_controller.next_state' using strategy 'sby'
+EQY 22:40:25 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_uart_rx.u_datapath.rx_valid'..
+EQY 22:40:25 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_uart_rx.u_controller.state' using strategy 'sby'
+EQY 22:40:25 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_uart_rx.u_datapath.start_edge'..
+EQY 22:40:25 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_uart_rx.u_datapath.bit_idx' using strategy 'sby'
+EQY 22:40:25 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_uart_rx.u_datapath.start_sample'..
+EQY 22:40:25 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_uart_rx.u_datapath.bit_sample' using strategy 'sby'
+EQY 22:40:25 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_uart_rx.u_datapath.tick_cnt'..
+EQY 22:40:25 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_uart_rx.u_datapath.last_data' using strategy 'sby'
+EQY 22:40:25 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_uart_rx.unused_tx_disable'..
+EQY 22:40:25 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_uart_rx.u_datapath.last_index.0' using strategy 'sby'
+EQY 22:40:25 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_uart_tx.u_controller.advance_data'..
+EQY 22:40:25 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_uart_rx.u_datapath.first_stop_done' using strategy 'sby'
+EQY 22:40:25 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_uart_tx.u_controller.clear_ticks'..
+EQY 22:40:25 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_uart_rx.u_datapath.last_index.1' using strategy 'sby'
+EQY 22:40:25 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_uart_rx.u_datapath.last_index.2' using strategy 'sby'
+EQY 22:40:25 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_uart_tx.u_controller.cts_sync'..
+EQY 22:40:25 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_uart_tx.u_controller.load_data'..
+EQY 22:40:25 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_uart_rx.u_datapath.last_stop' using strategy 'sby'
+EQY 22:40:25 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_uart_tx.u_controller.mark_stop'..
+EQY 22:40:25 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_uart_rx.u_datapath.rx_frame_err' using strategy 'sby'
+EQY 22:40:26 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_uart_tx.u_controller.next_state'..
+EQY 22:40:26 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_uart_rx.u_datapath.rx_data' using strategy 'sby'
+EQY 22:40:26 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_uart_tx.u_controller.next_tx'..
+EQY 22:40:26 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_uart_rx.u_datapath.rx_low' using strategy 'sby'
+EQY 22:40:26 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_uart_tx.u_controller.state'..
+EQY 22:40:26 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_uart_rx.u_datapath.rx_previous_tick' using strategy 'sby'
+EQY 22:40:26 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_uart_tx.u_controller.tx_done'..
+EQY 22:40:26 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_uart_rx.u_datapath.rx_valid' using strategy 'sby'
+EQY 22:40:26 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_uart_tx.u_datapath.bit_done'..
+EQY 22:40:26 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_uart_rx.u_datapath.rx_parity_err' using strategy 'sby'
+EQY 22:40:26 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_uart_tx.u_datapath.bit_idx'..
+EQY 22:40:26 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_uart_rx.u_datapath.rx_sync' using strategy 'sby'
+EQY 22:40:26 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_uart_tx.u_datapath.data_latched'..
+EQY 22:40:26 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_uart_rx.u_datapath.start_edge' using strategy 'sby'
+EQY 22:40:26 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_uart_tx.u_datapath.data_mask'..
+EQY 22:40:26 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_uart_rx.u_datapath.start_sample' using strategy 'sby'
+EQY 22:40:26 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_uart_tx.u_datapath.first_data_bit'..
+EQY 22:40:26 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_uart_rx.unused_tx_disable' using strategy 'sby'
+EQY 22:40:26 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_uart_tx.u_datapath.first_stop_done'..
+EQY 22:40:26 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_uart_tx.u_controller.advance_data' using strategy 'sby'
+EQY 22:40:26 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_uart_tx.u_datapath.last_data'..
+EQY 22:40:26 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_uart_rx.u_datapath.tick_cnt' using strategy 'sby'
+EQY 22:40:26 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_uart_tx.u_controller.load_data' using strategy 'sby'
+EQY 22:40:26 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_uart_tx.u_datapath.last_index.0'..
+EQY 22:40:26 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_uart_tx.u_datapath.last_index.1'..
+EQY 22:40:26 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_uart_tx.u_controller.clear_ticks' using strategy 'sby'
+EQY 22:40:26 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_uart_tx.u_datapath.last_index.2'..
+EQY 22:40:26 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_uart_tx.u_controller.cts_sync' using strategy 'sby'
+EQY 22:40:26 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_uart_tx.u_datapath.last_stop'..
+EQY 22:40:26 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_uart_tx.u_controller.mark_stop' using strategy 'sby'
+EQY 22:40:26 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_uart_tx.u_datapath.next_data_bit'..
+EQY 22:40:26 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_uart_tx.u_controller.next_state' using strategy 'sby'
+EQY 22:40:26 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_uart_tx.u_datapath.parity_bit'..
+EQY 22:40:26 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_uart_tx.u_controller.tx_done' using strategy 'sby'
+EQY 22:40:26 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_uart_tx.u_datapath.tick_cnt'..
+EQY 22:40:26 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_uart_tx.u_controller.next_tx' using strategy 'sby'
+EQY 22:40:26 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_uart_tx.u_datapath.tx'..
+EQY 22:40:26 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_uart_tx.u_controller.state' using strategy 'sby'
+EQY 22:40:26 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_apb_uart.u_uart_tx.unused_rx_disable'..
+EQY 22:40:26 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_uart_tx.u_datapath.bit_done' using strategy 'sby'
+EQY 22:40:26 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_spi2apb.apb_error'..
+EQY 22:40:26 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_uart_tx.u_datapath.first_data_bit' using strategy 'sby'
+EQY 22:40:26 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_spi2apb.apb_state'..
+EQY 22:40:26 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_uart_tx.u_datapath.data_mask' using strategy 'sby'
+EQY 22:40:26 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_uart_tx.u_datapath.bit_idx' using strategy 'sby'
+EQY 22:40:26 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_spi2apb.bit_count'..
+EQY 22:40:26 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_spi2apb.cmd_byte.0'..
+EQY 22:40:26 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_uart_tx.u_datapath.first_stop_done' using strategy 'sby'
+EQY 22:40:26 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_spi2apb.cmd_byte.1'..
+EQY 22:40:26 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_uart_tx.u_datapath.last_index.2' using strategy 'sby'
+EQY 22:40:26 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_uart_tx.u_datapath.last_index.1' using strategy 'sby'
+EQY 22:40:26 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_spi2apb.cmd_byte.2'..
+EQY 22:40:26 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_spi2apb.cmd_byte.3'..
+EQY 22:40:26 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_uart_tx.u_datapath.data_latched' using strategy 'sby'
+EQY 22:40:26 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_spi2apb.cmd_byte.4'..
+EQY 22:40:26 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_uart_tx.u_datapath.last_data' using strategy 'sby'
+EQY 22:40:26 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_spi2apb.cmd_byte.5'..
+EQY 22:40:26 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_uart_tx.u_datapath.last_index.0' using strategy 'sby'
+EQY 22:40:26 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_spi2apb.cmd_byte.6'..
+EQY 22:40:26 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_uart_tx.u_datapath.last_stop' using strategy 'sby'
+EQY 22:40:26 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_spi2apb.cmd_byte.7'..
+EQY 22:40:26 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_uart_tx.u_datapath.next_data_bit' using strategy 'sby'
+EQY 22:40:26 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_spi2apb.cmd_err'..
+EQY 22:40:27 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_uart_tx.u_datapath.parity_bit' using strategy 'sby'
+EQY 22:40:27 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_spi2apb.cmd_prefix'..
+EQY 22:40:27 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_uart_tx.unused_rx_disable' using strategy 'sby'
+EQY 22:40:27 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_spi2apb.cs_n_sync'..
+EQY 22:40:27 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_uart_tx.u_datapath.tx' using strategy 'sby'
+EQY 22:40:27 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_spi2apb.frame_addr'..
+EQY 22:40:27 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_spi2apb.cmd_byte.0' using strategy 'sby'
+EQY 22:40:27 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_spi2apb.frame_write'..
+EQY 22:40:27 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_uart_tx.u_datapath.tick_cnt' using strategy 'sby'
+EQY 22:40:27 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_spi2apb.miso_bit'..
+EQY 22:40:27 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_spi2apb.apb_error' using strategy 'sby'
+EQY 22:40:27 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_spi2apb.mosi_sync'..
+EQY 22:40:27 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_spi2apb.apb_state' using strategy 'sby'
+EQY 22:40:27 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_spi2apb.cmd_byte.2' using strategy 'sby'
+EQY 22:40:27 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_spi2apb.paddr'..
+EQY 22:40:27 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_spi2apb.penable'..
+EQY 22:40:27 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_spi2apb.bit_count' using strategy 'sby'
+EQY 22:40:27 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_spi2apb.cmd_byte.3' using strategy 'sby'
+EQY 22:40:27 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_spi2apb.psel'..
+EQY 22:40:27 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_spi2apb.pstrb'..
+EQY 22:40:27 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_spi2apb.cmd_byte.1' using strategy 'sby'
+EQY 22:40:27 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_spi2apb.pwdata'..
+EQY 22:40:27 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_spi2apb.cmd_byte.6' using strategy 'sby'
+EQY 22:40:27 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_spi2apb.pwrite'..
+EQY 22:40:27 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_spi2apb.cmd_byte.4' using strategy 'sby'
+EQY 22:40:27 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_spi2apb.read_data'..
+EQY 22:40:27 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_spi2apb.cmd_byte.5' using strategy 'sby'
+EQY 22:40:27 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_spi2apb.read_request'..
+EQY 22:40:27 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_spi2apb.cmd_byte.7' using strategy 'sby'
+EQY 22:40:27 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_spi2apb.sclk_fall'..
+EQY 22:40:27 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_spi2apb.cmd_err' using strategy 'sby'
+EQY 22:40:27 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_spi2apb.sclk_prev'..
+EQY 22:40:27 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_spi2apb.cs_n_sync' using strategy 'sby'
+EQY 22:40:27 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_spi2apb.sclk_rise'..
+EQY 22:40:27 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_spi2apb.cmd_prefix' using strategy 'sby'
+EQY 22:40:27 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_spi2apb.sclk_sync'..
+EQY 22:40:27 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_spi2apb.frame_write' using strategy 'sby'
+EQY 22:40:27 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_spi2apb.spi_miso'..
+EQY 22:40:27 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_spi2apb.frame_addr' using strategy 'sby'
+EQY 22:40:27 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_spi2apb.write_prefix'..
+EQY 22:40:27 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_spi2apb.penable' using strategy 'sby'
+EQY 22:40:27 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.u_spi2apb.write_request'..
+EQY 22:40:27 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_spi2apb.pstrb' using strategy 'sby'
+EQY 22:40:27 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.uio_oe.0'..
+EQY 22:40:27 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_spi2apb.mosi_sync' using strategy 'sby'
+EQY 22:40:27 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_spi2apb.psel' using strategy 'sby'
+EQY 22:40:27 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.uio_oe.1'..
+EQY 22:40:27 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.uio_oe.2'..
+EQY 22:40:27 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_spi2apb.miso_bit' using strategy 'sby'
+EQY 22:40:27 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.uio_oe.3'..
+EQY 22:40:27 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_spi2apb.sclk_fall' using strategy 'sby'
+EQY 22:40:27 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.uio_oe.4'..
+EQY 22:40:27 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_spi2apb.read_request' using strategy 'sby'
+EQY 22:40:27 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.uio_oe.5'..
+EQY 22:40:27 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_spi2apb.pwrite' using strategy 'sby'
+EQY 22:40:27 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.uio_oe.6'..
+EQY 22:40:27 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_spi2apb.paddr' using strategy 'sby'
+EQY 22:40:27 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.uio_oe.7'..
+EQY 22:40:27 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_spi2apb.sclk_prev' using strategy 'sby'
+EQY 22:40:27 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.uio_out.0'..
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_spi2apb.sclk_rise' using strategy 'sby'
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.uio_out.1'..
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_spi2apb.spi_miso' using strategy 'sby'
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.uio_out.2'..
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.uio_oe.0' using strategy 'sby'
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.uio_out.3'..
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_spi2apb.sclk_sync' using strategy 'sby'
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.uio_out.4'..
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.uio_oe.2' using strategy 'sby'
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.uio_out.5'..
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_spi2apb.pwdata' using strategy 'sby'
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.uio_out.6'..
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_spi2apb.write_request' using strategy 'sby'
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.uio_out.7'..
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.uio_oe.1' using strategy 'sby'
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Running strategy 'sby' on 'tt_um_hust_apb_uart.uo_out.7'..
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.uio_oe.3' using strategy 'sby'
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.uio_oe.5' using strategy 'sby'
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.uio_oe.4' using strategy 'sby'
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.uio_oe.6' using strategy 'sby'
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.uio_oe.7' using strategy 'sby'
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.uio_out.0' using strategy 'sby'
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_spi2apb.read_data' using strategy 'sby'
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.uio_out.1' using strategy 'sby'
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_spi2apb.write_prefix' using strategy 'sby'
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.uio_out.7' using strategy 'sby'
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.uio_out.2' using strategy 'sby'
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.uio_out.5' using strategy 'sby'
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.uio_out.4' using strategy 'sby'
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.uio_out.6' using strategy 'sby'
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.uio_out.3' using strategy 'sby'
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: Proved equivalence of partition 'tt_um_hust_apb_uart.uo_out.7' using strategy 'sby'
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: make -f strategies.mk summary
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: make[1]: Entering directory '/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3'
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: make[1]: Leaving directory '/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3'
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: make: Leaving directory '/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3'
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] run: finished (returncode=0)
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_spi2apb.write_request
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_spi2apb.write_prefix
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_spi2apb.spi_miso
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_spi2apb.sclk_sync
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_spi2apb.sclk_rise
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_spi2apb.sclk_prev
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_spi2apb.sclk_fall
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_spi2apb.read_request
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_spi2apb.read_data
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_spi2apb.pwrite
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_spi2apb.pwdata
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_spi2apb.pstrb
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_spi2apb.psel
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_spi2apb.penable
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_spi2apb.paddr
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_spi2apb.mosi_sync
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_spi2apb.miso_bit
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_spi2apb.frame_write
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_spi2apb.frame_addr
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_spi2apb.cs_n_sync
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_spi2apb.cmd_prefix
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_spi2apb.cmd_err
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_spi2apb.cmd_byte.7
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_spi2apb.cmd_byte.6
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_spi2apb.cmd_byte.5
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_spi2apb.cmd_byte.4
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_spi2apb.cmd_byte.3
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_spi2apb.cmd_byte.2
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_spi2apb.cmd_byte.1
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_spi2apb.cmd_byte.0
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_spi2apb.bit_count
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_spi2apb.apb_state
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_spi2apb.apb_error
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.tx_data
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.start_tx
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.soft_rst
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.rxdata_reg
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.rxdata_read
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.rx_done
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.rts_reset_hold
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.rts_n
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.reg_rdata.31
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.reg_rdata.30
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.reg_rdata.29
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.reg_rdata.28
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.reg_rdata.27
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.reg_rdata.26
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.reg_rdata.25
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.reg_rdata.24
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.reg_rdata.23
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.reg_rdata.22
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.reg_rdata.21
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.reg_rdata.20
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.reg_rdata.19
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.reg_rdata.18
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.reg_rdata.17
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.reg_rdata.16
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.reg_rdata.0
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.parity_err
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.overrun
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.irq
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.ier
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.frame_err
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.div_int
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.div_frac
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.ctrl_write
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.cfg
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.baud_write
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.baud_reload
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.start_tx_req
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.soft_rst_req
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wstrb.3
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wstrb.2
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wstrb.1
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wstrb.0
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wr_en
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wdata.31
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wdata.30
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wdata.29
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wdata.28
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wdata.27
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wdata.26
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wdata.25
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wdata.24
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wdata.23
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wdata.22
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wdata.21
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wdata.20
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wdata.19
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wdata.18
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wdata.17
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wdata.16
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wdata.15
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wdata.14
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wdata.13
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wdata.12
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wdata.11
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wdata.10
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wdata.9
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wdata.8
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wdata.7
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wdata.6
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wdata.5
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wdata.4
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wdata.3
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wdata.2
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wdata.1
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_wdata.0
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_sel
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.reg_rd_en
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.pslverr
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.pready
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.prdata
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.err_e5
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.err_e4
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.err_e3
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.err_e2
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.err_e1
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.baud_int_next.10
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.baud_int_next
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_apb_slave.access
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.uo_out.7
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.uio_out.7
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.uio_out.6
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.uio_out.5
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.uio_out.4
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.uio_out.3
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.uio_out.2
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.uio_out.1
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.uio_out.0
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.uio_oe.7
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.uio_oe.6
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.uio_oe.5
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.uio_oe.4
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.uio_oe.3
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.uio_oe.2
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.uio_oe.1
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.uio_oe.0
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_baud_gen.tick
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_baud_gen.frac_sum
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_baud_gen.cycles_per_tick
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_baud_gen.cnt
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_baud_gen.acc
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_uart_rx.unused_tx_disable
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_uart_rx.rx_busy
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_uart_tx.unused_rx_disable
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_uart_tx.u_controller.tx_done
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_uart_tx.u_controller.state
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_uart_tx.u_controller.next_tx
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_uart_tx.u_controller.next_state
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_uart_tx.u_controller.mark_stop
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_uart_tx.u_controller.load_data
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_uart_tx.u_controller.cts_sync
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_uart_tx.u_controller.clear_ticks
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_uart_tx.u_controller.advance_data
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_uart_tx.u_datapath.tx
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_uart_tx.u_datapath.tick_cnt
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_uart_tx.u_datapath.parity_bit
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_uart_tx.u_datapath.next_data_bit
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_uart_tx.u_datapath.last_stop
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_uart_tx.u_datapath.last_index.2
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_uart_tx.u_datapath.last_index.1
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_uart_tx.u_datapath.last_index.0
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_uart_tx.u_datapath.last_data
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_uart_tx.u_datapath.first_stop_done
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_uart_tx.u_datapath.first_data_bit
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_uart_tx.u_datapath.data_mask
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_uart_tx.u_datapath.data_latched
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_uart_tx.u_datapath.bit_idx
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_uart_tx.u_datapath.bit_done
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_uart_rx.u_controller.state
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_uart_rx.u_controller.sample_stop
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_uart_rx.u_controller.sample_parity
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_uart_rx.u_controller.sample_data
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_uart_rx.u_controller.rx_busy
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_uart_rx.u_controller.next_state
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_uart_rx.u_controller.clear_ticks
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_uart_rx.u_controller.clear_frame
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_uart_rx.u_datapath.tick_cnt
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_uart_rx.u_datapath.start_sample
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_uart_rx.u_datapath.start_edge
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_uart_rx.u_datapath.rx_valid
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_uart_rx.u_datapath.rx_sync
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_uart_rx.u_datapath.rx_previous_tick
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_uart_rx.u_datapath.rx_parity_err
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_uart_rx.u_datapath.rx_low
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_uart_rx.u_datapath.rx_frame_err
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_uart_rx.u_datapath.rx_data
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_uart_rx.u_datapath.last_stop
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_uart_rx.u_datapath.last_index.2
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_uart_rx.u_datapath.last_index.1
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_uart_rx.u_datapath.last_index.0
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_uart_rx.u_datapath.last_data
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_uart_rx.u_datapath.first_stop_done
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_uart_rx.u_datapath.bit_sample
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_uart_rx.u_datapath.bit_idx
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] Successfully proved designs equivalent
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:07 (7)
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] summary: Elapsed process time [H:MM:SS (secs)]: 0:01:33 (93)
+EQY 22:40:28 [/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/eqy_gds3] DONE (PASS, rc=0)

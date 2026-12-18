@@ -1,0 +1,120 @@
+EQY 17:46:22 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] read_gold: starting process "yosys -ql /home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper/gold.log /home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper/gold.ys"
+EQY 17:46:22 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] read_gold: finished (returncode=0)
+EQY 17:46:22 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] read_gate: starting process "yosys -ql /home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper/gate.log /home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper/gate.ys"
+EQY 17:46:22 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] read_gate: finished (returncode=0)
+EQY 17:46:22 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] combine: starting process "yosys -ql /home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper/combine.log /home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper/combine.ys"
+EQY 17:46:22 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] combine: finished (returncode=0)
+EQY 17:46:22 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] partition: starting process "cd /home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper; yosys -ql partition.log partition.ys"
+EQY 17:46:23 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] partition: finished (returncode=0)
+EQY 17:46:23 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] run: starting process "make -j16 -C /home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper -f strategies.mk"
+EQY 17:46:23 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] run: make: Entering directory '/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper'
+EQY 17:46:23 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] run: Running strategy 'sat' on 'tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.div_frac'..
+EQY 17:46:23 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] run: Running strategy 'sat' on 'tt_um_hust_apb_uart.u_apb_uart.u_uart_rx.u_datapath.rx_sync'..
+EQY 17:46:23 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] run: Running strategy 'sat' on 'tt_um_hust_apb_uart.u_apb_uart.u_uart_tx.u_controller.cts_sync'..
+EQY 17:46:23 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] run: Running strategy 'sat' on 'tt_um_hust_apb_uart.u_spi2apb.bit_count'..
+EQY 17:46:23 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] run: Running strategy 'sat' on 'tt_um_hust_apb_uart.u_spi2apb.cmd_err'..
+EQY 17:46:23 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] run: Running strategy 'sat' on 'tt_um_hust_apb_uart.u_spi2apb.cmd_prefix'..
+EQY 17:46:23 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] run: Running strategy 'sat' on 'tt_um_hust_apb_uart.u_spi2apb.cs_n_sync'..
+EQY 17:46:23 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] run: Running strategy 'sat' on 'tt_um_hust_apb_uart.u_spi2apb.frame_addr'..
+EQY 17:46:23 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] run: Running strategy 'sat' on 'tt_um_hust_apb_uart.u_spi2apb.frame_write'..
+EQY 17:46:23 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] run: Running strategy 'sat' on 'tt_um_hust_apb_uart.u_spi2apb.mosi_sync'..
+EQY 17:46:23 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] run: Running strategy 'sat' on 'tt_um_hust_apb_uart.u_spi2apb.sclk_prev'..
+EQY 17:46:23 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] run: Running strategy 'sat' on 'tt_um_hust_apb_uart.u_spi2apb.sclk_sync'..
+EQY 17:46:23 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] run: Running strategy 'sat' on 'tt_um_hust_apb_uart.uio_oe.0'..
+EQY 17:46:23 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] run: Running strategy 'sat' on 'tt_um_hust_apb_uart.uio_oe.1'..
+EQY 17:46:23 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] run: Running strategy 'sat' on 'tt_um_hust_apb_uart.uio_oe.2'..
+EQY 17:46:23 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] run: Running strategy 'sat' on 'tt_um_hust_apb_uart.uio_oe.3'..
+EQY 17:46:23 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] run: Proved equivalence of partition 'tt_um_hust_apb_uart.uio_oe.1' using strategy 'sat'
+EQY 17:46:23 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] run: Proved equivalence of partition 'tt_um_hust_apb_uart.uio_oe.0' using strategy 'sat'
+EQY 17:46:23 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] run: Proved equivalence of partition 'tt_um_hust_apb_uart.uio_oe.2' using strategy 'sat'
+EQY 17:46:23 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] run: Running strategy 'sat' on 'tt_um_hust_apb_uart.uio_oe.4'..
+EQY 17:46:23 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] run: Running strategy 'sat' on 'tt_um_hust_apb_uart.uio_oe.5'..
+EQY 17:46:23 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] run: Proved equivalence of partition 'tt_um_hust_apb_uart.uio_oe.3' using strategy 'sat'
+EQY 17:46:23 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] run: Running strategy 'sat' on 'tt_um_hust_apb_uart.uio_oe.6'..
+EQY 17:46:23 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] run: Running strategy 'sat' on 'tt_um_hust_apb_uart.uio_oe.7'..
+EQY 17:46:23 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_spi2apb.sclk_prev' using strategy 'sat'
+EQY 17:46:23 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_uart_rx.u_datapath.rx_sync' using strategy 'sat'
+EQY 17:46:23 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] run: Running strategy 'sat' on 'tt_um_hust_apb_uart.uio_out.0'..
+EQY 17:46:23 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_uart_tx.u_controller.cts_sync' using strategy 'sat'
+EQY 17:46:23 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_spi2apb.cs_n_sync' using strategy 'sat'
+EQY 17:46:23 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] run: Running strategy 'sat' on 'tt_um_hust_apb_uart.uio_out.1'..
+EQY 17:46:23 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] run: Running strategy 'sat' on 'tt_um_hust_apb_uart.uio_out.2'..
+EQY 17:46:23 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_spi2apb.mosi_sync' using strategy 'sat'
+EQY 17:46:23 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] run: Running strategy 'sat' on 'tt_um_hust_apb_uart.uio_out.3'..
+EQY 17:46:23 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] run: Running strategy 'sat' on 'tt_um_hust_apb_uart.uio_out.4'..
+EQY 17:46:23 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_spi2apb.sclk_sync' using strategy 'sat'
+EQY 17:46:23 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] run: Running strategy 'sat' on 'tt_um_hust_apb_uart.uio_out.5'..
+EQY 17:46:23 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_spi2apb.cmd_err' using strategy 'sat'
+EQY 17:46:23 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_spi2apb.frame_write' using strategy 'sat'
+EQY 17:46:23 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] run: Running strategy 'sat' on 'tt_um_hust_apb_uart.uio_out.6'..
+EQY 17:46:23 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] run: Running strategy 'sat' on 'tt_um_hust_apb_uart.uio_out.7'..
+EQY 17:46:23 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] run: Proved equivalence of partition 'tt_um_hust_apb_uart.uio_oe.4' using strategy 'sat'
+EQY 17:46:23 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] run: Proved equivalence of partition 'tt_um_hust_apb_uart.uio_oe.5' using strategy 'sat'
+EQY 17:46:23 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] run: Running strategy 'sat' on 'tt_um_hust_apb_uart.uo_out.1'..
+EQY 17:46:23 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] run: Running strategy 'sat' on 'tt_um_hust_apb_uart.uo_out.2'..
+EQY 17:46:23 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] run: Proved equivalence of partition 'tt_um_hust_apb_uart.uio_oe.7' using strategy 'sat'
+EQY 17:46:23 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] run: Proved equivalence of partition 'tt_um_hust_apb_uart.uio_oe.6' using strategy 'sat'
+EQY 17:46:23 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] run: Running strategy 'sat' on 'tt_um_hust_apb_uart.uo_out.4'..
+EQY 17:46:23 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] run: Running strategy 'sat' on 'tt_um_hust_apb_uart.uo_out.5'..
+EQY 17:46:23 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] run: Proved equivalence of partition 'tt_um_hust_apb_uart.uio_out.0' using strategy 'sat'
+EQY 17:46:23 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] run: Running strategy 'sat' on 'tt_um_hust_apb_uart.uo_out.7'..
+EQY 17:46:23 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] run: Proved equivalence of partition 'tt_um_hust_apb_uart.uio_out.1' using strategy 'sat'
+EQY 17:46:23 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] run: Proved equivalence of partition 'tt_um_hust_apb_uart.uio_out.2' using strategy 'sat'
+EQY 17:46:23 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_spi2apb.frame_addr' using strategy 'sat'
+EQY 17:46:23 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] run: Proved equivalence of partition 'tt_um_hust_apb_uart.uio_out.4' using strategy 'sat'
+EQY 17:46:23 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] run: Proved equivalence of partition 'tt_um_hust_apb_uart.uio_out.3' using strategy 'sat'
+EQY 17:46:23 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] run: Proved equivalence of partition 'tt_um_hust_apb_uart.uio_out.5' using strategy 'sat'
+EQY 17:46:23 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] run: Proved equivalence of partition 'tt_um_hust_apb_uart.uio_out.6' using strategy 'sat'
+EQY 17:46:23 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_spi2apb.bit_count' using strategy 'sat'
+EQY 17:46:23 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] run: Proved equivalence of partition 'tt_um_hust_apb_uart.uio_out.7' using strategy 'sat'
+EQY 17:46:23 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_spi2apb.cmd_prefix' using strategy 'sat'
+EQY 17:46:23 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] run: Proved equivalence of partition 'tt_um_hust_apb_uart.uo_out.1' using strategy 'sat'
+EQY 17:46:23 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] run: Proved equivalence of partition 'tt_um_hust_apb_uart.uo_out.4' using strategy 'sat'
+EQY 17:46:23 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] run: Proved equivalence of partition 'tt_um_hust_apb_uart.uo_out.2' using strategy 'sat'
+EQY 17:46:23 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] run: Proved equivalence of partition 'tt_um_hust_apb_uart.uo_out.5' using strategy 'sat'
+EQY 17:46:23 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] run: Proved equivalence of partition 'tt_um_hust_apb_uart.uo_out.7' using strategy 'sat'
+EQY 17:46:28 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] run: Could not prove equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.div_frac' using strategy 'sat': equivalence unknown
+EQY 17:46:28 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] run: Running strategy 'pdr' on 'tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.div_frac'..
+EQY 17:47:16 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] run: Proved equivalence of partition 'tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.div_frac' using strategy 'pdr'
+EQY 17:47:16 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] run: make -f strategies.mk summary
+EQY 17:47:16 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] run: make[1]: Entering directory '/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper'
+EQY 17:47:16 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] run: make[1]: Leaving directory '/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper'
+EQY 17:47:16 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] run: make: Leaving directory '/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper'
+EQY 17:47:16 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] run: finished (returncode=0)
+EQY 17:47:16 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_spi2apb.frame_addr
+EQY 17:47:16 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_spi2apb.cmd_err
+EQY 17:47:16 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_spi2apb.frame_write
+EQY 17:47:16 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_spi2apb.cmd_prefix
+EQY 17:47:16 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_spi2apb.bit_count
+EQY 17:47:16 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_spi2apb.sclk_prev
+EQY 17:47:16 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_spi2apb.mosi_sync
+EQY 17:47:16 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_spi2apb.sclk_sync
+EQY 17:47:16 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_spi2apb.cs_n_sync
+EQY 17:47:16 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_uart_rx.u_datapath.rx_sync
+EQY 17:47:16 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_uart_tx.u_controller.cts_sync
+EQY 17:47:16 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] Successfully proved equivalence of partition tt_um_hust_apb_uart.uio_oe.7
+EQY 17:47:16 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] Successfully proved equivalence of partition tt_um_hust_apb_uart.uio_oe.6
+EQY 17:47:16 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] Successfully proved equivalence of partition tt_um_hust_apb_uart.uio_oe.5
+EQY 17:47:16 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] Successfully proved equivalence of partition tt_um_hust_apb_uart.uio_oe.4
+EQY 17:47:16 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] Successfully proved equivalence of partition tt_um_hust_apb_uart.uio_oe.3
+EQY 17:47:16 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] Successfully proved equivalence of partition tt_um_hust_apb_uart.uio_oe.2
+EQY 17:47:16 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] Successfully proved equivalence of partition tt_um_hust_apb_uart.uio_oe.1
+EQY 17:47:16 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] Successfully proved equivalence of partition tt_um_hust_apb_uart.uio_oe.0
+EQY 17:47:16 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] Successfully proved equivalence of partition tt_um_hust_apb_uart.uio_out.7
+EQY 17:47:16 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] Successfully proved equivalence of partition tt_um_hust_apb_uart.uio_out.6
+EQY 17:47:16 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] Successfully proved equivalence of partition tt_um_hust_apb_uart.uio_out.5
+EQY 17:47:16 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] Successfully proved equivalence of partition tt_um_hust_apb_uart.uio_out.4
+EQY 17:47:16 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] Successfully proved equivalence of partition tt_um_hust_apb_uart.uio_out.3
+EQY 17:47:16 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] Successfully proved equivalence of partition tt_um_hust_apb_uart.uio_out.2
+EQY 17:47:16 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] Successfully proved equivalence of partition tt_um_hust_apb_uart.uio_out.1
+EQY 17:47:16 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] Successfully proved equivalence of partition tt_um_hust_apb_uart.uio_out.0
+EQY 17:47:16 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] Successfully proved equivalence of partition tt_um_hust_apb_uart.uo_out.7
+EQY 17:47:16 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] Successfully proved equivalence of partition tt_um_hust_apb_uart.uo_out.5
+EQY 17:47:16 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] Successfully proved equivalence of partition tt_um_hust_apb_uart.uo_out.4
+EQY 17:47:16 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] Successfully proved equivalence of partition tt_um_hust_apb_uart.uo_out.2
+EQY 17:47:16 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] Successfully proved equivalence of partition tt_um_hust_apb_uart.uo_out.1
+EQY 17:47:16 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] Successfully proved equivalence of partition tt_um_hust_apb_uart.u_apb_uart.u_apb_regs.div_frac
+EQY 17:47:16 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] Successfully proved designs equivalent
+EQY 17:47:16 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:54 (54)
+EQY 17:47:16 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] summary: Elapsed process time [H:MM:SS (secs)]: 0:00:55 (55)
+EQY 17:47:16 [/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/eqy_wrapper] DONE (PASS, rc=0)

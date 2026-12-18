@@ -1,0 +1,82 @@
+[gold]
+read_verilog -sv /work/rtl/apb_regs.v
+read_verilog -sv /work/rtl/apb_slave.v
+read_verilog -sv /work/rtl/apb_uart.v
+read_verilog -sv /work/rtl/baud_gen.v
+read_verilog -sv /work/rtl/rx_controller.v
+read_verilog -sv /work/rtl/rx_datapath.v
+read_verilog -sv /work/rtl/spi2apb.v
+read_verilog -sv /work/rtl/tt_um_hust_apb_uart.v
+read_verilog -sv /work/rtl/tx_controller.v
+read_verilog -sv /work/rtl/tx_datapath.v
+read_verilog -sv /work/rtl/uart_rx.v
+read_verilog -sv /work/rtl/uart_tx.v
+
+[gate]
+read_liberty -ignore_miss_func -ignore_miss_dir -ignore_miss_data_latch /work/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+read_verilog /work/build/sta/teacher_sta/out/tt_um_hust_apb_uart.v
+
+[script]
+prep -top tt_um_hust_apb_uart -flatten
+
+[match tt_um_hust_apb_uart]
+nodefault
+gold-match ui_in
+gold-match uo_out
+gold-match uio_in
+gold-match uio_out
+gold-match uio_oe
+gold-match ena
+gold-match clk
+gold-match rst_n
+
+gold-match u_apb_uart.u_apb_regs.cfg
+gold-match u_apb_uart.u_apb_regs.div_int
+gold-match u_apb_uart.u_apb_regs.div_frac
+gold-match u_apb_uart.u_apb_regs.tx_data
+gold-match u_apb_uart.u_apb_regs.ier
+gold-match u_apb_uart.u_apb_regs.rxdata_reg
+gold-match u_apb_uart.u_apb_regs.rx_done
+gold-match u_apb_uart.u_apb_regs.parity_err
+gold-match u_apb_uart.u_apb_regs.frame_err
+gold-match u_apb_uart.u_apb_regs.overrun
+gold-match u_apb_uart.u_apb_regs.rts_reset_hold
+gold-match u_apb_uart.u_baud_gen.cnt
+gold-match u_apb_uart.u_baud_gen.acc
+gold-match u_apb_uart.u_baud_gen.tick
+gold-match u_apb_uart.u_uart_tx.u_controller.cts_sync
+gold-match u_apb_uart.u_uart_tx.u_datapath.tick_cnt
+gold-match u_apb_uart.u_uart_tx.u_datapath.data_latched
+gold-match u_apb_uart.u_uart_tx.u_datapath.bit_idx
+gold-match u_apb_uart.u_uart_tx.u_datapath.parity_bit
+gold-match u_apb_uart.u_uart_tx.u_datapath.first_stop_done
+gold-match u_apb_uart.u_uart_rx.u_datapath.rx_sync
+gold-match u_apb_uart.u_uart_rx.u_datapath.rx_previous_tick
+gold-match u_apb_uart.u_uart_rx.u_datapath.tick_cnt
+gold-match u_apb_uart.u_uart_rx.u_datapath.bit_idx
+gold-match u_apb_uart.u_uart_rx.u_datapath.first_stop_done
+gold-match u_apb_uart.u_uart_rx.u_datapath.rx_data
+gold-match u_apb_uart.u_uart_rx.u_datapath.rx_valid
+gold-match u_apb_uart.u_uart_rx.u_datapath.rx_frame_err
+gold-match u_apb_uart.u_uart_rx.u_datapath.rx_parity_err
+gold-match u_spi2apb.cs_n_sync
+gold-match u_spi2apb.sclk_sync
+gold-match u_spi2apb.mosi_sync
+gold-match u_spi2apb.sclk_prev
+gold-match u_spi2apb.bit_count
+gold-match u_spi2apb.cmd_prefix
+gold-match u_spi2apb.write_prefix
+gold-match u_spi2apb.frame_write
+gold-match u_spi2apb.cmd_err
+gold-match u_spi2apb.frame_addr
+gold-match u_spi2apb.read_data
+gold-match u_spi2apb.apb_error
+gold-match u_spi2apb.miso_bit
+
+[strategy sat]
+use sat
+depth 4
+[strategy pdr]
+use sby
+engine abc pdr
+timeout 300

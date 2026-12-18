@@ -1,0 +1,12 @@
+vcover merge "/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/doi/merged.ucdb" "/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/doi"/[PDH][0-9]*.ucdb > /dev/null
+vcover report -details -codeAll "/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/doi/merged.ucdb" > "/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/doi/cov.txt"
+vcover report -summary -code bfs -du='*' "/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/doi/merged.ucdb" > "/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/doi/cov_summary.txt"
+module                    statement     branch  fsm_state
+apb_regs                    100.00%    100.00%          -
+apb_slave                   100.00%    100.00%          -
+baud_gen                    100.00%    100.00%          -
+rx_controller                94.44%     95.83%    100.00%
+rx_datapath                 100.00%    100.00%          -
+tx_controller                96.96%     97.72%    100.00%
+tx_datapath                 100.00%    100.00%          -
+uart_rx                     100.00%                     -

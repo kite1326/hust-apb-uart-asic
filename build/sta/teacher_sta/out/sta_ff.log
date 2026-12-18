@@ -1,0 +1,12 @@
+ time 1ns
+ capacitance 1pF
+ resistance 1kohm
+ voltage 1v
+ current 1mA
+ power 1nW
+ distance 1um
+CORNER=ff setup_ws=23.4001 setup_tns=0.0000 hold_ws=-0.0207 hold_tns=-0.0891 max_slew=204 max_cap=1 max_fanout=17
+worst slack max 23.4001
+worst slack min -0.0207
+tns max 0.0000
+tns min -0.0891

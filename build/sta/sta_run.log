@@ -1,0 +1,13 @@
+TOP=tt_um_hust_apb_uart LIB=/work/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib DONT_USE=/work/build/sta/teacher_sta/out/dont_use.txt OUT_V=out/tt_um_hust_apb_uart.v SRCS="/work/rtl/apb_regs.v /work/rtl/apb_slave.v /work/rtl/apb_uart.v /work/rtl/baud_gen.v /work/rtl/rx_controller.v /work/rtl/rx_datapath.v /work/rtl/spi2apb.v /work/rtl/tt_um_hust_apb_uart.v /work/rtl/tx_controller.v /work/rtl/tx_datapath.v /work/rtl/uart_rx.v /work/rtl/uart_tx.v " \
+  yosys -q -l out/synth_tt_um_hust_apb_uart.log -c "/work/sim/public-tests/sta/synth.tcl"
+synth.tcl: TOP=tt_um_hust_apb_uart LIB=/work/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib dont_use=236 ô
+   Chip area for module '\tt_um_hust_apb_uart': 11038.086400
+CORNER=tt LIB=/work/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib NETLIST=out/tt_um_hust_apb_uart.v SDC=/work/sim/public-tests/sta/tt_wrapper.sdc OUT=out/tt TOP=tt_um_hust_apb_uart \
+  sta -no_splash -exit "/work/sim/public-tests/sta/sta.tcl" > out/sta_tt.log 2>&1
+CORNER=tt setup_ws=23.2461 setup_tns=0.0000 hold_ws=0.0958 hold_tns=0.0000 max_slew=204 max_cap=1 max_fanout=17
+CORNER=ss LIB=/work/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib NETLIST=out/tt_um_hust_apb_uart.v SDC=/work/sim/public-tests/sta/tt_wrapper.sdc OUT=out/ss TOP=tt_um_hust_apb_uart \
+  sta -no_splash -exit "/work/sim/public-tests/sta/sta.tcl" > out/sta_ss.log 2>&1
+CORNER=ss setup_ws=22.0693 setup_tns=0.0000 hold_ws=0.4235 hold_tns=0.0000 max_slew=339 max_cap=2 max_fanout=17
+CORNER=ff LIB=/work/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib NETLIST=out/tt_um_hust_apb_uart.v SDC=/work/sim/public-tests/sta/tt_wrapper.sdc OUT=out/ff TOP=tt_um_hust_apb_uart \
+  sta -no_splash -exit "/work/sim/public-tests/sta/sta.tcl" > out/sta_ff.log 2>&1
+CORNER=ff setup_ws=23.4001 setup_tns=0.0000 hold_ws=-0.0207 hold_tns=-0.0891 max_slew=204 max_cap=1 max_fanout=17

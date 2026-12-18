@@ -1,0 +1,37 @@
+max slew
+
+Pin                                    Limit    Slew   Slack
+------------------------------------------------------------
+_1037_/A                                0.75    0.84   -0.09 (VIOLATED)
+_0698_/B1                               0.75    0.84   -0.09 (VIOLATED)
+_0716_/C1                               0.75    0.84   -0.09 (VIOLATED)
+_0738_/A                                0.75    0.84   -0.09 (VIOLATED)
+_0961_/A                                0.75    0.84   -0.09 (VIOLATED)
+_0825_/A                                0.75    0.84   -0.09 (VIOLATED)
+_0987_/A1                               0.75    0.84   -0.09 (VIOLATED)
+_1008_/A                                0.75    0.84   -0.09 (VIOLATED)
+_0883_/B1                               0.75    0.84   -0.09 (VIOLATED)
+_1062_/A                                0.75    0.84   -0.09 (VIOLATED)
+fanout12/X                              0.75    0.84   -0.09 (VIOLATED)
+
+max fanout
+
+Pin                                   Limit Fanout  Slack
+---------------------------------------------------------
+clkbuf_leaf_0_clk/X                      10     13     -3 (VIOLATED)
+clkbuf_leaf_13_clk/X                     10     13     -3 (VIOLATED)
+clkbuf_leaf_3_clk/X                      10     13     -3 (VIOLATED)
+clkbuf_leaf_6_clk/X                      10     13     -3 (VIOLATED)
+clkbuf_leaf_8_clk/X                      10     13     -3 (VIOLATED)
+clkbuf_leaf_10_clk/X                     10     12     -2 (VIOLATED)
+clkbuf_leaf_11_clk/X                     10     12     -2 (VIOLATED)
+clkbuf_leaf_12_clk/X                     10     12     -2 (VIOLATED)
+clkbuf_leaf_14_clk/X                     10     12     -2 (VIOLATED)
+clkbuf_leaf_15_clk/X                     10     12     -2 (VIOLATED)
+clkbuf_leaf_17_clk/X                     10     12     -2 (VIOLATED)
+clkbuf_leaf_1_clk/X                      10     12     -2 (VIOLATED)
+clkbuf_leaf_2_clk/X                      10     12     -2 (VIOLATED)
+clkbuf_leaf_5_clk/X                      10     12     -2 (VIOLATED)
+clkbuf_leaf_7_clk/X                      10     12     -2 (VIOLATED)
+clkbuf_leaf_9_clk/X                      10     12     -2 (VIOLATED)
+

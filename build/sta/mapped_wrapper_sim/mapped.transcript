@@ -1,0 +1,34 @@
+# ** Note: (vsim-220) 'D:/AppsStudy/Questa/25.1std/questa_fse/win64/../modelsim.ini' is used as the ini file.
+# vsim -c -quiet -lib work tb_tt_um_hust_apb_uart -l mapped.transcript -do "onfinish stop; run -all; quit -code 0" 
+# Start time: 11:48:47 on Nov 27,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Note: (vopt-220) 'D:/AppsStudy/Questa/25.1std/questa_fse/win64/../modelsim.ini' is used as the ini file.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sta\g6_20261127_112511_142\teacher_sta\out\tt_um_hust_apb_uart.v(5641): (vopt-2685) [TFMPC] - Too few port connections for '_1409_'.  Expected 2, found 1.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sta\g6_20261127_112511_142\teacher_sta\out\tt_um_hust_apb_uart.v(5641): (vopt-2718) [TFMPC] - Missing connection for port 'LO'.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sta\g6_20261127_112511_142\teacher_sta\out\tt_um_hust_apb_uart.v(5644): (vopt-2685) [TFMPC] - Too few port connections for '_1410_'.  Expected 2, found 1.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sta\g6_20261127_112511_142\teacher_sta\out\tt_um_hust_apb_uart.v(5644): (vopt-2718) [TFMPC] - Missing connection for port 'HI'.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=4.
+# //  Questa Altera Starter FPGA Edition-64
+# //  Version 2025.2 win64 May 31 2025
+# //
+# // Unpublished work. Copyright 2025 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# onfinish stop
+#  run -all
+# PASS: tb_tt_um_hust_apb_uart (56 checks)
+# ** Note: $finish    : D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/sim/tb/tb_tt_um_hust_apb_uart.v(176)
+#    Time: 993327 ns  Iteration: 0  Instance: /tb_tt_um_hust_apb_uart
+# Break at D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/sim/tb/tb_tt_um_hust_apb_uart.v line 176
+# Stopped at D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/sim/tb/tb_tt_um_hust_apb_uart.v line 176
+#  quit -code 0
+# End time: 11:48:52 on Nov 27,2026, Elapsed time: 0:00:05
+# Errors: 0, Warnings: 4, Suppressed Errors: 258, Suppressed Warnings: 3227

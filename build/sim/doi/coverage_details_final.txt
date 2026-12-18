@@ -1,0 +1,3836 @@
+Questa Altera Starter FPGA Edition-64 vcover 2025.2 Coverage Utility 2025.05 May 31 2025
+Start time: 09:00:05 on Nov 27,2026
+vcover report -details -code sbf -codeAll merged_final.ucdb 
+Coverage Report by instance with details
+
+=================================================================================
+=== Instance: /tb_top/apb
+=== Design Unit: work.apb_if
+=================================================================================
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                       7         7         0   100.00%
+
+================================Statement Details================================
+
+Statement Coverage for instance /tb_top/apb --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/sim/public-tests/tb/apb_if.sv
+    18              1                   25504989     
+    18              2                   25504989     
+    21              1                     292729     
+    24              1                         28     
+    27              1                         28     
+    27              2                         28     
+    27              3                         28     
+
+=================================================================================
+=== Instance: /tb_top/dut/u_apb_slave
+=== Design Unit: work.apb_slave
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                        14        14         0   100.00%
+
+================================Branch Details================================
+
+Branch Coverage for instance /tb_top/dut/u_apb_slave
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/rtl/apb_slave.v
+------------------------------------CASE Branch------------------------------------
+    40                                      9181     Count coming in to CASE
+    41              1                       1325     
+    42              1                       1638     
+    43              1                        725     
+    44              1                       1296     
+    45              1                       3449     
+    46              1                        726     
+    47              1                         16     
+    48              1                          6     
+Branch totals: 8 hits of 8 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    59                                      6013     Count coming in to IF
+    59              1                       4069     
+    60              1                       1944     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    61                                      4000     Count coming in to IF
+    61              1                       2065     
+    62              1                       1935     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    80                                    578835     Count coming in to IF
+    80              1                     288850     
+    80              2                     289985     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+
+Expression Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Expressions                     17        17         0   100.00%
+
+================================Expression Details================================
+
+Expression Coverage for instance /tb_top/dut/u_apb_slave --
+
+  File D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/rtl/apb_slave.v
+----------------Focused Expression View-----------------
+Line       53 Item    1  ((presetn && psel) && penable)
+Expression totals: 3 of 3 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       73 Item    1  (access && (err_e1 || (pwrite && (((err_e2 || err_e3) || err_e4) || err_e5))))
+Expression totals: 7 of 7 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       78 Item    1  (((~pslverr && access) && pwrite) && |pstrb)
+Expression totals: 4 of 4 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       79 Item    1  ((pwrite ~| pslverr) && access)
+Expression totals: 3 of 3 input terms covered = 100.00%
+
+
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      16        16         0   100.00%
+
+================================Statement Details================================
+
+Statement Coverage for instance /tb_top/dut/u_apb_slave --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/rtl/apb_slave.v
+    39              1                       9181     
+    41              1                       1325     
+    42              1                       1638     
+    43              1                        725     
+    44              1                       1296     
+    45              1                       3449     
+    46              1                        726     
+    47              1                         16     
+    48              1                          6     
+    53              1                     668411     
+    59              1                       6013     
+    61              1                       4000     
+    73              1                     605315     
+    78              1                     590490     
+    79              1                     590474     
+    80              1                     578835     
+
+=================================================================================
+=== Instance: /tb_top/dut/u_apb_regs
+=== Design Unit: work.apb_regs
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                        40        40         0   100.00%
+
+================================Branch Details================================
+
+Branch Coverage for instance /tb_top/dut/u_apb_regs
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/rtl/apb_regs.v
+------------------------------------CASE Branch------------------------------------
+    63                                     18547     Count coming in to CASE
+    64              1                       2475     
+    65              1                       3276     
+    66              1                       2478     
+    67              1                       2587     
+    68              1                       6949     
+    70              1                        757     
+    71              1                         24     
+    72              1                          1     
+Branch totals: 8 hits of 8 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    77                                     13893     Count coming in to IF
+    77              1                         56     
+    83              1                          4     
+    89              1                       4040     
+                                            9793     All False Count
+Branch totals: 4 hits of 4 branches = 100.00%
+
+------------------------------------CASE Branch------------------------------------
+    90                                      4040     Count coming in to CASE
+    91              1                       1297     
+    92              1                        718     
+    93              1                        723     
+    101             1                         13     
+    102             1                       1289     
+Branch totals: 5 hits of 5 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    91                                      1297     Count coming in to IF
+    91              2                       1292     
+                                               5     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    92                                       718     Count coming in to IF
+    92              2                        713     
+                                               5     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    94                                       723     Count coming in to IF
+    94              1                        718     
+                                               5     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    96                                       723     Count coming in to IF
+    96              1                        717     
+                                               6     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    101                                       13     Count coming in to IF
+    101             2                          9     
+                                               4     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    108                                    14336     Count coming in to IF
+    108             1                         56     
+    114             1                          4     
+    120             1                      14276     
+Branch totals: 3 hits of 3 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    121                                    14276     Count coming in to IF
+    121             1                       1637     
+                                           12639     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    128                                    14276     Count coming in to IF
+    128             1                       1637     
+                                           12639     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    129                                     1637     Count coming in to IF
+    129             1                       1634     
+    135             1                          3     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    143                                     5935     Count coming in to IF
+    143             1                         56     
+    146             1                       5879     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    148                                     5879     Count coming in to IF
+    148             1                          4     
+    150             1                       5875     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+
+Condition Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Conditions                       2         1         1    50.00%
+
+================================Condition Details================================
+
+Condition Coverage for instance /tb_top/dut/u_apb_regs --
+
+  File D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/rtl/apb_regs.v
+----------------Focused Condition View-------------------
+Line       129 Item    1  (~rx_done || rxdata_read)
+Condition totals: 1 of 2 input terms covered = 50.00%
+
+   Input Term   Covered  Reason for no coverage   Hint
+  -----------  --------  -----------------------  --------------
+      rx_done         Y
+  rxdata_read         N  '_1' not hit             Hit '_1'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:         13  rx_done_0             -                             
+  Row   2:          3  rx_done_1             ~rxdata_read                  
+  Row   3:          3  rxdata_read_0         rx_done                       
+  Row   4:    ***0***  rxdata_read_1         rx_done                       
+
+
+Expression Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Expressions                     20        16         4    80.00%
+
+================================Expression Details================================
+
+Expression Coverage for instance /tb_top/dut/u_apb_regs --
+
+  File D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/rtl/apb_regs.v
+----------------Focused Expression View-----------------
+Line       50 Item    1  (reg_wr_en && (reg_sel == 3))
+Expression totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       52 Item    1  (reg_rd_en && (reg_sel == 1))
+Expression totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       55 Item    1  ((ctrl_write && pstrb[1]) && pwdata[8])
+Expression totals: 3 of 3 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       57 Item    1  (baud_write && |pstrb[1:0])
+Expression totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       59 Item    1  ((rts_reset_hold || cfg[6]) || rx_done)
+Expression totals: 3 of 3 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       151 Item    1  (((ier[0] && tx_done) || (ier[1] && rx_done)) || (ier[2] && ((parity_err || frame_err) || overrun)))
+Expression totals: 4 of 8 input terms covered = 50.00%
+
+  Input Term   Covered  Reason for no coverage   Hint
+ -----------  --------  -----------------------  --------------
+      ier[0]         Y
+     tx_done         Y
+      ier[1]         N  '_1' not hit             Hit '_1'
+     rx_done         N  '_1' not hit             Hit '_1'
+      ier[2]         Y
+  parity_err         Y
+   frame_err         N  '_1' not hit             Hit '_1'
+     overrun         N  '_1' not hit             Hit '_1'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:         28  ier[0]_0              (~(ier[2] && ((parity_err || frame_err) || overrun)) && ~(ier[1] && rx_done))
+  Row   2:          3  ier[0]_1              tx_done                       
+  Row   3:          2  tx_done_0             (~(ier[2] && ((parity_err || frame_err) || overrun)) && ~(ier[1] && rx_done) && ier[0])
+  Row   4:          3  tx_done_1             ier[0]                        
+  Row   5:         28  ier[1]_0              (~(ier[2] && ((parity_err || frame_err) || overrun)) && ~(ier[0] && tx_done))
+  Row   6:    ***0***  ier[1]_1              (~(ier[0] && tx_done) && rx_done)
+  Row   7:          1  rx_done_0             (~(ier[2] && ((parity_err || frame_err) || overrun)) && ~(ier[0] && tx_done) && ier[1])
+  Row   8:    ***0***  rx_done_1             (~(ier[0] && tx_done) && ier[1])
+  Row   9:         28  ier[2]_0              ~((ier[0] && tx_done) || (ier[1] && rx_done))
+ Row   10:          1  ier[2]_1              (~((ier[0] && tx_done) || (ier[1] && rx_done)) && ((parity_err || frame_err) || overrun))
+ Row   11:          2  parity_err_0          (~((ier[0] && tx_done) || (ier[1] && rx_done)) && ier[2] && ~overrun && ~frame_err)
+ Row   12:          1  parity_err_1          (~((ier[0] && tx_done) || (ier[1] && rx_done)) && ier[2])
+ Row   13:          2  frame_err_0           (~((ier[0] && tx_done) || (ier[1] && rx_done)) && ier[2] && ~overrun && ~parity_err)
+ Row   14:    ***0***  frame_err_1           (~((ier[0] && tx_done) || (ier[1] && rx_done)) && ier[2] && ~parity_err)
+ Row   15:          2  overrun_0             (~((ier[0] && tx_done) || (ier[1] && rx_done)) && ier[2] && ~(parity_err || frame_err))
+ Row   16:    ***0***  overrun_1             (~((ier[0] && tx_done) || (ier[1] && rx_done)) && ier[2] && ~(parity_err || frame_err))
+
+
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      58        58         0   100.00%
+
+================================Statement Details================================
+
+Statement Coverage for instance /tb_top/dut/u_apb_regs --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/rtl/apb_regs.v
+    48              1                       5954     
+    50              1                      17315     
+    52              1                     587814     
+    55              1                       6433     
+    57              1                      21044     
+    59              1                       3362     
+    62              1                      18547     
+    64              1                       2475     
+    65              1                       3276     
+    66              1                       2478     
+    67              1                       2587     
+    68              1                       6949     
+    70              1                        757     
+    71              1                         24     
+    72              1                          1     
+    76              1                      13893     
+    78              1                         56     
+    79              1                         56     
+    80              1                         56     
+    81              1                         56     
+    82              1                         56     
+    84              1                          4     
+    85              1                          4     
+    86              1                          4     
+    87              1                          4     
+    88              1                          4     
+    91              1                       1292     
+    92              1                        713     
+    95              1                        718     
+    97              1                        717     
+    98              1                        717     
+    101             1                          9     
+    107             1                      14336     
+    109             1                         56     
+    110             1                         56     
+    111             1                         56     
+    112             1                         56     
+    113             1                         56     
+    115             1                          4     
+    116             1                          4     
+    117             1                          4     
+    118             1                          4     
+    119             1                          4     
+    122             1                       1637     
+    123             1                       1637     
+    124             1                       1637     
+    125             1                       1637     
+    131             1                       1634     
+    132             1                       1634     
+    133             1                       1634     
+    134             1                       1634     
+    136             1                          3     
+    142             1                       5935     
+    144             1                         56     
+    145             1                         56     
+    147             1                       5879     
+    149             1                          4     
+    151             1                       5875     
+
+=================================================================================
+=== Instance: /tb_top/dut/u_baud_gen
+=== Design Unit: work.baud_gen
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                         4         4         0   100.00%
+
+================================Branch Details================================
+
+Branch Coverage for instance /tb_top/dut/u_baud_gen
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/rtl/baud_gen.v
+------------------------------------IF Branch------------------------------------
+    22                                  25504952     Count coming in to IF
+    22              1                         56     
+    26              1                        724     
+    30              1                     431004     
+    34              1                   25073168     
+Branch totals: 4 hits of 4 branches = 100.00%
+
+
+Condition Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Conditions                       3         3         0   100.00%
+
+================================Condition Details================================
+
+Condition Coverage for instance /tb_top/dut/u_baud_gen --
+
+  File D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/rtl/baud_gen.v
+----------------Focused Condition View-------------------
+Line       26 Item    1  (soft_rst || baud_reload)
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       30 Item    1  (cnt == (cycles_per_tick - 1))
+Condition totals: 1 of 1 input term covered = 100.00%
+
+
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      14        14         0   100.00%
+
+================================Statement Details================================
+
+Statement Coverage for instance /tb_top/dut/u_baud_gen --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/rtl/baud_gen.v
+    18              1                     431520     
+    19              1                     344891     
+    21              1                   25504952     
+    23              1                         56     
+    24              1                         56     
+    25              1                         56     
+    27              1                        724     
+    28              1                        724     
+    29              1                        724     
+    31              1                     431004     
+    32              1                     431004     
+    33              1                     431004     
+    35              1                   25073168     
+    36              1                   25073168     
+
+=================================================================================
+=== Instance: /tb_top/dut/u_uart_tx/u_controller
+=== Design Unit: work.tx_controller
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                        44        43         1    97.72%
+
+================================Branch Details================================
+
+Branch Coverage for instance /tb_top/dut/u_uart_tx/u_controller
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/rtl/tx_controller.v
+------------------------------------IF Branch------------------------------------
+    41                                     17162     Count coming in to IF
+    41              1                         56     
+    44              1                      17106     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    47                                     17106     Count coming in to IF
+    47              1                          4     
+    49              1                      17102     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------CASE Branch------------------------------------
+    58                                    865940     Count coming in to CASE
+    59              1                     199871     
+    63              1                     192613     
+    67              1                      41124     
+    71              1                     320749     
+    81              1                      35718     
+    85              1                      75837     
+    89              1                         28     
+Branch totals: 7 hits of 7 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    60                                    199871     Count coming in to IF
+    60              1                       1286     
+                                          198585     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    64                                    192613     Count coming in to IF
+    64              1                       1284     
+                                          191329     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    68                                     41124     Count coming in to IF
+    68              1                       1284     
+                                           39840     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    72                                    320749     Count coming in to IF
+    72              1                      10014     
+                                          310735     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    73                                     10014     Count coming in to IF
+    73              1                       8731     
+    75              1                       1115     
+    77              1                        168     
+Branch totals: 3 hits of 3 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    82                                     35718     Count coming in to IF
+    82              1                       1115     
+                                           34603     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    86                                     75837     Count coming in to IF
+    86              1                       1283     
+                                           74554     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------CASE Branch------------------------------------
+    104                                   864287     Count coming in to CASE
+    105             1                     198246     
+    108             1                     192613     
+    112             1                      41124     
+    116             1                     320749     
+    126             1                      35718     
+    130             1                      75837     
+    133             1                    ***0***     
+Branch totals: 6 hits of 7 branches = 85.71%
+
+------------------------------------IF Branch------------------------------------
+    109                                   192613     Count coming in to IF
+    109             1                       1284     
+                                          191329     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    113                                    41124     Count coming in to IF
+    113             1                       1284     
+                                           39840     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    117                                   320749     Count coming in to IF
+    117             1                      10014     
+                                          310735     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    118                                    10014     Count coming in to IF
+    118             1                       8731     
+    120             1                       1115     
+    122             1                        168     
+Branch totals: 3 hits of 3 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    127                                    35718     Count coming in to IF
+    127             1                       1115     
+                                           34603     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+
+Condition Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Conditions                       6         6         0   100.00%
+
+================================Condition Details================================
+
+Condition Coverage for instance /tb_top/dut/u_uart_tx/u_controller --
+
+  File D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/rtl/tx_controller.v
+----------------Focused Condition View-------------------
+Line       64 Item    1  (tick && ~cts_sync[1])
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       86 Item    1  (bit_done && last_stop)
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       109 Item    1  (tick && ~cts_sync[1])
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+
+Expression Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Expressions                     11        11         0   100.00%
+
+================================Expression Details================================
+
+Expression Coverage for instance /tb_top/dut/u_uart_tx/u_controller --
+
+  File D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/rtl/tx_controller.v
+----------------Focused Expression View-----------------
+Line       95 Item    1  (state == 0)
+Expression totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       96 Item    1  ((~tx_disable && tx_done) && start_tx)
+Expression totals: 3 of 3 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       97 Item    1  (tx_done || (state == 1))
+Expression totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       98 Item    1  (((state == 3) && bit_done) && ~last_data)
+Expression totals: 3 of 3 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       99 Item    1  ((state == 5) && bit_done)
+Expression totals: 2 of 2 input terms covered = 100.00%
+
+
+FSM Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    FSM States                       6         6         0   100.00%
+    FSM Transitions                 11         9         2    81.81%
+
+================================FSM Details================================
+
+FSM Coverage for instance /tb_top/dut/u_uart_tx/u_controller --
+
+FSM_ID: state
+    Current State Object : state
+    ----------------------
+    State Value MapInfo :
+    ---------------------
+Line          State Name               Value
+----          ----------               -----
+  59                IDLE                   0
+  63            WAIT_CTS                   1
+  67               START                   2
+  71                DATA                   3
+  85                STOP                   5
+  81              PARITY                   4
+    Covered States :
+    ----------------
+                   State           Hit_count
+                   -----           ---------
+                    IDLE                2704          
+                WAIT_CTS                3537          
+                   START                2654          
+                    DATA                3247          
+                    STOP                2702          
+                  PARITY                2318          
+    Covered Transitions :
+    ---------------------
+Line            Trans_ID           Hit_count          Transition          
+----            --------           ---------          ----------          
+  61                   0                1286          IDLE -> WAIT_CTS              
+  65                   1                1284          WAIT_CTS -> START             
+  48                   2                   2          WAIT_CTS -> IDLE              
+  69                   3                1284          START -> DATA                 
+  78                   5                 168          DATA -> STOP                  
+  76                   6                1115          DATA -> PARITY                
+  48                   7                   1          DATA -> IDLE                  
+  87                   8                1283          STOP -> IDLE                  
+  83                   9                1115          PARITY -> STOP                
+    Uncovered Transitions :
+    -----------------------
+Line            Trans_ID          Transition          
+----            --------          ----------          
+  48                   4          START -> IDLE       
+  48                  10          PARITY -> IDLE      
+
+
+    Summary                       Bins      Hits    Misses  Coverage
+    -------                       ----      ----    ------  --------
+        FSM States                   6         6         0   100.00%
+        FSM Transitions             11         9         2    81.81%
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      33        32         1    96.96%
+
+================================Statement Details================================
+
+Statement Coverage for instance /tb_top/dut/u_uart_tx/u_controller --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/rtl/tx_controller.v
+    40              1                      17162     
+    42              1                         56     
+    43              1                         56     
+    45              1                      17106     
+    48              1                          4     
+    50              1                      17102     
+    55              1                     865940     
+    56              1                     865940     
+    61              1                       1286     
+    65              1                       1284     
+    69              1                       1284     
+    74              1                       8731     
+    76              1                       1115     
+    78              1                        168     
+    83              1                       1115     
+    87              1                       1283     
+    90              1                         28     
+    95              1                       7594     
+    96              1                       8628     
+    97              1                      10194     
+    98              1                      38456     
+    99              1                      37184     
+    101             1                     864287     
+    102             1                     864287     
+    106             1                     198246     
+    110             1                       1284     
+    114             1                       1284     
+    119             1                       8731     
+    121             1                       1115     
+    123             1                        168     
+    128             1                       1115     
+    131             1                      75837     
+    134             1                    ***0***     
+
+=================================================================================
+=== Instance: /tb_top/dut/u_uart_tx/u_datapath
+=== Design Unit: work.tx_datapath
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                        12        12         0   100.00%
+
+================================Branch Details================================
+
+Branch Coverage for instance /tb_top/dut/u_uart_tx/u_datapath
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/rtl/tx_datapath.v
+------------------------------------IF Branch------------------------------------
+    45                                    865603     Count coming in to IF
+    45              1                         56     
+    52              1                          4     
+    59              1                     865543     
+Branch totals: 3 hits of 3 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    62                                    865543     Count coming in to IF
+    62              1                     392534     
+    64              1                     236504     
+                                          236505     All False Count
+Branch totals: 3 hits of 3 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    67                                    865543     Count coming in to IF
+    67              1                       1286     
+    72              1                     864257     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    73                                    864257     Count coming in to IF
+    73              1                       8731     
+                                          855526     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    75                                    864257     Count coming in to IF
+    75              1                       2368     
+                                          861889     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+
+Expression Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Expressions                      7         7         0   100.00%
+
+================================Expression Details================================
+
+Expression Coverage for instance /tb_top/dut/u_uart_tx/u_datapath --
+
+  File D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/rtl/tx_datapath.v
+----------------Focused Expression View-----------------
+Line       37 Item    1  (tick && (tick_cnt == 15))
+Expression totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       38 Item    1  (bit_idx == last_index)
+Expression totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       39 Item    1  (~two_stop_bits || first_stop_done)
+Expression totals: 2 of 2 input terms covered = 100.00%
+
+-----------Focused Expression View (Bimodal)------------
+Line       69 Item    1  (^(tx_data & data_mask) ^ ~even_parity)
+Expression totals: 2 of 2 input terms covered = 100.00%
+
+
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      27        27         0   100.00%
+
+================================Statement Details================================
+
+Statement Coverage for instance /tb_top/dut/u_uart_tx/u_datapath --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/rtl/tx_datapath.v
+    35              1                        198     
+    37              1                     862065     
+    38              1                      10201     
+    39              1                       3293     
+    41              1                      10076     
+    44              1                     865603     
+    46              1                         56     
+    47              1                         56     
+    48              1                         56     
+    49              1                         56     
+    50              1                         56     
+    51              1                         56     
+    53              1                          4     
+    54              1                          4     
+    55              1                          4     
+    56              1                          4     
+    57              1                          4     
+    58              1                          4     
+    60              1                     865543     
+    63              1                     392534     
+    65              1                     236504     
+    68              1                       1286     
+    69              1                       1286     
+    70              1                       1286     
+    71              1                       1286     
+    74              1                       8731     
+    76              1                       2368     
+
+=================================================================================
+=== Instance: /tb_top/dut/u_uart_rx/u_controller
+=== Design Unit: work.rx_controller
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                        24        22         2    91.66%
+
+================================Branch Details================================
+
+Branch Coverage for instance /tb_top/dut/u_uart_rx/u_controller
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/rtl/rx_controller.v
+------------------------------------IF Branch------------------------------------
+    36                                     15896     Count coming in to IF
+    36              1                         56     
+    38              1                          4     
+    40              1                      15836     
+Branch totals: 3 hits of 3 branches = 100.00%
+
+------------------------------------CASE Branch------------------------------------
+    48                                     88005     Count coming in to CASE
+    49              1                       5216     
+    54              1                       3280     
+    61              1                      60371     
+    66              1                       6733     
+    71              1                      12405     
+    76              1                    ***0***     
+Branch totals: 5 hits of 6 branches = 83.33%
+
+------------------------------------IF Branch------------------------------------
+    50                                      5216     Count coming in to IF
+    50              1                       1639     
+                                            3577     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    55                                      3280     Count coming in to IF
+    55              1                    ***0***     
+    57              1                       1639     
+                                            1641     All False Count
+Branch totals: 2 hits of 3 branches = 66.66%
+
+------------------------------------IF Branch------------------------------------
+    58                                      1639     Count coming in to IF
+    58              1                       1637     
+    58              2                          2     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    62                                     60371     Count coming in to IF
+    62              1                       1637     
+                                           58734     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    63                                      1637     Count coming in to IF
+    63              1                       1350     
+    63              2                        287     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    67                                      6733     Count coming in to IF
+    67              1                       1350     
+                                            5383     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    72                                     12405     Count coming in to IF
+    72              1                       1637     
+                                           10768     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+
+Condition Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Conditions                       6         5         1    83.33%
+
+================================Condition Details================================
+
+Condition Coverage for instance /tb_top/dut/u_uart_rx/u_controller --
+
+  File D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/rtl/rx_controller.v
+----------------Focused Condition View-------------------
+Line       50 Item    1  (start_edge && ~rx_disable)
+Condition totals: 1 of 2 input terms covered = 50.00%
+
+  Input Term   Covered  Reason for no coverage   Hint
+ -----------  --------  -----------------------  --------------
+  start_edge         Y
+  rx_disable         N  '_1' not hit             Hit '_1'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:         28  start_edge_0          -                             
+  Row   2:         13  start_edge_1          ~rx_disable                   
+  Row   3:         13  rx_disable_0          start_edge                    
+  Row   4:    ***0***  rx_disable_1          start_edge                    
+
+----------------Focused Condition View-------------------
+Line       62 Item    1  (sample_data && last_data)
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       72 Item    1  (sample_stop && last_stop)
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+
+Expression Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Expressions                     11        11         0   100.00%
+
+================================Expression Details================================
+
+Expression Coverage for instance /tb_top/dut/u_uart_rx/u_controller --
+
+  File D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/rtl/rx_controller.v
+----------------Focused Expression View-----------------
+Line       81 Item    1  ((state == 0) || ((state == 1) && start_sample))
+Expression totals: 3 of 3 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       82 Item    1  ((state == 1) && (next_state == 2))
+Expression totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       83 Item    1  ((state == 2) && bit_sample)
+Expression totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       84 Item    1  ((state == 3) && bit_sample)
+Expression totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       85 Item    1  ((state == 4) && bit_sample)
+Expression totals: 2 of 2 input terms covered = 100.00%
+
+
+FSM Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    FSM States                       5         5         0   100.00%
+    FSM Transitions                  9         7         2    77.77%
+
+================================FSM Details================================
+
+FSM Coverage for instance /tb_top/dut/u_uart_rx/u_controller --
+
+FSM_ID: state
+    Current State Object : state
+    ----------------------
+    State Value MapInfo :
+    ---------------------
+Line          State Name               Value
+----          ----------               -----
+  49                IDLE                   0
+  54         START_CHECK                   1
+  61                DATA                   2
+  71                STOP                   4
+  66              PARITY                   3
+    Covered States :
+    ----------------
+                   State           Hit_count
+                   -----           ---------
+                    IDLE                3370          
+             START_CHECK                3278          
+                    DATA                3274          
+                    STOP                3274          
+                  PARITY                2700          
+    Covered Transitions :
+    ---------------------
+Line            Trans_ID           Hit_count          Transition          
+----            --------           ---------          ----------          
+  51                   0                1639          IDLE -> START_CHECK           
+  58                   1                   2          START_CHECK -> IDLE           
+  58                   2                1637          START_CHECK -> DATA           
+  63                   3                 287          DATA -> STOP                  
+  63                   4                1350          DATA -> PARITY                
+  73                   6                1637          STOP -> IDLE                  
+  68                   7                1350          PARITY -> STOP                
+    Uncovered Transitions :
+    -----------------------
+Line            Trans_ID          Transition          
+----            --------          ----------          
+  39                   5          DATA -> IDLE        
+  39                   8          PARITY -> IDLE      
+
+
+    Summary                       Bins      Hits    Misses  Coverage
+    -------                       ----      ----    ------  --------
+        FSM States                   5         5         0   100.00%
+        FSM Transitions              9         7         2    77.77%
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      18        16         2    88.88%
+
+================================Statement Details================================
+
+Statement Coverage for instance /tb_top/dut/u_uart_rx/u_controller --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/rtl/rx_controller.v
+    35              1                      15896     
+    37              1                         56     
+    39              1                          4     
+    41              1                      15836     
+    45              1                      88005     
+    46              1                      88005     
+    51              1                       1639     
+    56              1                    ***0***     
+    58              1                       1639     
+    63              1                       1637     
+    68              1                       1350     
+    73              1                       1637     
+    76              1                    ***0***     
+    81              1                      44412     
+    82              1                      15888     
+    83              1                      36482     
+    84              1                      36482     
+    85              1                      36482     
+
+=================================================================================
+=== Instance: /tb_top/dut/u_uart_rx/u_datapath
+=== Design Unit: work.rx_datapath
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                        16        16         0   100.00%
+
+================================Branch Details================================
+
+Branch Coverage for instance /tb_top/dut/u_uart_rx/u_datapath
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/rtl/rx_datapath.v
+------------------------------------IF Branch------------------------------------
+    50                                     18624     Count coming in to IF
+    50              1                         56     
+    52              1                      18568     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    58                                    870667     Count coming in to IF
+    58              1                         56     
+    67              1                          4     
+    76              1                     870607     
+Branch totals: 3 hits of 3 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    79                                    870607     Count coming in to IF
+    79              1                     431004     
+                                          439603     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    82                                    870607     Count coming in to IF
+    82              1                     312192     
+    84              1                     275018     
+                                          283397     All False Count
+Branch totals: 3 hits of 3 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    87                                    870607     Count coming in to IF
+    87              1                       1637     
+                                          868970     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    95                                    870607     Count coming in to IF
+    95              1                      12326     
+    98              1                       1350     
+    100             1                       2898     
+                                          854033     All False Count
+Branch totals: 4 hits of 4 branches = 100.00%
+
+
+Expression Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Expressions                     13        13         0   100.00%
+
+================================Expression Details================================
+
+Expression Coverage for instance /tb_top/dut/u_uart_rx/u_datapath --
+
+  File D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/rtl/rx_datapath.v
+----------------Focused Expression View-----------------
+Line       41 Item    1  ((tick && rx_previous_tick) && rx_low)
+Expression totals: 3 of 3 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       43 Item    1  (tick && (tick_cnt == 6))
+Expression totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       44 Item    1  (tick && (tick_cnt == 15))
+Expression totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       45 Item    1  (bit_idx == last_index)
+Expression totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       46 Item    1  (~two_stop_bits || first_stop_done)
+Expression totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       99 Item    1  (^{rx_data,rx_sync[1]} != ~even_parity)
+Expression totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       101 Item    1  (rx_frame_err || rx_low)
+Expression totals: 2 of 2 input terms covered = 100.00%
+
+
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      40        40         0   100.00%
+
+================================Statement Details================================
+
+Statement Coverage for instance /tb_top/dut/u_uart_rx/u_datapath --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/rtl/rx_datapath.v
+    41              1                     878455     
+    43              1                     862064     
+    44              1                     862064     
+    45              1                      12907     
+    46              1                       3999     
+    49              1                      18624     
+    51              1                         56     
+    53              1                      18568     
+    57              1                     870667     
+    59              1                         56     
+    60              1                         56     
+    61              1                         56     
+    62              1                         56     
+    63              1                         56     
+    64              1                         56     
+    65              1                         56     
+    66              1                         56     
+    68              1                          4     
+    69              1                          4     
+    70              1                          4     
+    71              1                          4     
+    72              1                          4     
+    73              1                          4     
+    74              1                          4     
+    75              1                          4     
+    77              1                     870607     
+    80              1                     431004     
+    83              1                     312192     
+    85              1                     275018     
+    88              1                       1637     
+    89              1                       1637     
+    90              1                       1637     
+    91              1                       1637     
+    92              1                       1637     
+    96              1                      12326     
+    97              1                      12326     
+    99              1                       1350     
+    101             1                       2898     
+    102             1                       2898     
+    103             1                       2898     
+
+=================================================================================
+=== Instance: /tb_top/dut/u_uart_rx
+=== Design Unit: work.uart_rx
+=================================================================================
+Expression Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Expressions                      2         2         0   100.00%
+
+================================Expression Details================================
+
+Expression Coverage for instance /tb_top/dut/u_uart_rx --
+
+  File D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/rtl/uart_rx.v
+----------------Focused Expression View-----------------
+Line       34 Item    1  (frame_busy || rx_valid)
+Expression totals: 2 of 2 input terms covered = 100.00%
+
+
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                       1         1         0   100.00%
+
+================================Statement Details================================
+
+Statement Coverage for instance /tb_top/dut/u_uart_rx --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/rtl/uart_rx.v
+    34              1                       9595     
+
+=================================================================================
+=== Instance: /tb_top/chk
+=== Design Unit: work.tb_checker
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                         2         2         0   100.00%
+
+================================Branch Details================================
+
+Branch Coverage for instance /tb_top/chk
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/sim/public-tests/tb/checker.sv
+------------------------------------IF Branch------------------------------------
+    45                                        96     Count coming in to IF
+    45              1                         56     
+    46              1                         40     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+
+Expression Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Expressions                      6         5         1    83.33%
+
+================================Expression Details================================
+
+Expression Coverage for instance /tb_top/chk --
+
+  File D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/sim/public-tests/tb/checker.sv
+----------------Focused Expression View-----------------
+Line       43 Item    1  (((((psel && penable) && pwrite) && (paddr == 12)) && pstrb[1]) && pwdata[8])
+Expression totals: 5 of 6 input terms covered = 83.33%
+
+     Input Term   Covered  Reason for no coverage   Hint
+    -----------  --------  -----------------------  --------------
+           psel         Y
+        penable         Y
+         pwrite         Y
+  (paddr == 12)         Y
+       pstrb[1]         N  '_0' not hit             Hit '_0'
+      pwdata[8]         Y
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:         28  psel_0                -                             
+  Row   2:          4  psel_1                (pwdata[8] && pstrb[1] && (paddr == 12) && pwrite && penable)
+  Row   3:         27  penable_0             psel                          
+  Row   4:          4  penable_1             (pwdata[8] && pstrb[1] && (paddr == 12) && pwrite && psel)
+  Row   5:         27  pwrite_0              (psel && penable)             
+  Row   6:          4  pwrite_1              (pwdata[8] && pstrb[1] && (paddr == 12) && (psel && penable))
+  Row   7:         26  (paddr == 12)_0       ((psel && penable) && pwrite) 
+  Row   8:          4  (paddr == 12)_1       (pwdata[8] && pstrb[1] && ((psel && penable) && pwrite))
+  Row   9:    ***0***  pstrb[1]_0            (((psel && penable) && pwrite) && (paddr == 12))
+ Row   10:          4  pstrb[1]_1            (pwdata[8] && (((psel && penable) && pwrite) && (paddr == 12)))
+ Row   11:         12  pwdata[8]_0           ((((psel && penable) && pwrite) && (paddr == 12)) && pstrb[1])
+ Row   12:          4  pwdata[8]_1           ((((psel && penable) && pwrite) && (paddr == 12)) && pstrb[1])
+
+
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                       4         4         0   100.00%
+
+================================Statement Details================================
+
+Statement Coverage for instance /tb_top/chk --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/sim/public-tests/tb/checker.sv
+    43              1                     677536     
+    44              1                         96     
+    45              1                         56     
+    46              1                         40     
+
+=================================================================================
+=== Instance: /tb_top
+=== Design Unit: work.tb_top
+=================================================================================
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                       3         3         0   100.00%
+
+================================Statement Details================================
+
+Statement Coverage for instance /tb_top --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/sim/public-tests/tb/tb_top.sv
+    8               1                   51009980     
+    8               2                   51009952     
+    49              1                         28     
+
+=================================================================================
+=== Instance: /tb_pkg
+=== Design Unit: work.tb_pkg
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                        20        11         9    55.00%
+
+================================Branch Details================================
+
+Branch Coverage for instance /tb_pkg
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/sim/public-tests/tb/tb_pkg.sv
+------------------------------------IF Branch------------------------------------
+    96                                      2465     Count coming in to IF
+    96              1                        236     
+    96              2                       2229     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    100                                      700     Count coming in to IF
+    100             1                        460     
+    100             4                        240     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    100                                      460     Count coming in to IF
+    100             2                        231     
+    100             3                        229     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    152                                   889383     Count coming in to IF
+    152             1                    ***0***     
+                                          889383     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    157                                     3007     Count coming in to IF
+    157             1                    ***0***     
+                                            3007     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    162                                  ***0***     Count coming in to IF
+    162             1                    ***0***     
+                                         ***0***     All False Count
+Branch totals: 0 hits of 2 branches = 0.00%
+
+------------------------------------IF Branch------------------------------------
+    165                                  ***0***     Count coming in to IF
+    165             1                    ***0***     
+                                         ***0***     All False Count
+Branch totals: 0 hits of 2 branches = 0.00%
+
+------------------------------------IF Branch------------------------------------
+    179                                       28     Count coming in to IF
+    179             1                         28     
+                                         ***0***     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    180                                       28     Count coming in to IF
+    180             1                    ***0***     
+    180             2                         28     
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    183                                       28     Count coming in to IF
+    183             1                         28     
+    186             1                    ***0***     
+Branch totals: 1 hit of 2 branches = 50.00%
+
+
+Condition Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Conditions                       5         0         5     0.00%
+
+================================Condition Details================================
+
+Condition Coverage for instance /tb_pkg --
+
+  File D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/sim/public-tests/tb/tb_pkg.sv
+----------------Focused Condition View-------------------
+Line       157 Item    1  (got !== exp)
+Condition totals: 0 of 1 input term covered = 0.00%
+
+     Input Term   Covered  Reason for no coverage   Hint
+    -----------  --------  -----------------------  --------------
+  (got !== exp)         N  '_1' not hit             Hit '_1'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:         27  (got !== exp)_0       -                             
+  Row   2:    ***0***  (got !== exp)_1       -                             
+
+----------------Focused Condition View-------------------
+Line       165 Item    1  (sva_cnt[name] <= 5)
+Condition totals: 0 of 1 input term covered = 0.00%
+
+            Input Term   Covered  Reason for no coverage   Hint
+           -----------  --------  -----------------------  --------------
+  (sva_cnt[name] <= 5)         N  No hits                  Hit '_0' and '_1'
+
+     Rows:       Hits  FEC Target              Non-masking condition(s)      
+ ---------  ---------  --------------------    -------------------------     
+  Row   1:    ***0***  (sva_cnt[name] <= 5)_0  -                             
+  Row   2:    ***0***  (sva_cnt[name] <= 5)_1  -                             
+
+----------------Focused Condition View-------------------
+Line       179 Item    1  (fd != 0)
+Condition totals: 0 of 1 input term covered = 0.00%
+
+  Input Term   Covered  Reason for no coverage   Hint
+ -----------  --------  -----------------------  --------------
+   (fd != 0)         N  '_0' not hit             Hit '_0'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:    ***0***  (fd != 0)_0           -                             
+  Row   2:         28  (fd != 0)_1           -                             
+
+----------------Focused Condition View-------------------
+Line       180 Item    1  (n_errors != 0)
+Condition totals: 0 of 1 input term covered = 0.00%
+
+       Input Term   Covered  Reason for no coverage   Hint
+      -----------  --------  -----------------------  --------------
+  (n_errors != 0)         N  '_1' not hit             Hit '_1'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:         28  (n_errors != 0)_0     -                             
+  Row   2:    ***0***  (n_errors != 0)_1     -                             
+
+----------------Focused Condition View-------------------
+Line       183 Item    1  (n_errors == 0)
+Condition totals: 0 of 1 input term covered = 0.00%
+
+       Input Term   Covered  Reason for no coverage   Hint
+      -----------  --------  -----------------------  --------------
+  (n_errors == 0)         N  '_0' not hit             Hit '_0'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:    ***0***  (n_errors == 0)_0     -                             
+  Row   2:         28  (n_errors == 0)_1     -                             
+
+
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      41        29        12    70.73%
+
+================================Statement Details================================
+
+Statement Coverage for instance /tb_pkg --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/sim/public-tests/tb/tb_pkg.sv
+    59              1                        761     
+    60              1                        761     
+    61              1                        761     
+    62              1                        761     
+    63              1                        761     
+    64              1                        761     
+    65              1                        761     
+    70              1                        680     
+    71              1                        680     
+    72              1                        680     
+    73              1                        680     
+    77              1                        709     
+    81              1                       5819     
+    86              1                       2198     
+    90              1                       7012     
+    95              1                       2465     
+    96              1                       2465     
+    100             1                        700     
+    101             1                        700     
+    116             1                        739     
+    142             1                    ***0***     
+    146             1                    ***0***     
+    147             1                    ***0***     
+    151             1                     889383     
+    152             1                    ***0***     
+    156             1                       3007     
+    157             1                    ***0***     
+    162             1                    ***0***     
+    163             1                    ***0***     
+    164             1                    ***0***     
+    166             1                    ***0***     
+    170             1                         28     
+    176             1                         28     
+    177             1                    ***0***     
+    178             1                         28     
+    180             1                         28     
+    181             1                         28     
+    184             1                         28     
+    185             1                         28     
+    187             1                    ***0***     
+    188             1                    ***0***     
+
+=================================================================================
+=== Instance: /coverage_pkg
+=== Design Unit: work.coverage_pkg
+=================================================================================
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      16        13         3    81.25%
+
+================================Statement Details================================
+
+Statement Coverage for instance /coverage_pkg --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/sim/public-tests/tb/coverage.sv
+    9               1                         28     
+    10              1                         28     
+    11              1                         28     
+    12              1                         28     
+    53              1                         28     
+    54              1                         28     
+    55              1                         28     
+    56              1                         28     
+    60              1                        687     
+    61              1                        687     
+    62              1                        687     
+    63              1                    ***0***     
+    67              1                         11     
+    68              1                    ***0***     
+    72              1                          1     
+    73              1                    ***0***     
+
+=================================================================================
+=== Instance: /scoreboard_pkg
+=== Design Unit: work.scoreboard_pkg
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                         2         1         1    50.00%
+
+================================Branch Details================================
+
+Branch Coverage for instance /scoreboard_pkg
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/sim/public-tests/tb/scoreboard.sv
+------------------------------------IF Branch------------------------------------
+    35                                      1625     Count coming in to IF
+    35              1                    ***0***     
+                                            1625     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+
+Condition Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Conditions                       1         0         1     0.00%
+
+================================Condition Details================================
+
+Condition Coverage for instance /scoreboard_pkg --
+
+  File D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/sim/public-tests/tb/scoreboard.sv
+----------------Focused Condition View-------------------
+Line       35 Item    1  (size(this.q) == 0)
+Condition totals: 0 of 1 input term covered = 0.00%
+
+           Input Term   Covered  Reason for no coverage   Hint
+          -----------  --------  -----------------------  --------------
+  (size(this.q) == 0)         N  '_1' not hit             Hit '_1'
+
+     Rows:       Hits  FEC Target             Non-masking condition(s)      
+ ---------  ---------  --------------------   -------------------------     
+  Row   1:          9  (size(this.q) == 0)_0  -                             
+  Row   2:    ***0***  (size(this.q) == 0)_1  -                             
+
+
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      16        13         3    81.25%
+
+================================Statement Details================================
+
+Statement Coverage for instance /scoreboard_pkg --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/sim/public-tests/tb/scoreboard.sv
+    20              1                       1625     
+    21              1                       1625     
+    22              1                       1625     
+    23              1                       1625     
+    24              1                       1625     
+    25              1                       1625     
+    29              1                    ***0***     
+    36              1                    ***0***     
+    37              1                    ***0***     
+    39              1                       1625     
+    40              1                       1625     
+    41              1                       1625     
+    42              1                       1625     
+    43              1                       1625     
+    44              1                       1625     
+    45              1                       1625     
+
+=================================================================================
+=== Instance: /uart_ext_rx_pkg
+=== Design Unit: work.uart_ext_rx_pkg
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                        10         8         2    80.00%
+
+================================Branch Details================================
+
+Branch Coverage for instance /uart_ext_rx_pkg
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/sim/public-tests/tb/uart_ext_rx.sv
+------------------------------------IF Branch------------------------------------
+    66                                      1284     Count coming in to IF
+    66              1                       1115     
+                                             169     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    72                                      1284     Count coming in to IF
+    72              1                       1085     
+                                             199     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    82                                      1284     Count coming in to IF
+    82              1                       1115     
+    82              2                        169     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    85                                      1284     Count coming in to IF
+    85              1                       1284     
+    85              2                    ***0***     
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    100                                     6750     Count coming in to IF
+    100             1                       6750     
+    56              1                    ***0***     
+Branch totals: 1 hit of 2 branches = 50.00%
+
+
+Condition Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Conditions                       3         0         3     0.00%
+
+================================Condition Details================================
+
+Condition Coverage for instance /uart_ext_rx_pkg --
+
+  File D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/sim/public-tests/tb/uart_ext_rx.sv
+----------------Focused Condition View-------------------
+Line       56 Item    1  (((((t_last - t0) / b) + 0.500000) < 17293822569102704640.000000) & (0.000000 < (((t_last - t0) / b) + 0.500000)))
+Condition totals: 0 of 2 input terms covered = 0.00%
+
+                                                        Input Term   Covered  Reason for no coverage   Hint
+                                                       -----------  --------  -----------------------  --------------
+  ((((t_last - t0) / b) + 0.500000) < 17293822569102704640.000000)         N  '_0' not hit             Hit '_0'
+                     (0.000000 < (((t_last - t0) / b) + 0.500000))         N  '_0' not hit             Hit '_0'
+
+     Rows:       Hits  FEC Target                                                          Non-masking condition(s)      
+ ---------  ---------  --------------------                                                -------------------------     
+  Row   1:    ***0***  ((((t_last - t0) / b) + 0.500000) < 17293822569102704640.000000)_0  (0.000000 < (((t_last - t0) / b) + 0.500000))
+  Row   2:         11  ((((t_last - t0) / b) + 0.500000) < 17293822569102704640.000000)_1  (0.000000 < (((t_last - t0) / b) + 0.500000))
+  Row   3:    ***0***  (0.000000 < (((t_last - t0) / b) + 0.500000))_0                     ((((t_last - t0) / b) + 0.500000) < 17293822569102704640.000000)
+  Row   4:         11  (0.000000 < (((t_last - t0) / b) + 0.500000))_1                     ((((t_last - t0) / b) + 0.500000) < 17293822569102704640.000000)
+
+----------------Focused Condition View-------------------
+Line       85 Item    1  (k_last > 0)
+Condition totals: 0 of 1 input term covered = 0.00%
+
+    Input Term   Covered  Reason for no coverage   Hint
+   -----------  --------  -----------------------  --------------
+  (k_last > 0)         N  '_0' not hit             Hit '_0'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:    ***0***  (k_last > 0)_0        -                             
+  Row   2:         11  (k_last > 0)_1        -                             
+
+
+Expression Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Expressions                      6         0         6     0.00%
+
+================================Expression Details================================
+
+Expression Coverage for instance /uart_ext_rx_pkg --
+
+  File D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/sim/public-tests/tb/uart_ext_rx.sv
+----------------Focused Expression View-----------------
+Line       81 Item    1  (st === 1'b0)
+Expression totals: 0 of 1 input term covered = 0.00%
+
+     Input Term   Covered  Reason for no coverage   Hint
+    -----------  --------  -----------------------  --------------
+  (st === 1'b0)         N  '_0' not hit             Hit '_0'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:    ***0***  (st === 1'b0)_0       -                             
+  Row   2:         11  (st === 1'b0)_1       -                             
+
+----------------Focused Expression View-----------------
+Line       82 Item    1  (c.parity_en? (p === parity_bit(c,bits)): 1'b1)
+Expression totals: 0 of 2 input terms covered = 0.00%
+
+                  Input Term   Covered  Reason for no coverage   Hint
+                 -----------  --------  -----------------------  --------------
+                 c.parity_en         N  '_1' not hit             Hit '_1'
+  (p === parity_bit(c,bits))         N  '_0' not hit             Hit '_0'
+
+     Rows:       Hits  FEC Target                    Non-masking condition(s)      
+ ---------  ---------  --------------------          -------------------------     
+  Row   1:         10  c.parity_en_0                 -                             
+  Row   2:    ***0***  c.parity_en_1                 ~(p === parity_bit(c,bits))   
+  Row   3:    ***0***  (p === parity_bit(c,bits))_0  c.parity_en                   
+  Row   4:          3  (p === parity_bit(c,bits))_1  c.parity_en                   
+
+----------------Focused Expression View-----------------
+Line       83 Item    1  ((s1 === 1'b1) && (~c.stop_bits || (s2 === 1'b1)))
+Expression totals: 0 of 3 input terms covered = 0.00%
+
+     Input Term   Covered  Reason for no coverage   Hint
+    -----------  --------  -----------------------  --------------
+  (s1 === 1'b1)         N  '_0' not hit             Hit '_0'
+    c.stop_bits         N  '_1' not hit             Hit '_1'
+  (s2 === 1'b1)         N  '_0' not hit             Hit '_0'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:    ***0***  (s1 === 1'b1)_0       -                             
+  Row   2:         11  (s1 === 1'b1)_1       (~c.stop_bits || (s2 === 1'b1))
+  Row   3:         10  c.stop_bits_0         (s1 === 1'b1)                 
+  Row   4:    ***0***  c.stop_bits_1         ((s1 === 1'b1) && ~(s2 === 1'b1))
+  Row   5:    ***0***  (s2 === 1'b1)_0       ((s1 === 1'b1) && c.stop_bits)
+  Row   6:          3  (s2 === 1'b1)_1       ((s1 === 1'b1) && c.stop_bits)
+
+
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      52        52         0   100.00%
+
+================================Statement Details================================
+
+Statement Coverage for instance /uart_ext_rx_pkg --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/sim/public-tests/tb/uart_ext_rx.sv
+    11              1                         28     
+    13              1                         28     
+    16              1                         28     
+    17              1                         28     
+    18              1                         28     
+    22              1                        708     
+    23              1                        708     
+    27              1                         28     
+    31              1                       2575     
+    40              1                       1312     
+    41              1                       1312     
+    41              2                       1312     
+    41              3                       1312     
+    41              4                       1312     
+    43              1                       1312     
+    44              1                       1312     
+    45              1                       1312     
+    46              1                       1284     
+    47              1                       1284     
+    48              1                       1284     
+    49              1                       1284     
+    50              1                       1284     
+    53              1                       1284     
+    54              1                       8034     
+    55              1                       6750     
+    56              1                       6750     
+    60              1                       1284     
+    61              1                       1284     
+    62              1                       1284     
+    62              2                      10020     
+    63              1                      10020     
+    64              1                      10020     
+    67              1                       1115     
+    68              1                       1115     
+    70              1                       1284     
+    71              1                       1284     
+    73              1                       1085     
+    74              1                       1085     
+    78              1                       1284     
+    79              1                       1284     
+    80              1                       1284     
+    81              1                       1284     
+    82              1                       1284     
+    83              1                       1284     
+    84              1                       1284     
+    85              1                       1284     
+    86              1                       1284     
+    87              1                       1284     
+    92              1                         28     
+    93              1                       1312     
+    94              1                       1284     
+    95              1                       1284     
+
+=================================================================================
+=== Instance: /uart_ext_tx_pkg
+=== Design Unit: work.uart_ext_tx_pkg
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                         6         6         0   100.00%
+
+================================Branch Details================================
+
+Branch Coverage for instance /uart_ext_tx_pkg
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/sim/public-tests/tb/uart_ext_tx.sv
+------------------------------------IF Branch------------------------------------
+    30                                      1637     Count coming in to IF
+    30              1                       1350     
+                                             287     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    36                                      1637     Count coming in to IF
+    36              1                       1261     
+                                             376     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    42                                      1637     Count coming in to IF
+    42              1                       1627     
+                                              10     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+
+Condition Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Conditions                       1         1         0   100.00%
+
+================================Condition Details================================
+
+Condition Coverage for instance /uart_ext_tx_pkg --
+
+  File D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/sim/public-tests/tb/uart_ext_tx.sv
+----------------Focused Condition View-------------------
+Line       42 Item    1  (gap_bits > 0.000000)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+
+Expression Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Expressions                      2         2         0   100.00%
+
+================================Expression Details================================
+
+Expression Coverage for instance /uart_ext_tx_pkg --
+
+  File D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/sim/public-tests/tb/uart_ext_tx.sv
+-----------Focused Expression View (Bimodal)------------
+Line       31 Item    1  (parity_bit(cfg,dm) ^ inj_par)
+Expression totals: 2 of 2 input terms covered = 100.00%
+
+
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      23        23         0   100.00%
+
+================================Statement Details================================
+
+Statement Coverage for instance /uart_ext_tx_pkg --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/sim/public-tests/tb/uart_ext_tx.sv
+    9               1                         28     
+    12              1                         28     
+    16              1                       1011     
+    22              1                       1637     
+    23              1                       1637     
+    24              1                       1637     
+    25              1                       1637     
+    26              1                       1637     
+    26              2                      12326     
+    27              1                      12326     
+    28              1                      12326     
+    31              1                       1350     
+    32              1                       1350     
+    34              1                       1637     
+    35              1                       1637     
+    37              1                       1261     
+    38              1                       1261     
+    40              1                       1637     
+    41              1                       1637     
+    42              1                       1627     
+    47              1                          2     
+    48              1                          2     
+    49              1                          2     
+
+=================================================================================
+=== Instance: /reg_model_pkg
+=== Design Unit: work.reg_model_pkg
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                        37        11        26    29.72%
+
+================================Branch Details================================
+
+Branch Coverage for instance /reg_model_pkg
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/sim/public-tests/tb/reg_model.sv
+------------------------------------IF Branch------------------------------------
+    31                                   ***0***     Count coming in to IF
+    31              1                    ***0***     
+                                         ***0***     All False Count
+Branch totals: 0 hits of 2 branches = 0.00%
+
+------------------------------------CASE Branch------------------------------------
+    41                                        40     Count coming in to CASE
+    42              1                         10     
+    43              1                         10     
+    44              1                    ***0***     
+    45              1                         10     
+    46              1                         10     
+    47              1                    ***0***     
+    48              1                    ***0***     
+    49              1                    ***0***     
+Branch totals: 4 hits of 8 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    55                                     11024     Count coming in to IF
+    55              1                      10938     
+                                              86     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    64                                   ***0***     Count coming in to IF
+    64              1                    ***0***     
+                                         ***0***     All False Count
+Branch totals: 0 hits of 2 branches = 0.00%
+
+------------------------------------IF Branch------------------------------------
+    65                                   ***0***     Count coming in to IF
+    65              1                    ***0***     
+                                         ***0***     All False Count
+Branch totals: 0 hits of 2 branches = 0.00%
+
+------------------------------------IF Branch------------------------------------
+    66                                   ***0***     Count coming in to IF
+    66              1                    ***0***     
+                                         ***0***     All False Count
+Branch totals: 0 hits of 2 branches = 0.00%
+
+------------------------------------IF Branch------------------------------------
+    67                                   ***0***     Count coming in to IF
+    67              1                    ***0***     
+                                         ***0***     All False Count
+Branch totals: 0 hits of 2 branches = 0.00%
+
+------------------------------------IF Branch------------------------------------
+    68                                   ***0***     Count coming in to IF
+    68              1                    ***0***     
+                                         ***0***     All False Count
+Branch totals: 0 hits of 2 branches = 0.00%
+
+------------------------------------IF Branch------------------------------------
+    69                                   ***0***     Count coming in to IF
+    69              1                    ***0***     
+                                         ***0***     All False Count
+Branch totals: 0 hits of 2 branches = 0.00%
+
+------------------------------------IF Branch------------------------------------
+    70                                   ***0***     Count coming in to IF
+    70              1                    ***0***     
+                                         ***0***     All False Count
+Branch totals: 0 hits of 2 branches = 0.00%
+
+------------------------------------IF Branch------------------------------------
+    71                                   ***0***     Count coming in to IF
+    71              1                    ***0***     
+                                         ***0***     All False Count
+Branch totals: 0 hits of 2 branches = 0.00%
+
+------------------------------------IF Branch------------------------------------
+    72                                   ***0***     Count coming in to IF
+    72              1                    ***0***     
+                                         ***0***     All False Count
+Branch totals: 0 hits of 2 branches = 0.00%
+
+------------------------------------IF Branch------------------------------------
+    74                                   ***0***     Count coming in to IF
+    74              1                    ***0***     
+                                         ***0***     All False Count
+Branch totals: 0 hits of 2 branches = 0.00%
+
+------------------------------------CASE Branch------------------------------------
+    81                                      4049     Count coming in to CASE
+    82              1                       1299     
+    83              1                        719     
+    84              1                        724     
+    85              1                         14     
+    86              1                       1293     
+Branch totals: 5 hits of 5 branches = 100.00%
+
+
+Condition Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Conditions                      24         0        24     0.00%
+
+================================Condition Details================================
+
+Condition Coverage for instance /reg_model_pkg --
+
+  File D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/sim/public-tests/tb/reg_model.sv
+----------------Focused Condition View-------------------
+Line       31 Item    1  (a == REG_ADDR[i])
+Condition totals: 0 of 1 input term covered = 0.00%
+
+          Input Term   Covered  Reason for no coverage   Hint
+         -----------  --------  -----------------------  --------------
+  (a == REG_ADDR[i])         N  No hits                  Hit '_0' and '_1'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:    ***0***  (a == REG_ADDR[i])_0  -                             
+  Row   2:    ***0***  (a == REG_ADDR[i])_1  -                             
+
+----------------Focused Condition View-------------------
+Line       66 Item    1  ((a == 4) || (a == 16))
+Condition totals: 0 of 2 input terms covered = 0.00%
+
+  Input Term   Covered  Reason for no coverage   Hint
+ -----------  --------  -----------------------  --------------
+    (a == 4)         N  No hits                  Hit '_0' and '_1'
+   (a == 16)         N  No hits                  Hit '_0' and '_1'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:    ***0***  (a == 4)_0            ~(a == 16)                    
+  Row   2:    ***0***  (a == 4)_1            -                             
+  Row   3:    ***0***  (a == 16)_0           ~(a == 4)                     
+  Row   4:    ***0***  (a == 16)_1           ~(a == 4)                     
+
+----------------Focused Condition View-------------------
+Line       67 Item    1  (((a == 12) && strb[1]) && wdata[8])
+Condition totals: 0 of 3 input terms covered = 0.00%
+
+  Input Term   Covered  Reason for no coverage   Hint
+ -----------  --------  -----------------------  --------------
+   (a == 12)         N  No hits                  Hit '_0' and '_1'
+     strb[1]         N  No hits                  Hit '_0' and '_1'
+    wdata[8]         N  No hits                  Hit '_0' and '_1'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:    ***0***  (a == 12)_0           -                             
+  Row   2:    ***0***  (a == 12)_1           (wdata[8] && strb[1])         
+  Row   3:    ***0***  strb[1]_0             (a == 12)                     
+  Row   4:    ***0***  strb[1]_1             (wdata[8] && (a == 12))       
+  Row   5:    ***0***  wdata[8]_0            ((a == 12) && strb[1])        
+  Row   6:    ***0***  wdata[8]_1            ((a == 12) && strb[1])        
+
+----------------Focused Condition View-------------------
+Line       68 Item    1  ((a == 0) && strb[0] && ~this.tx_done)
+Condition totals: 0 of 3 input terms covered = 0.00%
+
+    Input Term   Covered  Reason for no coverage   Hint
+   -----------  --------  -----------------------  --------------
+      (a == 0)         N  No hits                  Hit '_0' and '_1'
+       strb[0]         N  No hits                  Hit '_0' and '_1'
+  this.tx_done         N  No hits                  Hit '_0' and '_1'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:    ***0***  (a == 0)_0            -                             
+  Row   2:    ***0***  (a == 0)_1            (strb[0] && ~this.tx_done)    
+  Row   3:    ***0***  strb[0]_0             (a == 0)                      
+  Row   4:    ***0***  strb[0]_1             ((a == 0) && ~this.tx_done)   
+  Row   5:    ***0***  this.tx_done_0        ((a == 0) && strb[0])         
+  Row   6:    ***0***  this.tx_done_1        ((a == 0) && strb[0])         
+
+----------------Focused Condition View-------------------
+Line       69 Item    1  ((a == 12) && strb[0] && wdata[0] && ~this.tx_done)
+Condition totals: 0 of 4 input terms covered = 0.00%
+
+    Input Term   Covered  Reason for no coverage   Hint
+   -----------  --------  -----------------------  --------------
+     (a == 12)         N  No hits                  Hit '_0' and '_1'
+       strb[0]         N  No hits                  Hit '_0' and '_1'
+      wdata[0]         N  No hits                  Hit '_0' and '_1'
+  this.tx_done         N  No hits                  Hit '_0' and '_1'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:    ***0***  (a == 12)_0           -                             
+  Row   2:    ***0***  (a == 12)_1           (strb[0] && (wdata[0] && ~this.tx_done))
+  Row   3:    ***0***  strb[0]_0             (a == 12)                     
+  Row   4:    ***0***  strb[0]_1             ((a == 12) && (wdata[0] && ~this.tx_done))
+  Row   5:    ***0***  wdata[0]_0            ((a == 12) && strb[0])        
+  Row   6:    ***0***  wdata[0]_1            ((a == 12) && strb[0] && ~this.tx_done)
+  Row   7:    ***0***  this.tx_done_0        ((a == 12) && strb[0] && wdata[0])
+  Row   8:    ***0***  this.tx_done_1        ((a == 12) && strb[0] && wdata[0])
+
+----------------Focused Condition View-------------------
+Line       70 Item    1  ((a == 8) && strb[0] && (~this.tx_done || this.rx_busy))
+Condition totals: 0 of 4 input terms covered = 0.00%
+
+    Input Term   Covered  Reason for no coverage   Hint
+   -----------  --------  -----------------------  --------------
+      (a == 8)         N  No hits                  Hit '_0' and '_1'
+       strb[0]         N  No hits                  Hit '_0' and '_1'
+  this.tx_done         N  No hits                  Hit '_0' and '_1'
+  this.rx_busy         N  No hits                  Hit '_0' and '_1'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:    ***0***  (a == 8)_0            -                             
+  Row   2:    ***0***  (a == 8)_1            (strb[0] && (~this.tx_done || this.rx_busy))
+  Row   3:    ***0***  strb[0]_0             (a == 8)                      
+  Row   4:    ***0***  strb[0]_1             ((a == 8) && (~this.tx_done || this.rx_busy))
+  Row   5:    ***0***  this.tx_done_0        ((a == 8) && strb[0])         
+  Row   6:    ***0***  this.tx_done_1        ((a == 8) && strb[0] && ~this.rx_busy)
+  Row   7:    ***0***  this.rx_busy_0        ((a == 8) && strb[0] && this.tx_done)
+  Row   8:    ***0***  this.rx_busy_1        ((a == 8) && strb[0] && this.tx_done)
+
+----------------Focused Condition View-------------------
+Line       71 Item    1  ((a == 20) && (strb[0] || strb[1]) && (~this.tx_done || this.rx_busy))
+Condition totals: 0 of 5 input terms covered = 0.00%
+
+    Input Term   Covered  Reason for no coverage   Hint
+   -----------  --------  -----------------------  --------------
+     (a == 20)         N  No hits                  Hit '_0' and '_1'
+       strb[0]         N  No hits                  Hit '_0' and '_1'
+       strb[1]         N  No hits                  Hit '_0' and '_1'
+  this.tx_done         N  No hits                  Hit '_0' and '_1'
+  this.rx_busy         N  No hits                  Hit '_0' and '_1'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:    ***0***  (a == 20)_0           -                             
+  Row   2:    ***0***  (a == 20)_1           ((strb[0] || strb[1]) && (~this.tx_done || this.rx_busy))
+  Row   3:    ***0***  strb[0]_0             ((a == 20) && ~strb[1])       
+  Row   4:    ***0***  strb[0]_1             ((a == 20) && (~this.tx_done || this.rx_busy))
+  Row   5:    ***0***  strb[1]_0             ((a == 20) && ~strb[0])       
+  Row   6:    ***0***  strb[1]_1             ((a == 20) && (~this.tx_done || this.rx_busy) && ~strb[0])
+  Row   7:    ***0***  this.tx_done_0        ((a == 20) && (strb[0] || strb[1]))
+  Row   8:    ***0***  this.tx_done_1        ((a == 20) && (strb[0] || strb[1]) && ~this.rx_busy)
+  Row   9:    ***0***  this.rx_busy_0        ((a == 20) && (strb[0] || strb[1]) && this.tx_done)
+ Row   10:    ***0***  this.rx_busy_1        ((a == 20) && (strb[0] || strb[1]) && this.tx_done)
+
+----------------Focused Condition View-------------------
+Line       72 Item    1  (a == 20)
+Condition totals: 0 of 1 input term covered = 0.00%
+
+  Input Term   Covered  Reason for no coverage   Hint
+ -----------  --------  -----------------------  --------------
+   (a == 20)         N  No hits                  Hit '_0' and '_1'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:    ***0***  (a == 20)_0           -                             
+  Row   2:    ***0***  (a == 20)_1           -                             
+
+----------------Focused Condition View-------------------
+Line       74 Item    1  (m[11:0] == 0)
+Condition totals: 0 of 1 input term covered = 0.00%
+
+      Input Term   Covered  Reason for no coverage   Hint
+     -----------  --------  -----------------------  --------------
+  (m[11:0] == 0)         N  No hits                  Hit '_0' and '_1'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:    ***0***  (m[11:0] == 0)_0      -                             
+  Row   2:    ***0***  (m[11:0] == 0)_1      -                             
+
+
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      42        23        19    54.76%
+
+================================Statement Details================================
+
+Statement Coverage for instance /reg_model_pkg --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/sim/public-tests/tb/reg_model.sv
+    9               1                         28     
+    13              1                         28     
+    17              1                         59     
+    18              1                         59     
+    19              1                         59     
+    20              1                         59     
+    21              1                         59     
+    22              1                         59     
+    26              1                     286946     
+    27              1                     286946     
+    31              1                    ***0***     
+    31              2                    ***0***     
+    32              1                    ***0***     
+    36              1                    ***0***     
+    42              1                         10     
+    43              1                         10     
+    44              1                    ***0***     
+    45              1                         10     
+    46              1                         10     
+    47              1                    ***0***     
+    48              1                    ***0***     
+    49              1                    ***0***     
+    54              1                       2756     
+    55              1                       2756     
+    55              2                      11024     
+    55              3                      10938     
+    56              1                       2756     
+    64              1                    ***0***     
+    65              1                    ***0***     
+    66              1                    ***0***     
+    67              1                    ***0***     
+    68              1                    ***0***     
+    69              1                    ***0***     
+    70              1                    ***0***     
+    71              1                    ***0***     
+    73              1                    ***0***     
+    74              1                    ***0***     
+    76              1                    ***0***     
+    82              1                       1299     
+    83              1                        719     
+    84              1                        724     
+    85              1                         14     
+
+=================================================================================
+=== Instance: /apb_master_pkg
+=== Design Unit: work.apb_master_pkg
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                        13         8         5    61.53%
+
+================================Branch Details================================
+
+Branch Coverage for instance /apb_master_pkg
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/sim/public-tests/tb/apb_master.sv
+------------------------------------IF Branch------------------------------------
+    28                                    292729     Count coming in to IF
+    28              1                      82915     
+                                          209814     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------CASE Branch------------------------------------
+    38                                    292729     Count coming in to CASE
+    39              1                    ***0***     
+    40              1                    ***0***     
+    41              1                     292729     
+Branch totals: 1 hit of 3 branches = 33.33%
+
+------------------------------------IF Branch------------------------------------
+    47                                    292729     Count coming in to IF
+    47              1                       4070     
+    47              2                     288659     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    65                                    292729     Count coming in to IF
+    65              1                     292729     
+                                         ***0***     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    69                                    292729     Count coming in to IF
+    69              1                     288653     
+                                            4076     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    73                                   ***0***     Count coming in to IF
+    73              1                    ***0***     
+                                         ***0***     All False Count
+Branch totals: 0 hits of 2 branches = 0.00%
+
+
+Condition Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Conditions                       3         2         1    66.66%
+
+================================Condition Details================================
+
+Condition Coverage for instance /apb_master_pkg --
+
+  File D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/sim/public-tests/tb/apb_master.sv
+----------------Focused Condition View-------------------
+Line       69 Item    1  (write ~| exp_err)
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       73 Item    1  (this.vif.cb.pslverr === 1'b1)
+Condition totals: 0 of 1 input term covered = 0.00%
+
+                      Input Term   Covered  Reason for no coverage   Hint
+                     -----------  --------  -----------------------  --------------
+  (this.vif.cb.pslverr === 1'b1)         N  No hits                  Hit '_0' and '_1'
+
+     Rows:       Hits  FEC Target                        Non-masking condition(s)      
+ ---------  ---------  --------------------              -------------------------     
+  Row   1:    ***0***  (this.vif.cb.pslverr === 1'b1)_0  -                             
+  Row   2:    ***0***  (this.vif.cb.pslverr === 1'b1)_1  -                             
+
+
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      60        54         6    90.00%
+
+================================Statement Details================================
+
+Statement Coverage for instance /apb_master_pkg --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/sim/public-tests/tb/apb_master.sv
+    11              1                         28     
+    12              1                         28     
+    13              1                         28     
+    14              1                         28     
+    15              1                         28     
+    16              1                         28     
+    17              1                         28     
+    18              1                         28     
+    22              1                         28     
+    23              1                         28     
+    28              1                      82915     
+    32              1                          3     
+    33              1                          6     
+    33              2                          6     
+    34              1                          3     
+    39              1                    ***0***     
+    40              1                    ***0***     
+    40              2                    ***0***     
+    47              1                     292729     
+    48              1                     292729     
+    49              1                     292729     
+    50              1                     292729     
+    51              1                     292729     
+    52              1                     292729     
+    53              1                     292729     
+    54              1                     292729     
+    55              1                     292729     
+    56              1                     292729     
+    57              1                     292729     
+    58              1                     292729     
+    58              2                     292729     
+    59              1                     292729     
+    60              1                     292729     
+    61              1                     292729     
+    62              1                     292729     
+    63              1                     292729     
+    64              1                     292729     
+    66              1                     292729     
+    67              1                     292729     
+    69              1                     288653     
+    71              1                    ***0***     
+    72              1                    ***0***     
+    73              1                    ***0***     
+    75              1                     292729     
+    76              1                     292729     
+    77              1                     292729     
+    83              1                       4070     
+    88              1                     288659     
+    93              1                         27     
+    94              1                         27     
+    95              1                         27     
+    96              1                         27     
+    97              1                         81     
+    97              2                         81     
+    98              1                         27     
+    99              1                         27     
+    100             1                         27     
+    104             1                          1     
+    108             1                          1     
+    109             1                          1     
+
+=================================================================================
+=== Instance: /tests_pkg
+=== Design Unit: work.tests_pkg
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                        96        61        35    63.54%
+
+================================Branch Details================================
+
+Branch Coverage for instance /tests_pkg
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/sim/public-tests/tb/tests_pkg.sv
+------------------------------------IF Branch------------------------------------
+    34                                      4070     Count coming in to IF
+    34              1                       4049     
+                                              21     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    39                                    288659     Count coming in to IF
+    39              1                     286946     
+                                            1713     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    86                                    272678     Count coming in to IF
+    86              1                       2912     
+                                          269766     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    90                                    269766     Count coming in to IF
+    90              1                    ***0***     
+                                          269766     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    91                                    269766     Count coming in to IF
+    91              1                      81412     
+                                          188354     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    112                                     1283     Count coming in to IF
+    112             1                       1283     
+    115             1                    ***0***     
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    125                                     1283     Count coming in to IF
+    125             1                       1283     
+    125             2                    ***0***     
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    143                                      277     Count coming in to IF
+    143             1                        277     
+                                         ***0***     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    170                                  ***0***     Count coming in to IF
+    170             1                    ***0***     
+    171             1                    ***0***     
+Branch totals: 0 hits of 2 branches = 0.00%
+
+------------------------------------IF Branch------------------------------------
+    175                                  ***0***     Count coming in to IF
+    175             1                    ***0***     
+                                         ***0***     All False Count
+Branch totals: 0 hits of 2 branches = 0.00%
+
+------------------------------------IF Branch------------------------------------
+    182                                  ***0***     Count coming in to IF
+    182             1                    ***0***     
+    185             1                    ***0***     
+Branch totals: 0 hits of 2 branches = 0.00%
+
+------------------------------------IF Branch------------------------------------
+    184                                  ***0***     Count coming in to IF
+    184             1                    ***0***     
+                                         ***0***     All False Count
+Branch totals: 0 hits of 2 branches = 0.00%
+
+------------------------------------IF Branch------------------------------------
+    187                                  ***0***     Count coming in to IF
+    187             1                    ***0***     
+    187             2                    ***0***     
+Branch totals: 0 hits of 2 branches = 0.00%
+
+------------------------------------CASE Branch------------------------------------
+    226                                       28     Count coming in to CASE
+    255             1                    ***0***     
+    308             1                          1     
+    308             1                          1     
+    308             1                          1     
+    308             1                          1     
+    308             1                          1     
+    308             1                          1     
+    308             1                          1     
+    308             1                          1     
+    308             1                          1     
+    308             1                          1     
+    308             1                          1     
+    308             1                          1     
+    308             1                          1     
+    308             1                          1     
+    308             1                          1     
+    308             1                          1     
+    308             1                          1     
+    308             1                          1     
+    308             1                          1     
+    308             1                          1     
+    308             1                          1     
+    308             1                          1     
+    308             1                          1     
+    308             1                          1     
+    308             1                          1     
+    308             1                          1     
+    308             1                          1     
+    308             1                          1     
+Branch totals: 28 hits of 29 branches = 96.55%
+
+------------------------------------IF Branch------------------------------------
+    263                                       28     Count coming in to IF
+    263             1                    ***0***     
+                                              28     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    274                                       28     Count coming in to IF
+    274             1                    ***0***     
+                                              28     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    275                                       28     Count coming in to IF
+    275             1                    ***0***     
+                                              28     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    281                                       28     Count coming in to IF
+    281             1                         28     
+                                         ***0***     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    300                                       28     Count coming in to IF
+    300             1                    ***0***     
+                                              28     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+
+  File D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/sim/public-tests/tb/tests/h_lib.sv
+------------------------------------IF Branch------------------------------------
+    22                                       168     Count coming in to IF
+    22              1                        168     
+    22              2                    ***0***     
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    84                                   ***0***     Count coming in to IF
+    84              1                    ***0***     
+                                         ***0***     All False Count
+Branch totals: 0 hits of 2 branches = 0.00%
+
+------------------------------------IF Branch------------------------------------
+    109                                    13618     Count coming in to IF
+    109             1                          2     
+    114             1                      13616     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    121                                        2     Count coming in to IF
+    121             1                          2     
+                                         ***0***     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    155                                      501     Count coming in to IF
+    155             1                        501     
+                                         ***0***     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    172                                     1000     Count coming in to IF
+    172             1                       1000     
+                                         ***0***     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    180                                     1000     Count coming in to IF
+    180             1                    ***0***     
+                                            1000     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------CASE Branch------------------------------------
+    181                                  ***0***     Count coming in to CASE
+    182             1                    ***0***     
+    183             1                    ***0***     
+    184             1                    ***0***     
+Branch totals: 0 hits of 3 branches = 0.00%
+
+
+  File D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/sim/public-tests/tb/tests/t_p1_1.sv
+------------------------------------IF Branch------------------------------------
+    26                                         5     Count coming in to IF
+    26              1                          4     
+                                               1     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+
+  File D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/sim/public-tests/tb/tests/t_p1_3.sv
+------------------------------------IF Branch------------------------------------
+    14                                        16     Count coming in to IF
+    14              1                          4     
+                                              12     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+
+  File D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/sim/public-tests/tb/tests/t_p2_2.sv
+------------------------------------IF Branch------------------------------------
+    28                                         1     Count coming in to IF
+    28              1                          1     
+                                         ***0***     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+
+  File D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/sim/public-tests/tb/tests/t_p3_2.sv
+------------------------------------IF Branch------------------------------------
+    25                                         2     Count coming in to IF
+    25              1                          2     
+                                         ***0***     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+
+  File D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/sim/public-tests/tb/tests/t_p3_3.sv
+------------------------------------IF Branch------------------------------------
+    27                                         1     Count coming in to IF
+    27              1                          1     
+                                         ***0***     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    38                                         1     Count coming in to IF
+    38              1                          1     
+                                         ***0***     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+
+  File D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/sim/public-tests/tb/tests/t_p6_1.sv
+------------------------------------IF Branch------------------------------------
+    28                                         1     Count coming in to IF
+    28              1                          1     
+                                         ***0***     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+
+Condition Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Conditions                      21         7        14    33.33%
+
+================================Condition Details================================
+
+Condition Coverage for instance /tests_pkg --
+
+  File D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/sim/public-tests/tb/tests_pkg.sv
+----------------Focused Condition View-------------------
+Line       39 Item    1  ((addr == 16) && ~exp_err)
+Condition totals: 1 of 2 input terms covered = 50.00%
+
+    Input Term   Covered  Reason for no coverage   Hint
+   -----------  --------  -----------------------  --------------
+  (addr == 16)         Y
+       exp_err         N  '_1' not hit             Hit '_1'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:         22  (addr == 16)_0        -                             
+  Row   2:         24  (addr == 16)_1        ~exp_err                      
+  Row   3:         24  exp_err_0             (addr == 16)                  
+  Row   4:    ***0***  exp_err_1             (addr == 16)                  
+
+----------------Focused Condition View-------------------
+Line       86 Item    1  (s[bitpos] === val)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       90 Item    1  ($realtime() > t_lim)
+Condition totals: 0 of 1 input term covered = 0.00%
+
+             Input Term   Covered  Reason for no coverage   Hint
+            -----------  --------  -----------------------  --------------
+  ($realtime() > t_lim)         N  '_1' not hit             Hit '_1'
+
+     Rows:       Hits  FEC Target               Non-masking condition(s)      
+ ---------  ---------  --------------------     -------------------------     
+  Row   1:         12  ($realtime() > t_lim)_0  -                             
+  Row   2:    ***0***  ($realtime() > t_lim)_1  -                             
+
+----------------Focused Condition View-------------------
+Line       91 Item    1  (poll_gap_ns > 0.000000)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       111 Item    1  ((pending(urx) == 0) && ($realtime() < t_lim))
+Condition totals: 0 of 2 input terms covered = 0.00%
+
+             Input Term   Covered  Reason for no coverage   Hint
+            -----------  --------  -----------------------  --------------
+    (pending(urx) == 0)         N  '_1' not hit             Hit '_1'
+  ($realtime() < t_lim)         N  No hits                  Hit '_0' and '_1'
+
+     Rows:       Hits  FEC Target               Non-masking condition(s)      
+ ---------  ---------  --------------------     -------------------------     
+  Row   1:         11  (pending(urx) == 0)_0    -                             
+  Row   2:    ***0***  (pending(urx) == 0)_1    ($realtime() < t_lim)         
+  Row   3:    ***0***  ($realtime() < t_lim)_0  (pending(urx) == 0)           
+  Row   4:    ***0***  ($realtime() < t_lim)_1  (pending(urx) == 0)           
+
+----------------Focused Condition View-------------------
+Line       112 Item    1  (pending(urx) > 0)
+Condition totals: 0 of 1 input term covered = 0.00%
+
+          Input Term   Covered  Reason for no coverage   Hint
+         -----------  --------  -----------------------  --------------
+  (pending(urx) > 0)         N  '_0' not hit             Hit '_0'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:    ***0***  (pending(urx) > 0)_0  -                             
+  Row   2:         11  (pending(urx) > 0)_1  -                             
+
+----------------Focused Condition View-------------------
+Line       125 Item    1  (f.k_last > 0)
+Condition totals: 0 of 1 input term covered = 0.00%
+
+      Input Term   Covered  Reason for no coverage   Hint
+     -----------  --------  -----------------------  --------------
+  (f.k_last > 0)         N  '_0' not hit             Hit '_0'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:    ***0***  (f.k_last > 0)_0      -                             
+  Row   2:         11  (f.k_last > 0)_1      -                             
+
+----------------Focused Condition View-------------------
+Line       170 Item    1  ($urandom_range(0,9) < 7)
+Condition totals: 0 of 1 input term covered = 0.00%
+
+                 Input Term   Covered  Reason for no coverage   Hint
+                -----------  --------  -----------------------  --------------
+  ($urandom_range(0,9) < 7)         N  No hits                  Hit '_0' and '_1'
+
+     Rows:       Hits  FEC Target                   Non-masking condition(s)      
+ ---------  ---------  --------------------         -------------------------     
+  Row   1:    ***0***  ($urandom_range(0,9) < 7)_0  -                             
+  Row   2:    ***0***  ($urandom_range(0,9) < 7)_1  -                             
+
+----------------Focused Condition View-------------------
+Line       175 Item    1  (a == 12)
+Condition totals: 0 of 1 input term covered = 0.00%
+
+  Input Term   Covered  Reason for no coverage   Hint
+ -----------  --------  -----------------------  --------------
+   (a == 12)         N  No hits                  Hit '_0' and '_1'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:    ***0***  (a == 12)_0           -                             
+  Row   2:    ***0***  (a == 12)_1           -                             
+
+----------------Focused Condition View-------------------
+Line       263 Item    1  (dt < 1.000000)
+Condition totals: 0 of 1 input term covered = 0.00%
+
+       Input Term   Covered  Reason for no coverage   Hint
+      -----------  --------  -----------------------  --------------
+  (dt < 1.000000)         N  '_1' not hit             Hit '_1'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:         28  (dt < 1.000000)_0     -                             
+  Row   2:    ***0***  (dt < 1.000000)_1     -                             
+
+----------------Focused Condition View-------------------
+Line       281 Item    1  (fd != 0)
+Condition totals: 0 of 1 input term covered = 0.00%
+
+  Input Term   Covered  Reason for no coverage   Hint
+ -----------  --------  -----------------------  --------------
+   (fd != 0)         N  '_0' not hit             Hit '_0'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:    ***0***  (fd != 0)_0           -                             
+  Row   2:         28  (fd != 0)_1           -                             
+
+
+----------------Focused Condition View-------------------
+Line       22 Item    1  (p == 0)
+Condition totals: 0 of 1 input term covered = 0.00%
+
+  Input Term   Covered  Reason for no coverage   Hint
+ -----------  --------  -----------------------  --------------
+    (p == 0)         N  '_0' not hit             Hit '_0'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:    ***0***  (p == 0)_0            -                             
+  Row   2:          1  (p == 0)_1            -                             
+
+----------------Focused Condition View-------------------
+Line       107 Item    1  (~seen && ($realtime() < (t_fall + (n+2 * b))))
+Condition totals: 1 of 2 input terms covered = 50.00%
+
+                            Input Term   Covered  Reason for no coverage   Hint
+                           -----------  --------  -----------------------  --------------
+                                  seen         Y
+  ($realtime() < (t_fall + (n+2 * b)))         N  '_0' not hit             Hit '_0'
+
+     Rows:       Hits  FEC Target                              Non-masking condition(s)      
+ ---------  ---------  --------------------                    -------------------------     
+  Row   1:          1  seen_0                                  ($realtime() < (t_fall + (n+2 * b)))
+  Row   2:          1  seen_1                                  -                             
+  Row   3:    ***0***  ($realtime() < (t_fall + (n+2 * b)))_0  ~seen                         
+  Row   4:          1  ($realtime() < (t_fall + (n+2 * b)))_1  ~seen                         
+
+----------------Focused Condition View-------------------
+Line       109 Item    1  (s[1] === 1'b1)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       180 Item    1  ((err_pct > 0) && ($urandom_range(0,99) < err_pct))
+Condition totals: 0 of 2 input terms covered = 0.00%
+
+                        Input Term   Covered  Reason for no coverage   Hint
+                       -----------  --------  -----------------------  --------------
+                     (err_pct > 0)         N  '_1' not hit             Hit '_1'
+  ($urandom_range(0,99) < err_pct)         N  No hits                  Hit '_0' and '_1'
+
+     Rows:       Hits  FEC Target                          Non-masking condition(s)      
+ ---------  ---------  --------------------                -------------------------     
+  Row   1:          1  (err_pct > 0)_0                     -                             
+  Row   2:    ***0***  (err_pct > 0)_1                     ($urandom_range(0,99) < err_pct)
+  Row   3:    ***0***  ($urandom_range(0,99) < err_pct)_0  (err_pct > 0)                 
+  Row   4:    ***0***  ($urandom_range(0,99) < err_pct)_1  (err_pct > 0)                 
+
+
+----------------Focused Condition View-------------------
+Line       26 Item    1  (i >= 1)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+
+
+----------------Focused Condition View-------------------
+Line       14 Item    1  (regs[r] == 20)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Expression Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Expressions                      1         0         1     0.00%
+
+================================Expression Details================================
+
+Expression Coverage for instance /tests_pkg --
+
+  File D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/sim/public-tests/tb/tests_pkg.sv
+----------------Focused Expression View-----------------
+Line       180 Item    1  (e != 0)
+Expression totals: 0 of 1 input term covered = 0.00%
+
+  Input Term   Covered  Reason for no coverage   Hint
+ -----------  --------  -----------------------  --------------
+    (e != 0)         N  No hits                  Hit '_0' and '_1'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:    ***0***  (e != 0)_0            -                             
+  Row   2:    ***0***  (e != 0)_1            -                             
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                     737       659        78    89.41%
+
+================================Statement Details================================
+
+Statement Coverage for instance /tests_pkg --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/sim/public-tests/tb/tests_pkg.sv
+    27              1                         27     
+    28              1                         27     
+    29              1                         27     
+    33              1                       4070     
+    34              1                       4049     
+    38              1                     288659     
+    39              1                     286946     
+    44              1                         86     
+    45              1                         86     
+    49              1                     286935     
+    54              1                          4     
+    55              1                          4     
+    56              1                          4     
+    57              1                          4     
+    58              1                          4     
+    63              1                        708     
+    64              1                        708     
+    65              1                        708     
+    69              1                       1286     
+    70              1                       1286     
+    75              1                          1     
+    76              1                          1     
+    77              1                          1     
+    82              1                       2912     
+    83              1                       2912     
+    84              1                       2912     
+    85              1                     272678     
+    87              1                       2912     
+    88              1                       2912     
+    90              1                    ***0***     
+    91              1                      81412     
+    98              1                       1283     
+    99              1                       1283     
+    104             1                       1628     
+    105             1                       1628     
+    110             1                       1283     
+    111             1                       1283     
+    111             2                    ***0***     
+    113             1                       1283     
+    114             1                       1283     
+    116             1                    ***0***     
+    117             1                    ***0***     
+    124             1                       1283     
+    125             1                       1283     
+    126             1                       1283     
+    127             1                       1283     
+    128             1                       1283     
+    129             1                       1283     
+    130             1                       1283     
+    139             1                        277     
+    140             1                        277     
+    141             1                        277     
+    142             1                        277     
+    143             1                        277     
+    150             1                        625     
+    151             1                        625     
+    152             1                        625     
+    153             1                        625     
+    154             1                        625     
+    155             1                        625     
+    156             1                        625     
+    157             1                        625     
+    169             1                    ***0***     
+    169             2                    ***0***     
+    170             1                    ***0***     
+    171             1                    ***0***     
+    172             1                    ***0***     
+    173             1                    ***0***     
+    174             1                    ***0***     
+    176             1                    ***0***     
+    177             1                    ***0***     
+    179             1                    ***0***     
+    180             1                    ***0***     
+    181             1                    ***0***     
+    183             1                    ***0***     
+    184             1                    ***0***     
+    186             1                    ***0***     
+    187             1                    ***0***     
+    188             1                    ***0***     
+    225             1                         28     
+    227             1                          1     
+    228             1                          1     
+    229             1                          1     
+    230             1                          1     
+    231             1                          1     
+    232             1                          1     
+    233             1                          1     
+    234             1                          1     
+    235             1                          1     
+    236             1                          1     
+    237             1                          1     
+    238             1                          1     
+    239             1                          1     
+    240             1                          1     
+    241             1                          1     
+    242             1                          1     
+    243             1                          1     
+    244             1                          1     
+    245             1                          1     
+    246             1                          1     
+    247             1                          1     
+    248             1                          1     
+    249             1                          1     
+    250             1                          1     
+    251             1                          1     
+    252             1                          1     
+    253             1                          1     
+    254             1                          1     
+    255             1                    ***0***     
+    261             1                         28     
+    262             1                         28     
+    263             1                    ***0***     
+    264             1                         28     
+    266             1                    ***0***     
+    274             1                    ***0***     
+    275             1                    ***0***     
+    276             1                         28     
+    277             1                         28     
+    278             1                         28     
+    279             1                         28     
+    280             1                         28     
+    282             1                         28     
+    283             1                         28     
+    285             1                         28     
+    286             1                         28     
+    287             1                         28     
+    288             1                         28     
+    289             1                         28     
+    290             1                         28     
+    291             1                         28     
+    292             1                         28     
+    293             1                         28     
+    295             1                         28     
+    299             1                         28     
+    300             1                    ***0***     
+    302             1                         28     
+    304             1                         28     
+    305             1                         28     
+  File D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/sim/public-tests/tb/tests/h_lib.sv
+    5               1                          2     
+    9               1                    ***0***     
+    14              1                          7     
+    17              1                          7     
+    18              1                          7     
+    18              2                        168     
+    19              1                        168     
+    20              1                        168     
+    21              1                        168     
+    21              2                        168     
+    22              1                        168     
+    23              1                        168     
+    25              1                        168     
+    27              1                          7     
+    33              1                    ***0***     
+    34              1                    ***0***     
+    34              2                    ***0***     
+    35              1                    ***0***     
+    36              1                    ***0***     
+    37              1                    ***0***     
+    40              1                    ***0***     
+    40              2                    ***0***     
+    43              1                    ***0***     
+    43              2                    ***0***     
+    44              1                    ***0***     
+    45              1                    ***0***     
+    46              1                    ***0***     
+    50              1                    ***0***     
+    55              1                    ***0***     
+    57              1                    ***0***     
+    58              1                    ***0***     
+    58              2                    ***0***     
+    59              1                    ***0***     
+    60              1                    ***0***     
+    61              1                    ***0***     
+    62              1                    ***0***     
+    64              1                    ***0***     
+    69              1                    ***0***     
+    70              1                    ***0***     
+    75              1                    ***0***     
+    76              1                    ***0***     
+    77              1                    ***0***     
+    78              1                    ***0***     
+    79              1                    ***0***     
+    80              1                    ***0***     
+    81              1                    ***0***     
+    82              1                    ***0***     
+    83              1                    ***0***     
+    85              1                    ***0***     
+    86              1                    ***0***     
+    94              1                          2     
+    95              1                          2     
+    99              1                          2     
+    100             1                          2     
+    101             1                          2     
+    102             1                          2     
+    103             1                          2     
+    105             1                          2     
+    107             1                      13620     
+    108             1                      13618     
+    110             1                          2     
+    111             1                          2     
+    112             1                          2     
+    113             1                          2     
+    114             1                      13616     
+    118             1                          2     
+    119             1                          2     
+    120             1                          2     
+    122             1                          2     
+    124             1                          2     
+    125             1                          2     
+    130             1                    ***0***     
+    131             1                    ***0***     
+    132             1                    ***0***     
+    133             1                    ***0***     
+    139             1                    ***0***     
+    140             1                    ***0***     
+    146             1                          1     
+    147             1                          1     
+    149             1                          1     
+    150             1                          1     
+    153             1                        502     
+    154             1                        501     
+    156             1                        501     
+    157             1                        501     
+    158             1                        501     
+    167             1                          1     
+    167             2                       1000     
+    168             1                       1000     
+    169             1                       1000     
+    170             1                       1000     
+    171             1                       1000     
+    172             1                       1000     
+    177             1                          1     
+    177             2                       1000     
+    178             1                       1000     
+    182             1                    ***0***     
+    183             1                    ***0***     
+    184             1                    ***0***     
+    187             1                       1000     
+    188             1                       1000     
+    189             1                       1000     
+    190             1                       1000     
+    191             1                       1000     
+    192             1                       1000     
+    196             1                          1     
+    197             1                          1     
+    198             1                          1     
+  File D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/sim/public-tests/tb/tests/t_p1_1.sv
+    8               1                          1     
+    9               1                          1     
+    10              1                          1     
+    11              1                          1     
+    11              2                          5     
+    12              1                          5     
+    13              1                          5     
+    14              1                          5     
+    15              1                          5     
+    16              1                          5     
+    17              1                          5     
+    19              1                          1     
+    20              1                          1     
+    20              2                          5     
+    21              1                          5     
+    22              1                          5     
+    23              1                          5     
+    24              1                          5     
+    25              1                          5     
+    27              1                          4     
+  File D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/sim/public-tests/tb/tests/t_p1_2.sv
+    5               1                          1     
+    6               1                          1     
+    7               1                          1     
+    8               1                          1     
+    9               1                          1     
+    10              1                          1     
+    11              1                          1     
+    12              1                          1     
+    13              1                          1     
+  File D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/sim/public-tests/tb/tests/t_p1_3.sv
+    7               1                          1     
+    9               1                          1     
+    10              1                          1     
+    11              1                          5     
+    12              1                          4     
+    12              2                         16     
+    13              1                         16     
+    14              1                          4     
+    15              1                         16     
+    16              1                         16     
+    18              1                          4     
+    19              1                          4     
+    21              1                          5     
+    22              1                          4     
+    23              1                          4     
+    25              1                          1     
+  File D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/sim/public-tests/tb/tests/t_p2_1.sv
+    6               1                          1     
+    8               1                          1     
+    9               1                          1     
+    10              1                          1     
+    11              1                          1     
+    12              1                          1     
+    13              1                          1     
+    14              1                          7     
+    15              1                          6     
+    16              1                          6     
+    17              1                          6     
+    18              1                          6     
+    20              1                          1     
+    21              1                          1     
+    22              1                          1     
+  File D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/sim/public-tests/tb/tests/t_p2_2.sv
+    7               1                          1     
+    8               1                          1     
+    9               1                          1     
+    13              1                          1     
+    14              1                          1     
+    15              1                          1     
+    16              1                          1     
+    17              1                          1     
+    18              1                          1     
+    19              1                          1     
+    20              1                          1     
+    21              1                          1     
+    22              1                          1     
+    23              1                          1     
+    24              1                          1     
+    25              1                          1     
+    26              1                          1     
+    27              1                          1     
+    28              1                          1     
+    29              1                          1     
+    30              1                          1     
+    31              1                          1     
+    32              1                          1     
+  File D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/sim/public-tests/tb/tests/t_p2_3.sv
+    8               1                          1     
+    9               1                          1     
+    10              1                          1     
+    11              1                          5     
+    12              1                          4     
+    13              1                          4     
+    14              1                          4     
+    16              1                          1     
+    17              1                          1     
+    18              1                          1     
+    19              1                          1     
+    20              1                          1     
+    21              1                          1     
+    22              1                          1     
+    23              1                          1     
+    24              1                          1     
+    25              1                          1     
+    26              1                          1     
+  File D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/sim/public-tests/tb/tests/t_p3_1.sv
+    6               1                          1     
+    7               1                          1     
+    8               1                          1     
+    9               1                          1     
+    10              1                          1     
+    11              1                          3     
+    12              1                          2     
+    13              1                          8     
+    14              1                          6     
+    15              1                          6     
+    18              1                          1     
+    19              1                          1     
+  File D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/sim/public-tests/tb/tests/t_p3_2.sv
+    7               1                          1     
+    8               1                          1     
+    13              1                          1     
+    14              1                          1     
+    15              1                          1     
+    16              1                          3     
+    17              1                          2     
+    18              1                          2     
+    19              1                          2     
+    20              1                          2     
+    21              1                          2     
+    22              1                          2     
+    23              1                          2     
+    24              1                          2     
+    26              1                          2     
+    27              1                          2     
+  File D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/sim/public-tests/tb/tests/t_p3_3.sv
+    7               1                          1     
+    8               1                          1     
+    9               1                          1     
+    13              1                          1     
+    14              1                          1     
+    15              1                          1     
+    16              1                          1     
+    18              1                          1     
+    20              1                          1     
+    21              1                          1     
+    22              1                          1     
+    25              1                          1     
+    26              1                          1     
+    27              1                          1     
+    28              1                          1     
+    29              1                          1     
+    30              1                          1     
+    31              1                          1     
+    32              1                          1     
+    33              1                          1     
+    34              1                          1     
+    35              1                          1     
+    36              1                          1     
+    37              1                          1     
+    38              1                          1     
+  File D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/sim/public-tests/tb/tests/t_p3_4.sv
+    6               1                          1     
+    7               1                          1     
+    8               1                          1     
+    9               1                          1     
+    10              1                          1     
+    11              1                          1     
+    13              1                          1     
+    15              1                          1     
+    16              1                          1     
+    19              1                          1     
+    20              1                          2     
+    20              2                          2     
+    21              1                          1     
+    22              1                          1     
+    23              1                          1     
+    24              1                          1     
+    25              1                          1     
+    26              1                          1     
+    27              1                          1     
+    28              1                          1     
+    29              1                          1     
+    30              1                          1     
+  File D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/sim/public-tests/tb/tests/t_p4_1.sv
+    6               1                          1     
+    9               1                          1     
+    10              1                          1     
+    11              1                          1     
+    11              2                          8     
+    12              1                          8     
+    13              1                          8     
+    14              1                          8     
+    15              1                          8     
+    16              1                          8     
+  File D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/sim/public-tests/tb/tests/t_p4_2.sv
+    6               1                          1     
+    7               1                          1     
+    8               1                          1     
+    9               1                          1     
+    10              1                          1     
+    11              1                          1     
+    12              1                          3     
+    13              1                          2     
+    14              1                          2     
+    15              1                          2     
+    16              1                          2     
+    17              1                          2     
+    19              1                          1     
+  File D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/sim/public-tests/tb/tests/t_p4_3.sv
+    6               1                          1     
+    7               1                          1     
+    9               1                          1     
+    10              1                          1     
+    11              1                          3     
+    12              1                          2     
+    13              1                          2     
+    14              1                          2     
+    15              1                          2     
+    16              1                          2     
+  File D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/sim/public-tests/tb/tests/t_p4_4.sv
+    6               1                          1     
+    7               1                          1     
+    8               1                          1     
+    9               1                          1     
+    10              1                          1     
+    11              1                          1     
+    12              1                          1     
+    13              1                          1     
+    14              1                          1     
+    15              1                          1     
+    16              1                          1     
+    17              1                          1     
+    18              1                          1     
+  File D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/sim/public-tests/tb/tests/t_p4_5.sv
+    7               1                          1     
+    8               1                          1     
+    9               1                          1     
+    10              1                          1     
+    12              1                          1     
+    13              1                          1     
+    14              1                          1     
+    15              1                          1     
+    16              1                          1     
+    17              1                          1     
+    18              1                          1     
+    19              1                          1     
+    20              1                          1     
+    21              1                          1     
+    22              1                          1     
+    23              1                          1     
+    24              1                          1     
+    25              1                          1     
+    26              1                          1     
+    27              1                          1     
+    28              1                          1     
+    29              1                          1     
+    30              1                          1     
+    31              1                          1     
+    32              1                          1     
+    33              1                          1     
+    34              1                          1     
+    35              1                          1     
+    36              1                          1     
+    37              1                          1     
+    38              1                          1     
+    39              1                          1     
+    40              1                          1     
+  File D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/sim/public-tests/tb/tests/t_p5_1.sv
+    6               1                          1     
+    7               1                          1     
+    9               1                          1     
+    10              1                          1     
+    11              1                          1     
+    12              1                          1     
+    13              1                          1     
+    14              1                          1     
+    15              1                          1     
+    16              1                          1     
+    17              1                          1     
+    18              1                          1     
+    19              1                          1     
+    20              1                          1     
+    21              1                          1     
+    22              1                          1     
+    23              1                          1     
+  File D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/sim/public-tests/tb/tests/t_p5_2.sv
+    6               1                          1     
+    7               1                          1     
+    8               1                          1     
+    10              1                          1     
+    11              1                          1     
+    12              1                          1     
+    13              1                          1     
+    14              1                          1     
+    15              1                          1     
+    16              1                          1     
+    17              1                          1     
+    18              1                          1     
+    19              1                          1     
+    20              1                          1     
+    21              1                          2     
+    21              2                          2     
+    22              1                          1     
+    23              1                          1     
+  File D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/sim/public-tests/tb/tests/t_p6_1.sv
+    6               1                          1     
+    7               1                          1     
+    8               1                          1     
+    11              1                          1     
+    12              1                          1     
+    13              1                          1     
+    14              1                          1     
+    15              1                          2     
+    15              2                          2     
+    16              1                          1     
+    17              1                          1     
+    18              1                          1     
+    19              1                          1     
+    20              1                          2     
+    20              2                          2     
+    21              1                          1     
+    22              1                          1     
+    23              1                          1     
+    24              1                          2     
+    24              2                          2     
+    25              1                          1     
+    26              1                          1     
+    27              1                          1     
+    28              1                          1     
+    29              1                          1     
+    30              1                          2     
+    30              2                          2     
+    31              1                          1     
+    32              1                          1     
+  File D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/sim/public-tests/tb/tests/t_p6_2.sv
+    9               1                          1     
+    10              1                          1     
+    12              1                          1     
+    13              1                          1     
+    14              1                          1     
+    15              1                          1     
+    16              1                          1     
+    17              1                          1     
+    18              1                          2     
+    18              2                          2     
+    19              1                          1     
+    20              1                          1     
+    21              1                          1     
+    22              1                          1     
+    23              1                          1     
+    24              1                          1     
+    25              1                          1     
+    26              1                          1     
+    27              1                          1     
+    28              1                          1     
+    29              1                          1     
+    30              1                          1     
+    31              1                          1     
+    32              1                          1     
+    33              1                          1     
+    34              1                          1     
+    35              1                          1     
+    36              1                          1     
+    37              1                          1     
+    38              1                          1     
+  File D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/sim/public-tests/tb/tests/t_p7_1.sv
+    6               1                          1     
+    7               1                          1     
+    9               1                          1     
+    10              1                          1     
+    11              1                          1     
+    12              1                          1     
+    15              1                          1     
+    15              2                        100     
+    16              1                        100     
+    17              1                        100     
+    21              1                          1     
+    21              2                        100     
+    22              1                        100     
+    23              1                        100     
+    24              1                        100     
+    28              1                          1     
+    29              1                          1     
+    30              1                          1     
+  File D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/sim/public-tests/tb/tests/t_d1_01.sv
+    5               1                          1     
+    6               1                          1     
+    7               1                          1     
+    8               1                          1     
+    9               1                          1     
+    10              1                          1     
+    11              1                          1     
+    12              1                          1     
+    13              1                          1     
+    14              1                          1     
+    15              1                          1     
+    16              1                          1     
+    17              1                          1     
+    18              1                          1     
+    19              1                          1     
+    20              1                          1     
+  File D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/sim/public-tests/tb/tests/t_d2_01.sv
+    5               1                          1     
+    6               1                          1     
+    9               1                          1     
+    10              1                          1     
+    11              1                          1     
+    12              1                          1     
+    13              1                          1     
+    14              1                          1     
+    16              1                          1     
+    17              1                          1     
+    18              1                          1     
+    19              1                          1     
+    20              1                          1     
+    21              1                          1     
+    22              1                          1     
+    23              1                          1     
+    24              1                          1     
+    25              1                          1     
+    26              1                          1     
+    27              1                          1     
+    28              1                          1     
+    29              1                          1     
+    31              1                          1     
+    32              1                    ***0***     
+    34              1                          1     
+    35              1                    ***0***     
+    36              1                          1     
+    37              1                          1     
+    38              1                          1     
+    39              1                          1     
+    40              1                          1     
+    41              1                          1     
+    42              1                          1     
+    43              1                          1     
+    44              1                    ***0***     
+    46              1                          1     
+  File D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/sim/public-tests/tb/tests/t_d3_01.sv
+    5               1                          1     
+    6               1                          1     
+    7               1                          1     
+    7               2                          7     
+    8               1                          7     
+  File D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/sim/public-tests/tb/tests/t_d4_01.sv
+    5               1                          1     
+    6               1                          1     
+    7               1                          1     
+    8               1                          1     
+  File D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/sim/public-tests/tb/tests/t_d4_02.sv
+    5               1                    ***0***     
+    6               1                          1     
+    7               1                          1     
+    7               2                    ***0***     
+    8               1                          1     
+    8               2                          7     
+    9               1                          7     
+    9               2                         21     
+    10              1                         21     
+    11              1                         21     
+    12              1                         21     
+    12              2                        504     
+    13              1                        504     
+    14              1                        504     
+    15              1                        504     
+    17              1                        504     
+  File D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/sim/public-tests/tb/tests/t_d5_01.sv
+    5               1                          1     
+    6               1                          1     
+    8               1                          1     
+    9               1                          1     
+    10              1                          1     
+    11              1                          1     
+    12              1                          1     
+    13              1                          1     
+    14              1                          1     
+    15              1                          1     
+    16              1                          1     
+    17              1                          1     
+    18              1                          1     
+    19              1                          1     
+    20              1                          1     
+    22              1                          1     
+    23              1                          1     
+    24              1                          1     
+    25              1                          1     
+  File D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/sim/public-tests/tb/tests/t_d6_01.sv
+    5               1                          1     
+    6               1                          1     
+    8               1                          1     
+    9               1                          1     
+    10              1                          1     
+    11              1                          1     
+    12              1                          1     
+    13              1                          1     
+    14              1                          1     
+    15              1                          1     
+    16              1                          1     
+    17              1                          1     
+    18              1                          1     
+    19              1                          1     
+    20              1                          1     
+    21              1                          1     
+    22              1                          1     
+    23              1                          1     
+    24              1                          1     
+    25              1                          1     
+    26              1                          1     
+  File D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/sim/public-tests/tb/tests/t_d7_01.sv
+    5               1                          1     
+    6               1                          1     
+    7               1                          1     
+    8               1                          1     
+    9               1                          1     
+    10              1                          1     
+    11              1                          1     
+
+
+Total Coverage By Instance (filtered view): 77.79%
+
+End time: 09:00:05 on Nov 27,2026, Elapsed time: 0:00:00
+Errors: 0, Warnings: 0

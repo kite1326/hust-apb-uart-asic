@@ -1,0 +1,34 @@
+Questa Altera Starter FPGA Edition-64 vcover 2025.2 Coverage Utility 2025.05 May 31 2025
+Start time: 08:57:35 on Nov 27,2026
+vcover merge merged.ucdb P1.1.ucdb P1.2.ucdb P1.3.ucdb D1.01.ucdb P2.1.ucdb P2.2.ucdb P2.3.ucdb P3.1.ucdb P3.2.ucdb P3.3.ucdb P3.4.ucdb D3.01.ucdb P4.1.ucdb P4.2.ucdb P4.3.ucdb P4.4.ucdb P4.5.ucdb D4.01.ucdb P5.1.ucdb P5.2.ucdb D5.01.ucdb P6.1.ucdb P6.2.ucdb D6.01.ucdb P7.1.ucdb D7.01.ucdb 
+Questa Altera Starter FPGA Edition-64 vcover 2025.2 Coverage Utility 2025.05 May 31 2025
+Merging file P1.1.ucdb
+Merging file P1.2.ucdb
+Merging file P1.3.ucdb
+Merging file D1.01.ucdb
+Merging file P2.1.ucdb
+Merging file P2.2.ucdb
+Merging file P2.3.ucdb
+Merging file P3.1.ucdb
+Merging file P3.2.ucdb
+Merging file P3.3.ucdb
+Merging file P3.4.ucdb
+Merging file D3.01.ucdb
+Merging file P4.1.ucdb
+Merging file P4.2.ucdb
+Merging file P4.3.ucdb
+Merging file P4.4.ucdb
+Merging file P4.5.ucdb
+Merging file D4.01.ucdb
+Merging file P5.1.ucdb
+Merging file P5.2.ucdb
+Merging file D5.01.ucdb
+Merging file P6.1.ucdb
+Merging file P6.2.ucdb
+Merging file D6.01.ucdb
+Merging file P7.1.ucdb
+Merging file D7.01.ucdb
+Writing merged result to merged.ucdb
+
+End time: 08:57:35 on Nov 27,2026, Elapsed time: 0:00:00
+Errors: 0, Warnings: 0

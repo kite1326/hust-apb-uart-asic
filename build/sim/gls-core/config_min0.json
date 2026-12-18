@@ -1,0 +1,21 @@
+{
+  "DESIGN_NAME": "apb_uart",
+  "VERILOG_FILES": [
+    "/rtl/apb_uart.v",
+    "/rtl/apb_slave.v",
+    "/rtl/apb_regs.v",
+    "/rtl/baud_gen.v",
+    "/rtl/uart_tx.v",
+    "/rtl/tx_controller.v",
+    "/rtl/tx_datapath.v",
+    "/rtl/uart_rx.v",
+    "/rtl/rx_controller.v",
+    "/rtl/rx_datapath.v"
+  ],
+  "CLOCK_PORT": "pclk",
+  "CLOCK_PERIOD": 40,
+  "FP_CORE_UTIL": 35,
+  "PL_TARGET_DENSITY_PCT": 55,
+  "PNR_SDC_FILE": "/out/apb_uart_min0.sdc",
+  "SIGNOFF_SDC_FILE": "/out/apb_uart_min0.sdc"
+}

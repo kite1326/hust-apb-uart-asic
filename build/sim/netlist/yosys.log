@@ -1,0 +1,2783 @@
+
+-- Executing script file `build/sim/netlist/synth.ys' --
+
+1. Executing Verilog-2005 frontend: rtl/apb_regs.v
+Parsing Verilog input from `rtl/apb_regs.v' to AST representation.
+Generating RTLIL representation for module `\apb_regs'.
+Successfully finished Verilog frontend.
+
+2. Executing Verilog-2005 frontend: rtl/apb_slave.v
+Parsing Verilog input from `rtl/apb_slave.v' to AST representation.
+Generating RTLIL representation for module `\apb_slave'.
+Successfully finished Verilog frontend.
+
+3. Executing Verilog-2005 frontend: rtl/apb_uart.v
+Parsing Verilog input from `rtl/apb_uart.v' to AST representation.
+Generating RTLIL representation for module `\apb_uart'.
+Successfully finished Verilog frontend.
+
+4. Executing Verilog-2005 frontend: rtl/baud_gen.v
+Parsing Verilog input from `rtl/baud_gen.v' to AST representation.
+Generating RTLIL representation for module `\baud_gen'.
+Successfully finished Verilog frontend.
+
+5. Executing Verilog-2005 frontend: rtl/rx_controller.v
+Parsing Verilog input from `rtl/rx_controller.v' to AST representation.
+Generating RTLIL representation for module `\rx_controller'.
+Successfully finished Verilog frontend.
+
+6. Executing Verilog-2005 frontend: rtl/rx_datapath.v
+Parsing Verilog input from `rtl/rx_datapath.v' to AST representation.
+Generating RTLIL representation for module `\rx_datapath'.
+Successfully finished Verilog frontend.
+
+7. Executing Verilog-2005 frontend: rtl/spi2apb.v
+Parsing Verilog input from `rtl/spi2apb.v' to AST representation.
+Generating RTLIL representation for module `\spi2apb'.
+Successfully finished Verilog frontend.
+
+8. Executing Verilog-2005 frontend: rtl/tt_um_hust_apb_uart.v
+Parsing Verilog input from `rtl/tt_um_hust_apb_uart.v' to AST representation.
+Generating RTLIL representation for module `\tt_um_hust_apb_uart'.
+Successfully finished Verilog frontend.
+
+9. Executing Verilog-2005 frontend: rtl/tx_controller.v
+Parsing Verilog input from `rtl/tx_controller.v' to AST representation.
+Generating RTLIL representation for module `\tx_controller'.
+Successfully finished Verilog frontend.
+
+10. Executing Verilog-2005 frontend: rtl/tx_datapath.v
+Parsing Verilog input from `rtl/tx_datapath.v' to AST representation.
+Generating RTLIL representation for module `\tx_datapath'.
+Successfully finished Verilog frontend.
+
+11. Executing Verilog-2005 frontend: rtl/uart_rx.v
+Parsing Verilog input from `rtl/uart_rx.v' to AST representation.
+Generating RTLIL representation for module `\uart_rx'.
+Successfully finished Verilog frontend.
+
+12. Executing Verilog-2005 frontend: rtl/uart_tx.v
+Parsing Verilog input from `rtl/uart_tx.v' to AST representation.
+Generating RTLIL representation for module `\uart_tx'.
+Successfully finished Verilog frontend.
+
+13. Executing SYNTH pass.
+
+13.1. Executing HIERARCHY pass (managing design hierarchy).
+
+13.1.1. Analyzing design hierarchy..
+Top module:  \apb_uart
+Used module:     \uart_rx
+Used module:         \rx_datapath
+Used module:         \rx_controller
+Used module:     \uart_tx
+Used module:         \tx_datapath
+Used module:         \tx_controller
+Used module:     \baud_gen
+Used module:     \apb_regs
+Used module:     \apb_slave
+
+13.1.2. Analyzing design hierarchy..
+Top module:  \apb_uart
+Used module:     \uart_rx
+Used module:         \rx_datapath
+Used module:         \rx_controller
+Used module:     \uart_tx
+Used module:         \tx_datapath
+Used module:         \tx_controller
+Used module:     \baud_gen
+Used module:     \apb_regs
+Used module:     \apb_slave
+Removing unused module `\tt_um_hust_apb_uart'.
+Removing unused module `\spi2apb'.
+Removed 2 unused modules.
+
+13.2. Executing PROC pass (convert processes to netlists).
+
+13.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+13.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 4 switch rules as full_case in process $proc$rtl/tx_datapath.v:44$252 in module tx_datapath.
+Marked 7 switch rules as full_case in process $proc$rtl/tx_controller.v:101$239 in module tx_controller.
+Marked 9 switch rules as full_case in process $proc$rtl/tx_controller.v:55$222 in module tx_controller.
+Marked 2 switch rules as full_case in process $proc$rtl/tx_controller.v:40$220 in module tx_controller.
+Marked 6 switch rules as full_case in process $proc$rtl/rx_datapath.v:57$134 in module rx_datapath.
+Marked 1 switch rules as full_case in process $proc$rtl/rx_datapath.v:49$131 in module rx_datapath.
+Marked 7 switch rules as full_case in process $proc$rtl/rx_controller.v:45$95 in module rx_controller.
+Marked 2 switch rules as full_case in process $proc$rtl/rx_controller.v:35$93 in module rx_controller.
+Marked 3 switch rules as full_case in process $proc$rtl/baud_gen.v:21$87 in module baud_gen.
+Marked 1 switch rules as full_case in process $proc$rtl/apb_slave.v:39$34 in module apb_slave.
+Marked 2 switch rules as full_case in process $proc$rtl/apb_regs.v:142$25 in module apb_regs.
+Marked 3 switch rules as full_case in process $proc$rtl/apb_regs.v:107$21 in module apb_regs.
+Marked 2 switch rules as full_case in process $proc$rtl/apb_regs.v:76$19 in module apb_regs.
+Marked 1 switch rules as full_case in process $proc$rtl/apb_regs.v:62$18 in module apb_regs.
+Removed a total of 0 dead cases.
+
+13.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 10 redundant assignments.
+Promoted 8 assignments to connections.
+
+13.2.4. Executing PROC_INIT pass (extract init attributes).
+
+13.2.5. Executing PROC_ARST pass (detect async resets in processes).
+Found async reset \presetn in `\tx_datapath.$proc$rtl/tx_datapath.v:44$252'.
+Found async reset \presetn in `\tx_controller.$proc$rtl/tx_controller.v:40$220'.
+Found async reset \presetn in `\rx_datapath.$proc$rtl/rx_datapath.v:57$134'.
+Found async reset \presetn in `\rx_datapath.$proc$rtl/rx_datapath.v:49$131'.
+Found async reset \presetn in `\rx_controller.$proc$rtl/rx_controller.v:35$93'.
+Found async reset \presetn in `\baud_gen.$proc$rtl/baud_gen.v:21$87'.
+Found async reset \presetn in `\apb_regs.$proc$rtl/apb_regs.v:142$25'.
+Found async reset \presetn in `\apb_regs.$proc$rtl/apb_regs.v:107$21'.
+Found async reset \presetn in `\apb_regs.$proc$rtl/apb_regs.v:76$19'.
+
+13.2.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~56 debug messages>
+
+13.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\tx_datapath.$proc$rtl/tx_datapath.v:44$252'.
+     1/6: $0\tx[0:0]
+     2/6: $0\data_latched[7:0]
+     3/6: $0\parity_bit[0:0]
+     4/6: $0\first_stop_done[0:0]
+     5/6: $0\bit_idx[2:0]
+     6/6: $0\tick_cnt[3:0]
+Creating decoders for process `\tx_controller.$proc$rtl/tx_controller.v:101$239'.
+     1/7: $7\next_tx[0:0]
+     2/7: $6\next_tx[0:0]
+     3/7: $5\next_tx[0:0]
+     4/7: $4\next_tx[0:0]
+     5/7: $3\next_tx[0:0]
+     6/7: $2\next_tx[0:0]
+     7/7: $1\next_tx[0:0]
+Creating decoders for process `\tx_controller.$proc$rtl/tx_controller.v:55$222'.
+     1/9: $9\next_state[2:0]
+     2/9: $8\next_state[2:0]
+     3/9: $7\next_state[2:0]
+     4/9: $6\next_state[2:0]
+     5/9: $5\next_state[2:0]
+     6/9: $4\next_state[2:0]
+     7/9: $3\next_state[2:0]
+     8/9: $2\next_state[2:0]
+     9/9: $1\next_state[2:0]
+Creating decoders for process `\tx_controller.$proc$rtl/tx_controller.v:40$220'.
+     1/2: $0\state[2:0]
+     2/2: $0\cts_sync[1:0]
+Creating decoders for process `\rx_datapath.$proc$rtl/rx_datapath.v:57$134'.
+     1/14: $4$lookahead\rx_data$133[7:0]$145
+     2/14: $3$bitselwrite$pos$rtl/rx_datapath.v:97$120[2:0]$144
+     3/14: $3$lookahead\rx_data$133[7:0]$143
+     4/14: $0\rx_valid[0:0]
+     5/14: $2$lookahead\rx_data$133[7:0]$141
+     6/14: $2$bitselwrite$pos$rtl/rx_datapath.v:97$120[2:0]$140
+     7/14: $1$lookahead\rx_data$133[7:0]$139
+     8/14: $1$bitselwrite$pos$rtl/rx_datapath.v:97$120[2:0]$138
+     9/14: $0\first_stop_done[0:0]
+    10/14: $0\bit_idx[2:0]
+    11/14: $0\tick_cnt[3:0]
+    12/14: $0\rx_previous_tick[0:0]
+    13/14: $0\rx_frame_err[0:0]
+    14/14: $0\rx_parity_err[0:0]
+Creating decoders for process `\rx_datapath.$proc$rtl/rx_datapath.v:49$131'.
+     1/1: $0\rx_sync[1:0]
+Creating decoders for process `\rx_controller.$proc$rtl/rx_controller.v:45$95'.
+     1/7: $7\next_state[2:0]
+     2/7: $6\next_state[2:0]
+     3/7: $5\next_state[2:0]
+     4/7: $4\next_state[2:0]
+     5/7: $3\next_state[2:0]
+     6/7: $2\next_state[2:0]
+     7/7: $1\next_state[2:0]
+Creating decoders for process `\rx_controller.$proc$rtl/rx_controller.v:35$93'.
+     1/1: $0\state[2:0]
+Creating decoders for process `\baud_gen.$proc$rtl/baud_gen.v:21$87'.
+     1/3: $0\tick[0:0]
+     2/3: $0\cnt[11:0]
+     3/3: $0\acc[3:0]
+Creating decoders for process `\apb_slave.$proc$rtl/apb_slave.v:39$34'.
+     1/1: $1\reg_sel[2:0]
+Creating decoders for process `\apb_regs.$proc$rtl/apb_regs.v:142$25'.
+     1/2: $0\irq[0:0]
+     2/2: $0\rts_reset_hold[0:0]
+Creating decoders for process `\apb_regs.$proc$rtl/apb_regs.v:107$21'.
+     1/5: $0\overrun[0:0]
+     2/5: $0\frame_err[0:0]
+     3/5: $0\rxdata_reg[7:0]
+     4/5: $0\parity_err[0:0]
+     5/5: $0\rx_done[0:0]
+Creating decoders for process `\apb_regs.$proc$rtl/apb_regs.v:76$19'.
+     1/6: $0\div_int[11:0] [11:8]
+     2/6: $0\div_int[11:0] [7:0]
+     3/6: $0\div_frac[3:0]
+     4/6: $0\ier[2:0]
+     5/6: $0\cfg[6:0]
+     6/6: $0\tx_data[7:0]
+Creating decoders for process `\apb_regs.$proc$rtl/apb_regs.v:62$18'.
+     1/1: $1\reg_rdata[31:0]
+
+13.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `\tx_controller.\next_tx' from process `\tx_controller.$proc$rtl/tx_controller.v:101$239'.
+No latch inferred for signal `\tx_controller.\next_state' from process `\tx_controller.$proc$rtl/tx_controller.v:55$222'.
+No latch inferred for signal `\rx_controller.\next_state' from process `\rx_controller.$proc$rtl/rx_controller.v:45$95'.
+No latch inferred for signal `\apb_slave.\reg_sel' from process `\apb_slave.$proc$rtl/apb_slave.v:39$34'.
+No latch inferred for signal `\apb_regs.\reg_rdata' from process `\apb_regs.$proc$rtl/apb_regs.v:62$18'.
+
+13.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\tx_datapath.\tx' using process `\tx_datapath.$proc$rtl/tx_datapath.v:44$252'.
+  created $adff cell `$procdff$764' with positive edge clock and positive level reset.
+Creating register for signal `\tx_datapath.\tick_cnt' using process `\tx_datapath.$proc$rtl/tx_datapath.v:44$252'.
+  created $adff cell `$procdff$769' with positive edge clock and positive level reset.
+Creating register for signal `\tx_datapath.\bit_idx' using process `\tx_datapath.$proc$rtl/tx_datapath.v:44$252'.
+  created $adff cell `$procdff$774' with positive edge clock and positive level reset.
+Creating register for signal `\tx_datapath.\first_stop_done' using process `\tx_datapath.$proc$rtl/tx_datapath.v:44$252'.
+  created $adff cell `$procdff$779' with positive edge clock and positive level reset.
+Creating register for signal `\tx_datapath.\parity_bit' using process `\tx_datapath.$proc$rtl/tx_datapath.v:44$252'.
+  created $adff cell `$procdff$784' with positive edge clock and positive level reset.
+Creating register for signal `\tx_datapath.\data_latched' using process `\tx_datapath.$proc$rtl/tx_datapath.v:44$252'.
+  created $adff cell `$procdff$789' with positive edge clock and positive level reset.
+Creating register for signal `\tx_controller.\state' using process `\tx_controller.$proc$rtl/tx_controller.v:40$220'.
+  created $adff cell `$procdff$794' with positive edge clock and positive level reset.
+Creating register for signal `\tx_controller.\cts_sync' using process `\tx_controller.$proc$rtl/tx_controller.v:40$220'.
+  created $adff cell `$procdff$799' with positive edge clock and positive level reset.
+Creating register for signal `\rx_datapath.\rx_data' using process `\rx_datapath.$proc$rtl/rx_datapath.v:57$134'.
+  created $adff cell `$procdff$804' with positive edge clock and positive level reset.
+Creating register for signal `\rx_datapath.\rx_valid' using process `\rx_datapath.$proc$rtl/rx_datapath.v:57$134'.
+  created $adff cell `$procdff$809' with positive edge clock and positive level reset.
+Creating register for signal `\rx_datapath.\rx_parity_err' using process `\rx_datapath.$proc$rtl/rx_datapath.v:57$134'.
+  created $adff cell `$procdff$814' with positive edge clock and positive level reset.
+Creating register for signal `\rx_datapath.\rx_frame_err' using process `\rx_datapath.$proc$rtl/rx_datapath.v:57$134'.
+  created $adff cell `$procdff$819' with positive edge clock and positive level reset.
+Creating register for signal `\rx_datapath.\rx_previous_tick' using process `\rx_datapath.$proc$rtl/rx_datapath.v:57$134'.
+  created $adff cell `$procdff$824' with positive edge clock and positive level reset.
+Creating register for signal `\rx_datapath.\tick_cnt' using process `\rx_datapath.$proc$rtl/rx_datapath.v:57$134'.
+  created $adff cell `$procdff$829' with positive edge clock and positive level reset.
+Creating register for signal `\rx_datapath.\bit_idx' using process `\rx_datapath.$proc$rtl/rx_datapath.v:57$134'.
+  created $adff cell `$procdff$834' with positive edge clock and positive level reset.
+Creating register for signal `\rx_datapath.\first_stop_done' using process `\rx_datapath.$proc$rtl/rx_datapath.v:57$134'.
+  created $adff cell `$procdff$839' with positive edge clock and positive level reset.
+Creating register for signal `\rx_datapath.$bitselwrite$pos$rtl/rx_datapath.v:97$120' using process `\rx_datapath.$proc$rtl/rx_datapath.v:57$134'.
+  created $adff cell `$procdff$844' with positive edge clock and positive level reset.
+Creating register for signal `\rx_datapath.$lookahead\rx_data$133' using process `\rx_datapath.$proc$rtl/rx_datapath.v:57$134'.
+  created $adff cell `$procdff$849' with positive edge clock and positive level reset.
+Creating register for signal `\rx_datapath.\rx_sync' using process `\rx_datapath.$proc$rtl/rx_datapath.v:49$131'.
+  created $adff cell `$procdff$854' with positive edge clock and positive level reset.
+Creating register for signal `\rx_controller.\state' using process `\rx_controller.$proc$rtl/rx_controller.v:35$93'.
+  created $adff cell `$procdff$859' with positive edge clock and positive level reset.
+Creating register for signal `\baud_gen.\tick' using process `\baud_gen.$proc$rtl/baud_gen.v:21$87'.
+  created $adff cell `$procdff$864' with positive edge clock and positive level reset.
+Creating register for signal `\baud_gen.\cnt' using process `\baud_gen.$proc$rtl/baud_gen.v:21$87'.
+  created $adff cell `$procdff$869' with positive edge clock and positive level reset.
+Creating register for signal `\baud_gen.\acc' using process `\baud_gen.$proc$rtl/baud_gen.v:21$87'.
+  created $adff cell `$procdff$874' with positive edge clock and positive level reset.
+Creating register for signal `\apb_regs.\irq' using process `\apb_regs.$proc$rtl/apb_regs.v:142$25'.
+  created $adff cell `$procdff$879' with positive edge clock and positive level reset.
+Creating register for signal `\apb_regs.\rts_reset_hold' using process `\apb_regs.$proc$rtl/apb_regs.v:142$25'.
+  created $adff cell `$procdff$884' with positive edge clock and positive level reset.
+Creating register for signal `\apb_regs.\rx_done' using process `\apb_regs.$proc$rtl/apb_regs.v:107$21'.
+  created $adff cell `$procdff$889' with positive edge clock and positive level reset.
+Creating register for signal `\apb_regs.\parity_err' using process `\apb_regs.$proc$rtl/apb_regs.v:107$21'.
+  created $adff cell `$procdff$894' with positive edge clock and positive level reset.
+Creating register for signal `\apb_regs.\rxdata_reg' using process `\apb_regs.$proc$rtl/apb_regs.v:107$21'.
+  created $adff cell `$procdff$899' with positive edge clock and positive level reset.
+Creating register for signal `\apb_regs.\frame_err' using process `\apb_regs.$proc$rtl/apb_regs.v:107$21'.
+  created $adff cell `$procdff$904' with positive edge clock and positive level reset.
+Creating register for signal `\apb_regs.\overrun' using process `\apb_regs.$proc$rtl/apb_regs.v:107$21'.
+  created $adff cell `$procdff$909' with positive edge clock and positive level reset.
+Creating register for signal `\apb_regs.\tx_data' using process `\apb_regs.$proc$rtl/apb_regs.v:76$19'.
+  created $adff cell `$procdff$914' with positive edge clock and positive level reset.
+Creating register for signal `\apb_regs.\cfg' using process `\apb_regs.$proc$rtl/apb_regs.v:76$19'.
+  created $adff cell `$procdff$919' with positive edge clock and positive level reset.
+Creating register for signal `\apb_regs.\div_int' using process `\apb_regs.$proc$rtl/apb_regs.v:76$19'.
+  created $adff cell `$procdff$924' with positive edge clock and positive level reset.
+Creating register for signal `\apb_regs.\div_frac' using process `\apb_regs.$proc$rtl/apb_regs.v:76$19'.
+  created $adff cell `$procdff$929' with positive edge clock and positive level reset.
+Creating register for signal `\apb_regs.\ier' using process `\apb_regs.$proc$rtl/apb_regs.v:76$19'.
+  created $adff cell `$procdff$934' with positive edge clock and positive level reset.
+
+13.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+13.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 6 empty switches in `\tx_datapath.$proc$rtl/tx_datapath.v:44$252'.
+Removing empty process `tx_datapath.$proc$rtl/tx_datapath.v:44$252'.
+Found and cleaned up 7 empty switches in `\tx_controller.$proc$rtl/tx_controller.v:101$239'.
+Removing empty process `tx_controller.$proc$rtl/tx_controller.v:101$239'.
+Found and cleaned up 9 empty switches in `\tx_controller.$proc$rtl/tx_controller.v:55$222'.
+Removing empty process `tx_controller.$proc$rtl/tx_controller.v:55$222'.
+Found and cleaned up 1 empty switch in `\tx_controller.$proc$rtl/tx_controller.v:40$220'.
+Removing empty process `tx_controller.$proc$rtl/tx_controller.v:40$220'.
+Found and cleaned up 8 empty switches in `\rx_datapath.$proc$rtl/rx_datapath.v:57$134'.
+Removing empty process `rx_datapath.$proc$rtl/rx_datapath.v:57$134'.
+Removing empty process `rx_datapath.$proc$rtl/rx_datapath.v:49$131'.
+Found and cleaned up 7 empty switches in `\rx_controller.$proc$rtl/rx_controller.v:45$95'.
+Removing empty process `rx_controller.$proc$rtl/rx_controller.v:45$95'.
+Found and cleaned up 1 empty switch in `\rx_controller.$proc$rtl/rx_controller.v:35$93'.
+Removing empty process `rx_controller.$proc$rtl/rx_controller.v:35$93'.
+Found and cleaned up 2 empty switches in `\baud_gen.$proc$rtl/baud_gen.v:21$87'.
+Removing empty process `baud_gen.$proc$rtl/baud_gen.v:21$87'.
+Found and cleaned up 1 empty switch in `\apb_slave.$proc$rtl/apb_slave.v:39$34'.
+Removing empty process `apb_slave.$proc$rtl/apb_slave.v:39$34'.
+Found and cleaned up 1 empty switch in `\apb_regs.$proc$rtl/apb_regs.v:142$25'.
+Removing empty process `apb_regs.$proc$rtl/apb_regs.v:142$25'.
+Found and cleaned up 4 empty switches in `\apb_regs.$proc$rtl/apb_regs.v:107$21'.
+Removing empty process `apb_regs.$proc$rtl/apb_regs.v:107$21'.
+Found and cleaned up 8 empty switches in `\apb_regs.$proc$rtl/apb_regs.v:76$19'.
+Removing empty process `apb_regs.$proc$rtl/apb_regs.v:76$19'.
+Found and cleaned up 1 empty switch in `\apb_regs.$proc$rtl/apb_regs.v:62$18'.
+Removing empty process `apb_regs.$proc$rtl/apb_regs.v:62$18'.
+Cleaned up 56 empty switches.
+
+13.2.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module tx_datapath.
+<suppressed ~12 debug messages>
+Optimizing module tx_controller.
+<suppressed ~11 debug messages>
+Optimizing module uart_tx.
+Optimizing module uart_rx.
+Optimizing module rx_datapath.
+<suppressed ~22 debug messages>
+Optimizing module rx_controller.
+<suppressed ~5 debug messages>
+Optimizing module baud_gen.
+<suppressed ~6 debug messages>
+Optimizing module apb_uart.
+Optimizing module apb_slave.
+<suppressed ~4 debug messages>
+Optimizing module apb_regs.
+<suppressed ~26 debug messages>
+
+13.3. Executing OPT_EXPR pass (perform const folding).
+Optimizing module tx_datapath.
+Optimizing module tx_controller.
+Optimizing module uart_tx.
+Optimizing module uart_rx.
+Optimizing module rx_datapath.
+Optimizing module rx_controller.
+Optimizing module baud_gen.
+Optimizing module apb_uart.
+Optimizing module apb_slave.
+Optimizing module apb_regs.
+
+13.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \tx_datapath..
+Finding unused cells or wires in module \tx_controller..
+Finding unused cells or wires in module \uart_tx..
+Finding unused cells or wires in module \uart_rx..
+Finding unused cells or wires in module \rx_datapath..
+Finding unused cells or wires in module \rx_controller..
+Finding unused cells or wires in module \baud_gen..
+Finding unused cells or wires in module \apb_uart..
+Finding unused cells or wires in module \apb_slave..
+Finding unused cells or wires in module \apb_regs..
+Removed 52 unused cells and 334 unused wires.
+<suppressed ~61 debug messages>
+
+13.5. Executing CHECK pass (checking for obvious problems).
+Checking module apb_regs...
+Checking module apb_slave...
+Checking module apb_uart...
+Checking module baud_gen...
+Checking module rx_controller...
+Checking module rx_datapath...
+Checking module tx_controller...
+Checking module tx_datapath...
+Checking module uart_rx...
+Checking module uart_tx...
+Found and reported 0 problems.
+
+13.6. Executing OPT pass (performing simple optimizations).
+
+13.6.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module apb_regs.
+Optimizing module apb_slave.
+Optimizing module apb_uart.
+Optimizing module baud_gen.
+Optimizing module rx_controller.
+Optimizing module rx_datapath.
+Optimizing module tx_controller.
+Optimizing module tx_datapath.
+Optimizing module uart_rx.
+Optimizing module uart_tx.
+
+13.6.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\apb_regs'.
+<suppressed ~24 debug messages>
+Finding identical cells in module `\apb_slave'.
+<suppressed ~12 debug messages>
+Finding identical cells in module `\apb_uart'.
+Finding identical cells in module `\baud_gen'.
+Finding identical cells in module `\rx_controller'.
+<suppressed ~45 debug messages>
+Finding identical cells in module `\rx_datapath'.
+<suppressed ~3 debug messages>
+Finding identical cells in module `\tx_controller'.
+<suppressed ~75 debug messages>
+Finding identical cells in module `\tx_datapath'.
+<suppressed ~3 debug messages>
+Finding identical cells in module `\uart_rx'.
+Finding identical cells in module `\uart_tx'.
+Removed a total of 54 cells.
+
+13.6.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \apb_regs..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \apb_slave..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \apb_uart..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \baud_gen..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \rx_controller..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+    dead port 2/2 on $mux $procmux$554.
+    dead port 2/2 on $mux $procmux$561.
+    dead port 2/2 on $mux $procmux$569.
+    dead port 1/2 on $mux $procmux$579.
+    dead port 2/2 on $mux $procmux$581.
+    dead port 2/2 on $mux $procmux$590.
+    dead port 2/2 on $mux $procmux$600.
+Running muxtree optimizer on module \rx_datapath..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+    dead port 1/2 on $mux $procmux$457.
+Running muxtree optimizer on module \tx_controller..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+    dead port 2/2 on $mux $procmux$319.
+    dead port 2/2 on $mux $procmux$328.
+    dead port 2/2 on $mux $procmux$330.
+    dead port 2/2 on $mux $procmux$338.
+    dead port 2/2 on $mux $procmux$347.
+    dead port 2/2 on $mux $procmux$357.
+    dead port 2/2 on $mux $procmux$317.
+    dead port 2/2 on $mux $procmux$370.
+    dead port 2/2 on $mux $procmux$377.
+    dead port 2/2 on $mux $procmux$387.
+    dead port 2/2 on $mux $procmux$389.
+    dead port 2/2 on $mux $procmux$391.
+    dead port 2/2 on $mux $procmux$400.
+    dead port 2/2 on $mux $procmux$402.
+    dead port 2/2 on $mux $procmux$410.
+    dead port 2/2 on $mux $procmux$419.
+    dead port 2/2 on $mux $procmux$429.
+    dead port 2/2 on $mux $procmux$440.
+    dead port 2/2 on $mux $procmux$305.
+    dead port 2/2 on $mux $procmux$315.
+Running muxtree optimizer on module \tx_datapath..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \uart_rx..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \uart_tx..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 28 multiplexer ports.
+<suppressed ~46 debug messages>
+
+13.6.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \apb_regs.
+  Optimizing cells in module \apb_slave.
+  Optimizing cells in module \apb_uart.
+  Optimizing cells in module \baud_gen.
+  Optimizing cells in module \rx_controller.
+  Optimizing cells in module \rx_datapath.
+  Optimizing cells in module \tx_controller.
+  Optimizing cells in module \tx_datapath.
+  Optimizing cells in module \uart_rx.
+  Optimizing cells in module \uart_tx.
+Performed a total of 0 changes.
+
+13.6.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\apb_regs'.
+Finding identical cells in module `\apb_slave'.
+Finding identical cells in module `\apb_uart'.
+Finding identical cells in module `\baud_gen'.
+Finding identical cells in module `\rx_controller'.
+Finding identical cells in module `\rx_datapath'.
+Finding identical cells in module `\tx_controller'.
+Finding identical cells in module `\tx_datapath'.
+Finding identical cells in module `\uart_rx'.
+Finding identical cells in module `\uart_tx'.
+Removed a total of 0 cells.
+
+13.6.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+13.6.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \apb_regs..
+Finding unused cells or wires in module \apb_slave..
+Finding unused cells or wires in module \apb_uart..
+Finding unused cells or wires in module \baud_gen..
+Finding unused cells or wires in module \rx_controller..
+Finding unused cells or wires in module \rx_datapath..
+Finding unused cells or wires in module \tx_controller..
+Finding unused cells or wires in module \tx_datapath..
+Finding unused cells or wires in module \uart_rx..
+Finding unused cells or wires in module \uart_tx..
+Removed 0 unused cells and 82 unused wires.
+<suppressed ~6 debug messages>
+
+13.6.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module apb_regs.
+Optimizing module apb_slave.
+Optimizing module apb_uart.
+Optimizing module baud_gen.
+Optimizing module rx_controller.
+Optimizing module rx_datapath.
+Optimizing module tx_controller.
+Optimizing module tx_datapath.
+Optimizing module uart_rx.
+Optimizing module uart_tx.
+
+13.6.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+13.6.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \apb_regs..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \apb_slave..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \apb_uart..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \baud_gen..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \rx_controller..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \rx_datapath..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \tx_controller..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \tx_datapath..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \uart_rx..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \uart_tx..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+<suppressed ~46 debug messages>
+
+13.6.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \apb_regs.
+  Optimizing cells in module \apb_slave.
+  Optimizing cells in module \apb_uart.
+  Optimizing cells in module \baud_gen.
+  Optimizing cells in module \rx_controller.
+  Optimizing cells in module \rx_datapath.
+  Optimizing cells in module \tx_controller.
+  Optimizing cells in module \tx_datapath.
+  Optimizing cells in module \uart_rx.
+  Optimizing cells in module \uart_tx.
+Performed a total of 0 changes.
+
+13.6.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\apb_regs'.
+Finding identical cells in module `\apb_slave'.
+Finding identical cells in module `\apb_uart'.
+Finding identical cells in module `\baud_gen'.
+Finding identical cells in module `\rx_controller'.
+Finding identical cells in module `\rx_datapath'.
+Finding identical cells in module `\tx_controller'.
+Finding identical cells in module `\tx_datapath'.
+Finding identical cells in module `\uart_rx'.
+Finding identical cells in module `\uart_tx'.
+Removed a total of 0 cells.
+
+13.6.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+13.6.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \apb_regs..
+Finding unused cells or wires in module \apb_slave..
+Finding unused cells or wires in module \apb_uart..
+Finding unused cells or wires in module \baud_gen..
+Finding unused cells or wires in module \rx_controller..
+Finding unused cells or wires in module \rx_datapath..
+Finding unused cells or wires in module \tx_controller..
+Finding unused cells or wires in module \tx_datapath..
+Finding unused cells or wires in module \uart_rx..
+Finding unused cells or wires in module \uart_tx..
+
+13.6.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module apb_regs.
+Optimizing module apb_slave.
+Optimizing module apb_uart.
+Optimizing module baud_gen.
+Optimizing module rx_controller.
+Optimizing module rx_datapath.
+Optimizing module tx_controller.
+Optimizing module tx_datapath.
+Optimizing module uart_rx.
+Optimizing module uart_tx.
+
+13.6.16. Finished OPT passes. (There is nothing left to do.)
+
+13.7. Executing FSM pass (extract and optimize FSM).
+
+13.7.1. Executing FSM_DETECT pass (finding FSMs in design).
+Found FSM state register rx_controller.state.
+Found FSM state register tx_controller.state.
+
+13.7.2. Executing FSM_EXTRACT pass (extracting FSM from design).
+Extracting FSM `\state' from module `\rx_controller'.
+  found $adff cell for state register: $procdff$859
+  root of input selection tree: $0\state[2:0]
+  found reset state: 3'000 (from async reset)
+  found ctrl input: \soft_rst
+  found ctrl input: $eq$rtl/rx_controller.v:85$113_Y
+  found ctrl input: $eq$rtl/rx_controller.v:84$111_Y
+  found ctrl input: $eq$rtl/rx_controller.v:83$109_Y
+  found ctrl input: $eq$rtl/rx_controller.v:81$103_Y
+  found ctrl input: $eq$rtl/rx_controller.v:81$102_Y
+  found ctrl input: $logic_and$rtl/rx_controller.v:72$101_Y
+  found ctrl input: \sample_parity
+  found state code: 3'100
+  found ctrl input: $logic_and$rtl/rx_controller.v:62$99_Y
+  found ctrl input: \parity_enable
+  found state code: 3'011
+  found ctrl input: \rx_disable
+  found ctrl input: \start_sample
+  found ctrl input: \rx_low
+  found state code: 3'010
+  found ctrl input: $logic_and$rtl/rx_controller.v:50$97_Y
+  found state code: 3'001
+  found ctrl output: $eq$rtl/rx_controller.v:81$102_Y
+  found ctrl output: $eq$rtl/rx_controller.v:81$103_Y
+  found ctrl output: $eq$rtl/rx_controller.v:83$109_Y
+  found ctrl output: $eq$rtl/rx_controller.v:84$111_Y
+  found ctrl output: $eq$rtl/rx_controller.v:85$113_Y
+  ctrl inputs: { $logic_and$rtl/rx_controller.v:72$101_Y $logic_and$rtl/rx_controller.v:62$99_Y $logic_and$rtl/rx_controller.v:50$97_Y \sample_parity \rx_low \start_sample \parity_enable \rx_disable \soft_rst }
+  ctrl outputs: { $eq$rtl/rx_controller.v:85$113_Y $eq$rtl/rx_controller.v:84$111_Y $eq$rtl/rx_controller.v:83$109_Y $eq$rtl/rx_controller.v:81$103_Y $eq$rtl/rx_controller.v:81$102_Y $0\state[2:0] }
+  transition:      3'000 9'--0-----0 ->      3'000 8'00001000
+  transition:      3'000 9'--1-----0 ->      3'001 8'00001001
+  transition:      3'000 9'--------1 ->      3'000 8'00001000
+  transition:      3'100 9'0-------0 ->      3'100 8'10000100
+  transition:      3'100 9'1-------0 ->      3'000 8'10000000
+  transition:      3'100 9'--------1 ->      3'000 8'10000000
+  transition:      3'010 9'-0------0 ->      3'010 8'00100010
+  transition:      3'010 9'-1----0-0 ->      3'100 8'00100100
+  transition:      3'010 9'-1----1-0 ->      3'011 8'00100011
+  transition:      3'010 9'--------1 ->      3'000 8'00100000
+  transition:      3'001 9'-----0-00 ->      3'001 8'00010001
+  transition:      3'001 9'----01-00 ->      3'000 8'00010000
+  transition:      3'001 9'----11-00 ->      3'010 8'00010010
+  transition:      3'001 9'-------10 ->      3'000 8'00010000
+  transition:      3'001 9'--------1 ->      3'000 8'00010000
+  transition:      3'011 9'---0----0 ->      3'011 8'01000011
+  transition:      3'011 9'---1----0 ->      3'100 8'01000100
+  transition:      3'011 9'--------1 ->      3'000 8'01000000
+Extracting FSM `\state' from module `\tx_controller'.
+  found $adff cell for state register: $procdff$794
+  root of input selection tree: $0\state[2:0]
+  found reset state: 3'000 (from async reset)
+  found ctrl input: \soft_rst
+  found ctrl input: $eq$rtl/tx_controller.v:99$237_Y
+  found ctrl input: $procmux$306_CMP
+  found ctrl input: $eq$rtl/tx_controller.v:98$233_Y
+  found ctrl input: $procmux$348_CMP
+  found ctrl input: $eq$rtl/tx_controller.v:97$231_Y
+  found ctrl input: \tx_done
+  found ctrl input: $logic_and$rtl/tx_controller.v:86$226_Y
+  found ctrl input: \bit_done
+  found state code: 3'101
+  found ctrl input: \last_data
+  found state code: 3'011
+  found ctrl input: \parity_enable
+  found state code: 3'100
+  found ctrl input: $logic_and$rtl/tx_controller.v:109$241_Y
+  found state code: 3'010
+  found ctrl input: \load_data
+  found state code: 3'001
+  found ctrl output: $procmux$348_CMP
+  found ctrl output: $procmux$306_CMP
+  found ctrl output: \tx_done
+  found ctrl output: $eq$rtl/tx_controller.v:97$231_Y
+  found ctrl output: $eq$rtl/tx_controller.v:98$233_Y
+  found ctrl output: $eq$rtl/tx_controller.v:99$237_Y
+  ctrl inputs: { $logic_and$rtl/tx_controller.v:109$241_Y $logic_and$rtl/tx_controller.v:86$226_Y \load_data \bit_done \last_data \parity_enable \soft_rst }
+  ctrl outputs: { $eq$rtl/tx_controller.v:99$237_Y $eq$rtl/tx_controller.v:98$233_Y $eq$rtl/tx_controller.v:97$231_Y $procmux$306_CMP $procmux$348_CMP $0\state[2:0] \tx_done }
+  transition:      3'000 7'--0---0 ->      3'000 9'000000001
+  transition:      3'000 7'--1---0 ->      3'001 9'000000011
+  transition:      3'000 7'------1 ->      3'000 9'000000001
+  transition:      3'100 7'---0--0 ->      3'100 9'000101000
+  transition:      3'100 7'---1--0 ->      3'101 9'000101010
+  transition:      3'100 7'------1 ->      3'000 9'000100000
+  transition:      3'010 7'---0--0 ->      3'010 9'000010100
+  transition:      3'010 7'---1--0 ->      3'011 9'000010110
+  transition:      3'010 7'------1 ->      3'000 9'000010000
+  transition:      3'001 7'0-----0 ->      3'001 9'001000010
+  transition:      3'001 7'1-----0 ->      3'010 9'001000100
+  transition:      3'001 7'------1 ->      3'000 9'001000000
+  transition:      3'101 7'-0----0 ->      3'101 9'100001010
+  transition:      3'101 7'-1----0 ->      3'000 9'100000000
+  transition:      3'101 7'------1 ->      3'000 9'100000000
+  transition:      3'011 7'---0--0 ->      3'011 9'010000110
+  transition:      3'011 7'---10-0 ->      3'011 9'010000110
+  transition:      3'011 7'---1100 ->      3'101 9'010001010
+  transition:      3'011 7'---1110 ->      3'100 9'010001000
+  transition:      3'011 7'------1 ->      3'000 9'010000000
+
+13.7.3. Executing FSM_OPT pass (simple optimizations of FSMs).
+Optimizing FSM `$fsm$\state$935' from module `\rx_controller'.
+Optimizing FSM `$fsm$\state$942' from module `\tx_controller'.
+
+13.7.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \apb_regs..
+Finding unused cells or wires in module \apb_slave..
+Finding unused cells or wires in module \apb_uart..
+Finding unused cells or wires in module \baud_gen..
+Finding unused cells or wires in module \rx_controller..
+Finding unused cells or wires in module \rx_datapath..
+Finding unused cells or wires in module \tx_controller..
+Finding unused cells or wires in module \tx_datapath..
+Finding unused cells or wires in module \uart_rx..
+Finding unused cells or wires in module \uart_tx..
+Removed 23 unused cells and 23 unused wires.
+<suppressed ~26 debug messages>
+
+13.7.5. Executing FSM_OPT pass (simple optimizations of FSMs).
+Optimizing FSM `$fsm$\state$935' from module `\rx_controller'.
+Optimizing FSM `$fsm$\state$942' from module `\tx_controller'.
+  Removing unused output signal $0\state[2:0] [0].
+  Removing unused output signal $0\state[2:0] [1].
+  Removing unused output signal $0\state[2:0] [2].
+
+13.7.6. Executing FSM_RECODE pass (re-assigning FSM state encoding).
+Recoding FSM `$fsm$\state$935' from module `\rx_controller' using `auto' encoding:
+  mapping auto encoding to `one-hot` for this FSM.
+  000 -> ----1
+  100 -> ---1-
+  010 -> --1--
+  001 -> -1---
+  011 -> 1----
+Recoding FSM `$fsm$\state$942' from module `\tx_controller' using `auto' encoding:
+  mapping auto encoding to `one-hot` for this FSM.
+  000 -> -----1
+  100 -> ----1-
+  010 -> ---1--
+  001 -> --1---
+  101 -> -1----
+  011 -> 1-----
+
+13.7.7. Executing FSM_INFO pass (dumping all available information on FSM cells).
+
+FSM `$fsm$\state$935' from module `rx_controller':
+-------------------------------------
+
+  Information on FSM $fsm$\state$935 (\state):
+
+  Number of input signals:    9
+  Number of output signals:   8
+  Number of state bits:       5
+
+  Input signals:
+    0: \soft_rst
+    1: \rx_disable
+    2: \parity_enable
+    3: \start_sample
+    4: \rx_low
+    5: \sample_parity
+    6: $logic_and$rtl/rx_controller.v:50$97_Y
+    7: $logic_and$rtl/rx_controller.v:62$99_Y
+    8: $logic_and$rtl/rx_controller.v:72$101_Y
+
+  Output signals:
+    0: $0\state[2:0] [0]
+    1: $0\state[2:0] [1]
+    2: $0\state[2:0] [2]
+    3: $eq$rtl/rx_controller.v:81$102_Y
+    4: $eq$rtl/rx_controller.v:81$103_Y
+    5: $eq$rtl/rx_controller.v:83$109_Y
+    6: $eq$rtl/rx_controller.v:84$111_Y
+    7: $eq$rtl/rx_controller.v:85$113_Y
+
+  State encoding:
+    0:    5'----1  <RESET STATE>
+    1:    5'---1-
+    2:    5'--1--
+    3:    5'-1---
+    4:    5'1----
+
+  Transition Table (state_in, ctrl_in, state_out, ctrl_out):
+      0:     0 9'--0-----0   ->     0 8'00001000
+      1:     0 9'--------1   ->     0 8'00001000
+      2:     0 9'--1-----0   ->     3 8'00001001
+      3:     1 9'1-------0   ->     0 8'10000000
+      4:     1 9'--------1   ->     0 8'10000000
+      5:     1 9'0-------0   ->     1 8'10000100
+      6:     2 9'--------1   ->     0 8'00100000
+      7:     2 9'-1----0-0   ->     1 8'00100100
+      8:     2 9'-0------0   ->     2 8'00100010
+      9:     2 9'-1----1-0   ->     4 8'00100011
+     10:     3 9'----01-00   ->     0 8'00010000
+     11:     3 9'-------10   ->     0 8'00010000
+     12:     3 9'--------1   ->     0 8'00010000
+     13:     3 9'----11-00   ->     2 8'00010010
+     14:     3 9'-----0-00   ->     3 8'00010001
+     15:     4 9'--------1   ->     0 8'01000000
+     16:     4 9'---1----0   ->     1 8'01000100
+     17:     4 9'---0----0   ->     4 8'01000011
+
+-------------------------------------
+
+FSM `$fsm$\state$942' from module `tx_controller':
+-------------------------------------
+
+  Information on FSM $fsm$\state$942 (\state):
+
+  Number of input signals:    7
+  Number of output signals:   6
+  Number of state bits:       6
+
+  Input signals:
+    0: \soft_rst
+    1: \parity_enable
+    2: \last_data
+    3: \bit_done
+    4: \load_data
+    5: $logic_and$rtl/tx_controller.v:86$226_Y
+    6: $logic_and$rtl/tx_controller.v:109$241_Y
+
+  Output signals:
+    0: \tx_done
+    1: $procmux$348_CMP
+    2: $procmux$306_CMP
+    3: $eq$rtl/tx_controller.v:97$231_Y
+    4: $eq$rtl/tx_controller.v:98$233_Y
+    5: $eq$rtl/tx_controller.v:99$237_Y
+
+  State encoding:
+    0:   6'-----1  <RESET STATE>
+    1:   6'----1-
+    2:   6'---1--
+    3:   6'--1---
+    4:   6'-1----
+    5:   6'1-----
+
+  Transition Table (state_in, ctrl_in, state_out, ctrl_out):
+      0:     0 7'--0---0   ->     0 6'000001
+      1:     0 7'------1   ->     0 6'000001
+      2:     0 7'--1---0   ->     3 6'000001
+      3:     1 7'------1   ->     0 6'000100
+      4:     1 7'---0--0   ->     1 6'000100
+      5:     1 7'---1--0   ->     4 6'000100
+      6:     2 7'------1   ->     0 6'000010
+      7:     2 7'---0--0   ->     2 6'000010
+      8:     2 7'---1--0   ->     5 6'000010
+      9:     3 7'------1   ->     0 6'001000
+     10:     3 7'1-----0   ->     2 6'001000
+     11:     3 7'0-----0   ->     3 6'001000
+     12:     4 7'-1----0   ->     0 6'100000
+     13:     4 7'------1   ->     0 6'100000
+     14:     4 7'-0----0   ->     4 6'100000
+     15:     5 7'------1   ->     0 6'010000
+     16:     5 7'---1110   ->     1 6'010000
+     17:     5 7'---1100   ->     4 6'010000
+     18:     5 7'---10-0   ->     5 6'010000
+     19:     5 7'---0--0   ->     5 6'010000
+
+-------------------------------------
+
+13.7.8. Executing FSM_MAP pass (mapping FSMs to basic logic).
+Mapping FSM `$fsm$\state$935' from module `\rx_controller'.
+Mapping FSM `$fsm$\state$942' from module `\tx_controller'.
+
+13.8. Executing OPT pass (performing simple optimizations).
+
+13.8.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module apb_regs.
+Optimizing module apb_slave.
+Optimizing module apb_uart.
+Optimizing module baud_gen.
+Optimizing module rx_controller.
+<suppressed ~11 debug messages>
+Optimizing module rx_datapath.
+Optimizing module tx_controller.
+<suppressed ~7 debug messages>
+Optimizing module tx_datapath.
+Optimizing module uart_rx.
+Optimizing module uart_tx.
+
+13.8.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\apb_regs'.
+Finding identical cells in module `\apb_slave'.
+Finding identical cells in module `\apb_uart'.
+Finding identical cells in module `\baud_gen'.
+Finding identical cells in module `\rx_controller'.
+<suppressed ~69 debug messages>
+Finding identical cells in module `\rx_datapath'.
+Finding identical cells in module `\tx_controller'.
+<suppressed ~9 debug messages>
+Finding identical cells in module `\tx_datapath'.
+Finding identical cells in module `\uart_rx'.
+Finding identical cells in module `\uart_tx'.
+Removed a total of 26 cells.
+
+13.8.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \apb_regs..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \apb_slave..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \apb_uart..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \baud_gen..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \rx_controller..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \rx_datapath..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \tx_controller..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \tx_datapath..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \uart_rx..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \uart_tx..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+<suppressed ~44 debug messages>
+
+13.8.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \apb_regs.
+  Optimizing cells in module \apb_slave.
+  Optimizing cells in module \apb_uart.
+  Optimizing cells in module \baud_gen.
+  Optimizing cells in module \rx_controller.
+  Optimizing cells in module \rx_datapath.
+  Optimizing cells in module \tx_controller.
+  Optimizing cells in module \tx_datapath.
+  Optimizing cells in module \uart_rx.
+  Optimizing cells in module \uart_tx.
+Performed a total of 0 changes.
+
+13.8.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\apb_regs'.
+Finding identical cells in module `\apb_slave'.
+Finding identical cells in module `\apb_uart'.
+Finding identical cells in module `\baud_gen'.
+Finding identical cells in module `\rx_controller'.
+Finding identical cells in module `\rx_datapath'.
+Finding identical cells in module `\tx_controller'.
+Finding identical cells in module `\tx_datapath'.
+Finding identical cells in module `\uart_rx'.
+Finding identical cells in module `\uart_tx'.
+Removed a total of 0 cells.
+
+13.8.6. Executing OPT_DFF pass (perform DFF optimizations).
+Adding EN signal on $procdff$934 ($adff) from module apb_regs (D = $0\ier[2:0], Q = \ier).
+Adding EN signal on $procdff$929 ($adff) from module apb_regs (D = $0\div_frac[3:0], Q = \div_frac).
+Adding EN signal on $procdff$924 ($adff) from module apb_regs (D = $0\div_int[11:0] [7:0], Q = \div_int [7:0]).
+Adding EN signal on $procdff$924 ($adff) from module apb_regs (D = $0\div_int[11:0] [11:8], Q = \div_int [11:8]).
+Adding EN signal on $procdff$919 ($adff) from module apb_regs (D = $0\cfg[6:0], Q = \cfg).
+Adding EN signal on $procdff$914 ($adff) from module apb_regs (D = $0\tx_data[7:0], Q = \tx_data).
+Adding EN signal on $procdff$899 ($adff) from module apb_regs (D = $0\rxdata_reg[7:0], Q = \rxdata_reg).
+Adding EN signal on $procdff$874 ($adff) from module baud_gen (D = $0\acc[3:0], Q = \acc).
+Adding EN signal on $procdff$834 ($adff) from module rx_datapath (D = $0\bit_idx[2:0], Q = \bit_idx).
+Adding EN signal on $procdff$829 ($adff) from module rx_datapath (D = $0\tick_cnt[3:0], Q = \tick_cnt).
+Adding EN signal on $procdff$824 ($adff) from module rx_datapath (D = $0\rx_previous_tick[0:0], Q = \rx_previous_tick).
+Adding EN signal on $procdff$789 ($adff) from module tx_datapath (D = $0\data_latched[7:0], Q = \data_latched).
+Adding EN signal on $procdff$784 ($adff) from module tx_datapath (D = $0\parity_bit[0:0], Q = \parity_bit).
+Adding EN signal on $procdff$779 ($adff) from module tx_datapath (D = $0\first_stop_done[0:0], Q = \first_stop_done).
+Adding EN signal on $procdff$774 ($adff) from module tx_datapath (D = $0\bit_idx[2:0], Q = \bit_idx).
+Adding EN signal on $procdff$769 ($adff) from module tx_datapath (D = $0\tick_cnt[3:0], Q = \tick_cnt).
+
+13.8.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \apb_regs..
+Finding unused cells or wires in module \apb_slave..
+Finding unused cells or wires in module \apb_uart..
+Finding unused cells or wires in module \baud_gen..
+Finding unused cells or wires in module \rx_controller..
+Finding unused cells or wires in module \rx_datapath..
+Finding unused cells or wires in module \tx_controller..
+Finding unused cells or wires in module \tx_datapath..
+Finding unused cells or wires in module \uart_rx..
+Finding unused cells or wires in module \uart_tx..
+Removed 0 unused cells and 42 unused wires.
+<suppressed ~2 debug messages>
+
+13.8.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module apb_regs.
+<suppressed ~7 debug messages>
+Optimizing module apb_slave.
+Optimizing module apb_uart.
+Optimizing module baud_gen.
+<suppressed ~1 debug messages>
+Optimizing module rx_controller.
+Optimizing module rx_datapath.
+<suppressed ~3 debug messages>
+Optimizing module tx_controller.
+Optimizing module tx_datapath.
+<suppressed ~5 debug messages>
+Optimizing module uart_rx.
+Optimizing module uart_tx.
+
+13.8.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+13.8.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \apb_regs..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \apb_slave..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \apb_uart..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \baud_gen..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \rx_controller..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \rx_datapath..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \tx_controller..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \tx_datapath..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \uart_rx..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \uart_tx..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+<suppressed ~44 debug messages>
+
+13.8.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \apb_regs.
+  Optimizing cells in module \apb_slave.
+  Optimizing cells in module \apb_uart.
+  Optimizing cells in module \baud_gen.
+  Optimizing cells in module \rx_controller.
+  Optimizing cells in module \rx_datapath.
+  Optimizing cells in module \tx_controller.
+  Optimizing cells in module \tx_datapath.
+  Optimizing cells in module \uart_rx.
+  Optimizing cells in module \uart_tx.
+Performed a total of 0 changes.
+
+13.8.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\apb_regs'.
+<suppressed ~30 debug messages>
+Finding identical cells in module `\apb_slave'.
+Finding identical cells in module `\apb_uart'.
+Finding identical cells in module `\baud_gen'.
+Finding identical cells in module `\rx_controller'.
+Finding identical cells in module `\rx_datapath'.
+Finding identical cells in module `\tx_controller'.
+Finding identical cells in module `\tx_datapath'.
+<suppressed ~3 debug messages>
+Finding identical cells in module `\uart_rx'.
+Finding identical cells in module `\uart_tx'.
+Removed a total of 11 cells.
+
+13.8.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+13.8.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \apb_regs..
+Finding unused cells or wires in module \apb_slave..
+Finding unused cells or wires in module \apb_uart..
+Finding unused cells or wires in module \baud_gen..
+Finding unused cells or wires in module \rx_controller..
+Finding unused cells or wires in module \rx_datapath..
+Finding unused cells or wires in module \tx_controller..
+Finding unused cells or wires in module \tx_datapath..
+Finding unused cells or wires in module \uart_rx..
+Finding unused cells or wires in module \uart_tx..
+Removed 0 unused cells and 11 unused wires.
+<suppressed ~2 debug messages>
+
+13.8.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module apb_regs.
+Optimizing module apb_slave.
+Optimizing module apb_uart.
+Optimizing module baud_gen.
+Optimizing module rx_controller.
+Optimizing module rx_datapath.
+Optimizing module tx_controller.
+Optimizing module tx_datapath.
+Optimizing module uart_rx.
+Optimizing module uart_tx.
+
+13.8.16. Rerunning OPT passes. (Maybe there is more to do..)
+
+13.8.17. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \apb_regs..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \apb_slave..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \apb_uart..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \baud_gen..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \rx_controller..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \rx_datapath..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \tx_controller..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \tx_datapath..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \uart_rx..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \uart_tx..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+<suppressed ~45 debug messages>
+
+13.8.18. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \apb_regs.
+  Optimizing cells in module \apb_slave.
+  Optimizing cells in module \apb_uart.
+  Optimizing cells in module \baud_gen.
+  Optimizing cells in module \rx_controller.
+  Optimizing cells in module \rx_datapath.
+  Optimizing cells in module \tx_controller.
+  Optimizing cells in module \tx_datapath.
+  Optimizing cells in module \uart_rx.
+  Optimizing cells in module \uart_tx.
+Performed a total of 0 changes.
+
+13.8.19. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\apb_regs'.
+Finding identical cells in module `\apb_slave'.
+Finding identical cells in module `\apb_uart'.
+Finding identical cells in module `\baud_gen'.
+Finding identical cells in module `\rx_controller'.
+Finding identical cells in module `\rx_datapath'.
+Finding identical cells in module `\tx_controller'.
+Finding identical cells in module `\tx_datapath'.
+Finding identical cells in module `\uart_rx'.
+Finding identical cells in module `\uart_tx'.
+Removed a total of 0 cells.
+
+13.8.20. Executing OPT_DFF pass (perform DFF optimizations).
+
+13.8.21. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \apb_regs..
+Finding unused cells or wires in module \apb_slave..
+Finding unused cells or wires in module \apb_uart..
+Finding unused cells or wires in module \baud_gen..
+Finding unused cells or wires in module \rx_controller..
+Finding unused cells or wires in module \rx_datapath..
+Finding unused cells or wires in module \tx_controller..
+Finding unused cells or wires in module \tx_datapath..
+Finding unused cells or wires in module \uart_rx..
+Finding unused cells or wires in module \uart_tx..
+
+13.8.22. Executing OPT_EXPR pass (perform const folding).
+Optimizing module apb_regs.
+Optimizing module apb_slave.
+Optimizing module apb_uart.
+Optimizing module baud_gen.
+Optimizing module rx_controller.
+Optimizing module rx_datapath.
+Optimizing module tx_controller.
+Optimizing module tx_datapath.
+Optimizing module uart_rx.
+Optimizing module uart_tx.
+
+13.8.23. Finished OPT passes. (There is nothing left to do.)
+
+13.9. Executing WREDUCE pass (reducing word size of cells).
+Removed top 1 bits (of 3) from port B of cell apb_regs.$eq$rtl/apb_regs.v:50$2 ($eq).
+Removed top 2 bits (of 3) from port B of cell apb_regs.$eq$rtl/apb_regs.v:52$6 ($eq).
+Removed top 2 bits (of 3) from port B of cell apb_regs.$auto$opt_dff.cc:195:make_patterns_logic$1134 ($ne).
+Removed top 2 bits (of 3) from port B of cell apb_regs.$auto$opt_dff.cc:195:make_patterns_logic$1143 ($ne).
+Removed top 1 bits (of 3) from port B of cell apb_regs.$procmux$734_CMP0 ($eq).
+Removed top 16 bits (of 32) from mux cell apb_regs.$procmux$753 ($pmux).
+Removed top 2 bits (of 3) from port B of cell apb_regs.$auto$opt_dff.cc:195:make_patterns_logic$1186 ($ne).
+Removed top 2 bits (of 3) from port B of cell apb_regs.$auto$opt_dff.cc:195:make_patterns_logic$1179 ($ne).
+Removed top 2 bits (of 3) from port B of cell apb_regs.$auto$opt_dff.cc:195:make_patterns_logic$1170 ($ne).
+Removed top 1 bits (of 3) from port B of cell apb_slave.$eq$rtl/apb_slave.v:55$38 ($eq).
+Removed top 2 bits (of 3) from port B of cell apb_slave.$eq$rtl/apb_slave.v:65$47 ($eq).
+Removed top 1 bits (of 3) from port B of cell apb_slave.$eq$rtl/apb_slave.v:69$59 ($eq).
+Removed top 7 bits (of 12) from port B of cell apb_slave.$procmux$632_CMP0 ($eq).
+Removed top 7 bits (of 12) from port B of cell apb_slave.$procmux$633_CMP0 ($eq).
+Removed top 7 bits (of 12) from port B of cell apb_slave.$procmux$634_CMP0 ($eq).
+Removed top 8 bits (of 12) from port B of cell apb_slave.$procmux$635_CMP0 ($eq).
+Removed top 8 bits (of 12) from port B of cell apb_slave.$procmux$636_CMP0 ($eq).
+Removed top 9 bits (of 12) from port B of cell apb_slave.$procmux$637_CMP0 ($eq).
+Removed top 1 bits (of 5) from port A of cell baud_gen.$add$rtl/baud_gen.v:18$85 ($add).
+Removed top 1 bits (of 5) from port B of cell baud_gen.$add$rtl/baud_gen.v:18$85 ($add).
+Removed top 1 bits (of 13) from port A of cell baud_gen.$add$rtl/baud_gen.v:19$86 ($add).
+Removed top 12 bits (of 13) from port B of cell baud_gen.$add$rtl/baud_gen.v:19$86 ($add).
+Removed top 12 bits (of 13) from port B of cell baud_gen.$sub$rtl/baud_gen.v:30$90 ($sub).
+Removed top 1 bits (of 13) from port A of cell baud_gen.$eq$rtl/baud_gen.v:30$91 ($eq).
+Removed top 11 bits (of 12) from port B of cell baud_gen.$add$rtl/baud_gen.v:35$92 ($add).
+Removed top 1 bits (of 4) from port B of cell rx_controller.$auto$fsm_map.cc:77:implement_pattern_cache$955 ($eq).
+Removed top 1 bits (of 3) from mux cell rx_controller.$ternary$rtl/rx_controller.v:58$98 ($mux).
+Removed top 1 bits (of 3) from port B of cell rx_controller.$eq$rtl/rx_controller.v:82$107 ($eq).
+Removed top 1 bits (of 3) from wire rx_controller.$ternary$rtl/rx_controller.v:58$98_Y.
+Removed top 1 bits (of 4) from port B of cell rx_datapath.$eq$rtl/rx_datapath.v:43$124 ($eq).
+Removed top 3 bits (of 4) from port B of cell rx_datapath.$add$rtl/rx_datapath.v:85$142 ($add).
+Removed top 2 bits (of 3) from port B of cell rx_datapath.$add$rtl/rx_datapath.v:96$146 ($add).
+Converting cell rx_datapath.$neg$rtl/rx_datapath.v:0$147 ($neg) from signed to unsigned.
+Removed top 1 bits (of 4) from port A of cell rx_datapath.$neg$rtl/rx_datapath.v:0$147 ($neg).
+Removed top 2 bits (of 3) from port B of cell tx_datapath.$add$rtl/tx_datapath.v:41$250 ($add).
+Removed top 3 bits (of 4) from port B of cell tx_datapath.$add$rtl/tx_datapath.v:65$254 ($add).
+
+13.10. Executing PEEPOPT pass (run peephole optimizers).
+
+13.11. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \apb_regs..
+Finding unused cells or wires in module \apb_slave..
+Finding unused cells or wires in module \apb_uart..
+Finding unused cells or wires in module \baud_gen..
+Finding unused cells or wires in module \rx_controller..
+Finding unused cells or wires in module \rx_datapath..
+Finding unused cells or wires in module \tx_controller..
+Finding unused cells or wires in module \tx_datapath..
+Finding unused cells or wires in module \uart_rx..
+Finding unused cells or wires in module \uart_tx..
+Removed 0 unused cells and 1 unused wires.
+<suppressed ~1 debug messages>
+
+13.12. Executing ALUMACC pass (create $alu and $macc cells).
+Extracting $alu and $macc cells in module apb_regs:
+  created 0 $alu and 0 $macc cells.
+Extracting $alu and $macc cells in module apb_slave:
+  created 0 $alu and 0 $macc cells.
+Extracting $alu and $macc cells in module apb_uart:
+  created 0 $alu and 0 $macc cells.
+Extracting $alu and $macc cells in module baud_gen:
+  creating $macc model for $add$rtl/baud_gen.v:18$85 ($add).
+  creating $macc model for $add$rtl/baud_gen.v:19$86 ($add).
+  creating $macc model for $add$rtl/baud_gen.v:35$92 ($add).
+  creating $macc model for $sub$rtl/baud_gen.v:30$90 ($sub).
+  merging $macc model for $add$rtl/baud_gen.v:19$86 into $sub$rtl/baud_gen.v:30$90.
+  creating $alu model for $macc $add$rtl/baud_gen.v:35$92.
+  creating $alu model for $macc $add$rtl/baud_gen.v:18$85.
+  creating $macc cell for $sub$rtl/baud_gen.v:30$90: $auto$alumacc.cc:365:replace_macc$1217
+  creating $alu cell for $add$rtl/baud_gen.v:18$85: $auto$alumacc.cc:495:replace_alu$1218
+  creating $alu cell for $add$rtl/baud_gen.v:35$92: $auto$alumacc.cc:495:replace_alu$1221
+  created 2 $alu and 1 $macc cells.
+Extracting $alu and $macc cells in module rx_controller:
+  created 0 $alu and 0 $macc cells.
+Extracting $alu and $macc cells in module rx_datapath:
+  creating $macc model for $add$rtl/rx_datapath.v:85$142 ($add).
+  creating $macc model for $add$rtl/rx_datapath.v:96$146 ($add).
+  creating $macc model for $neg$rtl/rx_datapath.v:0$147 ($neg).
+  creating $alu model for $macc $neg$rtl/rx_datapath.v:0$147.
+  creating $alu model for $macc $add$rtl/rx_datapath.v:96$146.
+  creating $alu model for $macc $add$rtl/rx_datapath.v:85$142.
+  creating $alu cell for $add$rtl/rx_datapath.v:85$142: $auto$alumacc.cc:495:replace_alu$1224
+  creating $alu cell for $add$rtl/rx_datapath.v:96$146: $auto$alumacc.cc:495:replace_alu$1227
+  creating $alu cell for $neg$rtl/rx_datapath.v:0$147: $auto$alumacc.cc:495:replace_alu$1230
+  created 3 $alu and 0 $macc cells.
+Extracting $alu and $macc cells in module tx_controller:
+  created 0 $alu and 0 $macc cells.
+Extracting $alu and $macc cells in module tx_datapath:
+  creating $macc model for $add$rtl/tx_datapath.v:41$250 ($add).
+  creating $macc model for $add$rtl/tx_datapath.v:65$254 ($add).
+  creating $macc model for $sub$rtl/tx_datapath.v:35$243 ($sub).
+  creating $alu model for $macc $sub$rtl/tx_datapath.v:35$243.
+  creating $alu model for $macc $add$rtl/tx_datapath.v:65$254.
+  creating $alu model for $macc $add$rtl/tx_datapath.v:41$250.
+  creating $alu cell for $add$rtl/tx_datapath.v:41$250: $auto$alumacc.cc:495:replace_alu$1233
+  creating $alu cell for $add$rtl/tx_datapath.v:65$254: $auto$alumacc.cc:495:replace_alu$1236
+  creating $alu cell for $sub$rtl/tx_datapath.v:35$243: $auto$alumacc.cc:495:replace_alu$1239
+  created 3 $alu and 0 $macc cells.
+Extracting $alu and $macc cells in module uart_rx:
+  created 0 $alu and 0 $macc cells.
+Extracting $alu and $macc cells in module uart_tx:
+  created 0 $alu and 0 $macc cells.
+
+13.13. Executing SHARE pass (SAT-based resource sharing).
+
+13.14. Executing OPT pass (performing simple optimizations).
+
+13.14.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module apb_regs.
+Optimizing module apb_slave.
+Optimizing module apb_uart.
+Optimizing module baud_gen.
+Optimizing module rx_controller.
+Optimizing module rx_datapath.
+Optimizing module tx_controller.
+Optimizing module tx_datapath.
+Optimizing module uart_rx.
+Optimizing module uart_tx.
+
+13.14.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\apb_regs'.
+Finding identical cells in module `\apb_slave'.
+Finding identical cells in module `\apb_uart'.
+Finding identical cells in module `\baud_gen'.
+Finding identical cells in module `\rx_controller'.
+Finding identical cells in module `\rx_datapath'.
+Finding identical cells in module `\tx_controller'.
+Finding identical cells in module `\tx_datapath'.
+Finding identical cells in module `\uart_rx'.
+Finding identical cells in module `\uart_tx'.
+Removed a total of 0 cells.
+
+13.14.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \apb_regs..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \apb_slave..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \apb_uart..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \baud_gen..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \rx_controller..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \rx_datapath..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \tx_controller..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \tx_datapath..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \uart_rx..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \uart_tx..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+<suppressed ~45 debug messages>
+
+13.14.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \apb_regs.
+  Optimizing cells in module \apb_slave.
+  Optimizing cells in module \apb_uart.
+  Optimizing cells in module \baud_gen.
+  Optimizing cells in module \rx_controller.
+  Optimizing cells in module \rx_datapath.
+  Optimizing cells in module \tx_controller.
+  Optimizing cells in module \tx_datapath.
+  Optimizing cells in module \uart_rx.
+  Optimizing cells in module \uart_tx.
+Performed a total of 0 changes.
+
+13.14.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\apb_regs'.
+Finding identical cells in module `\apb_slave'.
+Finding identical cells in module `\apb_uart'.
+Finding identical cells in module `\baud_gen'.
+Finding identical cells in module `\rx_controller'.
+Finding identical cells in module `\rx_datapath'.
+Finding identical cells in module `\tx_controller'.
+Finding identical cells in module `\tx_datapath'.
+Finding identical cells in module `\uart_rx'.
+Finding identical cells in module `\uart_tx'.
+Removed a total of 0 cells.
+
+13.14.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+13.14.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \apb_regs..
+Finding unused cells or wires in module \apb_slave..
+Finding unused cells or wires in module \apb_uart..
+Finding unused cells or wires in module \baud_gen..
+Finding unused cells or wires in module \rx_controller..
+Finding unused cells or wires in module \rx_datapath..
+Finding unused cells or wires in module \tx_controller..
+Finding unused cells or wires in module \tx_datapath..
+Finding unused cells or wires in module \uart_rx..
+Finding unused cells or wires in module \uart_tx..
+Removed 1 unused cells and 1 unused wires.
+<suppressed ~2 debug messages>
+
+13.14.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module apb_regs.
+Optimizing module apb_slave.
+Optimizing module apb_uart.
+Optimizing module baud_gen.
+Optimizing module rx_controller.
+Optimizing module rx_datapath.
+Optimizing module tx_controller.
+Optimizing module tx_datapath.
+Optimizing module uart_rx.
+Optimizing module uart_tx.
+
+13.14.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+13.14.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \apb_regs..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \apb_slave..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \apb_uart..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \baud_gen..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \rx_controller..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \rx_datapath..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \tx_controller..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \tx_datapath..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \uart_rx..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \uart_tx..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+<suppressed ~45 debug messages>
+
+13.14.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \apb_regs.
+  Optimizing cells in module \apb_slave.
+  Optimizing cells in module \apb_uart.
+  Optimizing cells in module \baud_gen.
+  Optimizing cells in module \rx_controller.
+  Optimizing cells in module \rx_datapath.
+  Optimizing cells in module \tx_controller.
+  Optimizing cells in module \tx_datapath.
+  Optimizing cells in module \uart_rx.
+  Optimizing cells in module \uart_tx.
+Performed a total of 0 changes.
+
+13.14.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\apb_regs'.
+Finding identical cells in module `\apb_slave'.
+Finding identical cells in module `\apb_uart'.
+Finding identical cells in module `\baud_gen'.
+Finding identical cells in module `\rx_controller'.
+Finding identical cells in module `\rx_datapath'.
+Finding identical cells in module `\tx_controller'.
+Finding identical cells in module `\tx_datapath'.
+Finding identical cells in module `\uart_rx'.
+Finding identical cells in module `\uart_tx'.
+Removed a total of 0 cells.
+
+13.14.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+13.14.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \apb_regs..
+Finding unused cells or wires in module \apb_slave..
+Finding unused cells or wires in module \apb_uart..
+Finding unused cells or wires in module \baud_gen..
+Finding unused cells or wires in module \rx_controller..
+Finding unused cells or wires in module \rx_datapath..
+Finding unused cells or wires in module \tx_controller..
+Finding unused cells or wires in module \tx_datapath..
+Finding unused cells or wires in module \uart_rx..
+Finding unused cells or wires in module \uart_tx..
+
+13.14.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module apb_regs.
+Optimizing module apb_slave.
+Optimizing module apb_uart.
+Optimizing module baud_gen.
+Optimizing module rx_controller.
+Optimizing module rx_datapath.
+Optimizing module tx_controller.
+Optimizing module tx_datapath.
+Optimizing module uart_rx.
+Optimizing module uart_tx.
+
+13.14.16. Finished OPT passes. (There is nothing left to do.)
+
+13.15. Executing MEMORY pass.
+
+13.15.1. Executing OPT_MEM pass (optimize memories).
+Performed a total of 0 transformations.
+
+13.15.2. Executing OPT_MEM_PRIORITY pass (removing unnecessary memory write priority relations).
+Performed a total of 0 transformations.
+
+13.15.3. Executing OPT_MEM_FEEDBACK pass (finding memory read-to-write feedback paths).
+
+13.15.4. Executing MEMORY_BMUX2ROM pass (converting muxes to ROMs).
+
+13.15.5. Executing MEMORY_DFF pass (merging $dff cells to $memrd).
+
+13.15.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \apb_regs..
+Finding unused cells or wires in module \apb_slave..
+Finding unused cells or wires in module \apb_uart..
+Finding unused cells or wires in module \baud_gen..
+Finding unused cells or wires in module \rx_controller..
+Finding unused cells or wires in module \rx_datapath..
+Finding unused cells or wires in module \tx_controller..
+Finding unused cells or wires in module \tx_datapath..
+Finding unused cells or wires in module \uart_rx..
+Finding unused cells or wires in module \uart_tx..
+
+13.15.7. Executing MEMORY_SHARE pass (consolidating $memrd/$memwr cells).
+
+13.15.8. Executing OPT_MEM_WIDEN pass (optimize memories where all ports are wide).
+Performed a total of 0 transformations.
+
+13.15.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \apb_regs..
+Finding unused cells or wires in module \apb_slave..
+Finding unused cells or wires in module \apb_uart..
+Finding unused cells or wires in module \baud_gen..
+Finding unused cells or wires in module \rx_controller..
+Finding unused cells or wires in module \rx_datapath..
+Finding unused cells or wires in module \tx_controller..
+Finding unused cells or wires in module \tx_datapath..
+Finding unused cells or wires in module \uart_rx..
+Finding unused cells or wires in module \uart_tx..
+
+13.15.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+13.16. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \apb_regs..
+Finding unused cells or wires in module \apb_slave..
+Finding unused cells or wires in module \apb_uart..
+Finding unused cells or wires in module \baud_gen..
+Finding unused cells or wires in module \rx_controller..
+Finding unused cells or wires in module \rx_datapath..
+Finding unused cells or wires in module \tx_controller..
+Finding unused cells or wires in module \tx_datapath..
+Finding unused cells or wires in module \uart_rx..
+Finding unused cells or wires in module \uart_tx..
+
+13.17. Executing OPT pass (performing simple optimizations).
+
+13.17.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module apb_regs.
+<suppressed ~20 debug messages>
+Optimizing module apb_slave.
+Optimizing module apb_uart.
+Optimizing module baud_gen.
+<suppressed ~2 debug messages>
+Optimizing module rx_controller.
+Optimizing module rx_datapath.
+<suppressed ~6 debug messages>
+Optimizing module tx_controller.
+<suppressed ~1 debug messages>
+Optimizing module tx_datapath.
+<suppressed ~10 debug messages>
+Optimizing module uart_rx.
+Optimizing module uart_tx.
+
+13.17.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\apb_regs'.
+Finding identical cells in module `\apb_slave'.
+Finding identical cells in module `\apb_uart'.
+Finding identical cells in module `\baud_gen'.
+Finding identical cells in module `\rx_controller'.
+Finding identical cells in module `\rx_datapath'.
+Finding identical cells in module `\tx_controller'.
+Finding identical cells in module `\tx_datapath'.
+Finding identical cells in module `\uart_rx'.
+Finding identical cells in module `\uart_tx'.
+Removed a total of 0 cells.
+
+13.17.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+13.17.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \apb_regs..
+Finding unused cells or wires in module \apb_slave..
+Finding unused cells or wires in module \apb_uart..
+Finding unused cells or wires in module \baud_gen..
+Finding unused cells or wires in module \rx_controller..
+Finding unused cells or wires in module \rx_datapath..
+Finding unused cells or wires in module \tx_controller..
+Finding unused cells or wires in module \tx_datapath..
+Finding unused cells or wires in module \uart_rx..
+Finding unused cells or wires in module \uart_tx..
+Removed 0 unused cells and 34 unused wires.
+<suppressed ~4 debug messages>
+
+13.17.5. Finished fast OPT passes.
+
+13.18. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+
+13.19. Executing OPT pass (performing simple optimizations).
+
+13.19.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module apb_regs.
+Optimizing module apb_slave.
+Optimizing module apb_uart.
+Optimizing module baud_gen.
+Optimizing module rx_controller.
+Optimizing module rx_datapath.
+Optimizing module tx_controller.
+Optimizing module tx_datapath.
+<suppressed ~1 debug messages>
+Optimizing module uart_rx.
+Optimizing module uart_tx.
+
+13.19.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\apb_regs'.
+Finding identical cells in module `\apb_slave'.
+Finding identical cells in module `\apb_uart'.
+Finding identical cells in module `\baud_gen'.
+Finding identical cells in module `\rx_controller'.
+Finding identical cells in module `\rx_datapath'.
+Finding identical cells in module `\tx_controller'.
+Finding identical cells in module `\tx_datapath'.
+Finding identical cells in module `\uart_rx'.
+Finding identical cells in module `\uart_tx'.
+Removed a total of 0 cells.
+
+13.19.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \apb_regs..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \apb_slave..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \apb_uart..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \baud_gen..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \rx_controller..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \rx_datapath..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \tx_controller..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \tx_datapath..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \uart_rx..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \uart_tx..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+<suppressed ~43 debug messages>
+
+13.19.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \apb_regs.
+  Optimizing cells in module \apb_slave.
+  Optimizing cells in module \apb_uart.
+  Optimizing cells in module \baud_gen.
+  Optimizing cells in module \rx_controller.
+    Consolidated identical input bits for $mux cell $ternary$rtl/rx_controller.v:58$98:
+      Old ports: A=2'00, B=2'10, Y=$auto$wreduce.cc:514:run$1216 [1:0]
+      New ports: A=1'0, B=1'1, Y=$auto$wreduce.cc:514:run$1216 [1]
+      New connections: $auto$wreduce.cc:514:run$1216 [0] = 1'0
+    Consolidated identical input bits for $mux cell $ternary$rtl/rx_controller.v:63$100:
+      Old ports: A=3'100, B=3'011, Y=$ternary$rtl/rx_controller.v:63$100_Y
+      New ports: A=2'10, B=2'01, Y={ $ternary$rtl/rx_controller.v:63$100_Y [2] $ternary$rtl/rx_controller.v:63$100_Y [0] }
+      New connections: $ternary$rtl/rx_controller.v:63$100_Y [1] = $ternary$rtl/rx_controller.v:63$100_Y [0]
+  Optimizing cells in module \rx_controller.
+  Optimizing cells in module \rx_datapath.
+  Optimizing cells in module \tx_controller.
+  Optimizing cells in module \tx_datapath.
+  Optimizing cells in module \uart_rx.
+  Optimizing cells in module \uart_tx.
+Performed a total of 2 changes.
+
+13.19.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\apb_regs'.
+Finding identical cells in module `\apb_slave'.
+Finding identical cells in module `\apb_uart'.
+Finding identical cells in module `\baud_gen'.
+Finding identical cells in module `\rx_controller'.
+Finding identical cells in module `\rx_datapath'.
+Finding identical cells in module `\tx_controller'.
+Finding identical cells in module `\tx_datapath'.
+Finding identical cells in module `\uart_rx'.
+Finding identical cells in module `\uart_tx'.
+Removed a total of 0 cells.
+
+13.19.6. Executing OPT_SHARE pass.
+
+13.19.7. Executing OPT_DFF pass (perform DFF optimizations).
+
+13.19.8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \apb_regs..
+Finding unused cells or wires in module \apb_slave..
+Finding unused cells or wires in module \apb_uart..
+Finding unused cells or wires in module \baud_gen..
+Finding unused cells or wires in module \rx_controller..
+Finding unused cells or wires in module \rx_datapath..
+Finding unused cells or wires in module \tx_controller..
+Finding unused cells or wires in module \tx_datapath..
+Finding unused cells or wires in module \uart_rx..
+Finding unused cells or wires in module \uart_tx..
+
+13.19.9. Executing OPT_EXPR pass (perform const folding).
+Optimizing module apb_regs.
+Optimizing module apb_slave.
+Optimizing module apb_uart.
+Optimizing module baud_gen.
+Optimizing module rx_controller.
+<suppressed ~1 debug messages>
+Optimizing module rx_datapath.
+Optimizing module tx_controller.
+Optimizing module tx_datapath.
+Optimizing module uart_rx.
+Optimizing module uart_tx.
+
+13.19.10. Rerunning OPT passes. (Maybe there is more to do..)
+
+13.19.11. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \apb_regs..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \apb_slave..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \apb_uart..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \baud_gen..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \rx_controller..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \rx_datapath..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \tx_controller..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \tx_datapath..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \uart_rx..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \uart_tx..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+<suppressed ~43 debug messages>
+
+13.19.12. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \apb_regs.
+  Optimizing cells in module \apb_slave.
+  Optimizing cells in module \apb_uart.
+  Optimizing cells in module \baud_gen.
+  Optimizing cells in module \rx_controller.
+  Optimizing cells in module \rx_datapath.
+  Optimizing cells in module \tx_controller.
+  Optimizing cells in module \tx_datapath.
+  Optimizing cells in module \uart_rx.
+  Optimizing cells in module \uart_tx.
+Performed a total of 0 changes.
+
+13.19.13. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\apb_regs'.
+Finding identical cells in module `\apb_slave'.
+Finding identical cells in module `\apb_uart'.
+Finding identical cells in module `\baud_gen'.
+Finding identical cells in module `\rx_controller'.
+Finding identical cells in module `\rx_datapath'.
+Finding identical cells in module `\tx_controller'.
+Finding identical cells in module `\tx_datapath'.
+Finding identical cells in module `\uart_rx'.
+Finding identical cells in module `\uart_tx'.
+Removed a total of 0 cells.
+
+13.19.14. Executing OPT_SHARE pass.
+
+13.19.15. Executing OPT_DFF pass (perform DFF optimizations).
+
+13.19.16. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \apb_regs..
+Finding unused cells or wires in module \apb_slave..
+Finding unused cells or wires in module \apb_uart..
+Finding unused cells or wires in module \baud_gen..
+Finding unused cells or wires in module \rx_controller..
+Finding unused cells or wires in module \rx_datapath..
+Finding unused cells or wires in module \tx_controller..
+Finding unused cells or wires in module \tx_datapath..
+Finding unused cells or wires in module \uart_rx..
+Finding unused cells or wires in module \uart_tx..
+Removed 0 unused cells and 1 unused wires.
+<suppressed ~1 debug messages>
+
+13.19.17. Executing OPT_EXPR pass (perform const folding).
+Optimizing module apb_regs.
+Optimizing module apb_slave.
+Optimizing module apb_uart.
+Optimizing module baud_gen.
+Optimizing module rx_controller.
+Optimizing module rx_datapath.
+Optimizing module tx_controller.
+Optimizing module tx_datapath.
+Optimizing module uart_rx.
+Optimizing module uart_tx.
+
+13.19.18. Rerunning OPT passes. (Maybe there is more to do..)
+
+13.19.19. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \apb_regs..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \apb_slave..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \apb_uart..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \baud_gen..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \rx_controller..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \rx_datapath..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \tx_controller..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \tx_datapath..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \uart_rx..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \uart_tx..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+<suppressed ~43 debug messages>
+
+13.19.20. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \apb_regs.
+  Optimizing cells in module \apb_slave.
+  Optimizing cells in module \apb_uart.
+  Optimizing cells in module \baud_gen.
+  Optimizing cells in module \rx_controller.
+  Optimizing cells in module \rx_datapath.
+  Optimizing cells in module \tx_controller.
+  Optimizing cells in module \tx_datapath.
+  Optimizing cells in module \uart_rx.
+  Optimizing cells in module \uart_tx.
+Performed a total of 0 changes.
+
+13.19.21. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\apb_regs'.
+Finding identical cells in module `\apb_slave'.
+Finding identical cells in module `\apb_uart'.
+Finding identical cells in module `\baud_gen'.
+Finding identical cells in module `\rx_controller'.
+Finding identical cells in module `\rx_datapath'.
+Finding identical cells in module `\tx_controller'.
+Finding identical cells in module `\tx_datapath'.
+Finding identical cells in module `\uart_rx'.
+Finding identical cells in module `\uart_tx'.
+Removed a total of 0 cells.
+
+13.19.22. Executing OPT_SHARE pass.
+
+13.19.23. Executing OPT_DFF pass (perform DFF optimizations).
+
+13.19.24. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \apb_regs..
+Finding unused cells or wires in module \apb_slave..
+Finding unused cells or wires in module \apb_uart..
+Finding unused cells or wires in module \baud_gen..
+Finding unused cells or wires in module \rx_controller..
+Finding unused cells or wires in module \rx_datapath..
+Finding unused cells or wires in module \tx_controller..
+Finding unused cells or wires in module \tx_datapath..
+Finding unused cells or wires in module \uart_rx..
+Finding unused cells or wires in module \uart_tx..
+
+13.19.25. Executing OPT_EXPR pass (perform const folding).
+Optimizing module apb_regs.
+Optimizing module apb_slave.
+Optimizing module apb_uart.
+Optimizing module baud_gen.
+Optimizing module rx_controller.
+Optimizing module rx_datapath.
+Optimizing module tx_controller.
+Optimizing module tx_datapath.
+Optimizing module uart_rx.
+Optimizing module uart_tx.
+
+13.19.26. Finished OPT passes. (There is nothing left to do.)
+
+13.20. Executing TECHMAP pass (map to technology primitives).
+
+13.20.1. Executing Verilog-2005 frontend: /usr/bin/../share/yosys/techmap.v
+Parsing Verilog input from `/usr/bin/../share/yosys/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu_brent_kung'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `\$__div_mod_u'.
+Generating RTLIL representation for module `\$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `\$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_pmux'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Successfully finished Verilog frontend.
+
+13.20.2. Continuing TECHMAP pass.
+Using extmapper simplemap for cells of type $logic_or.
+Using template $paramod$3ef7d3dd227da7627a99c5e5a6a4deb817573e39\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $mux.
+Using extmapper simplemap for cells of type $not.
+Using extmapper simplemap for cells of type $or.
+Using template $paramod$constmap:41e002fbde7be7d146652154802bc2e6110d6be4$paramod$983e787cfb618316b2ac54b3bce993f1d2bed0cf\_90_shift_ops_shr_shl_sshl_sshr for cells of type $shr.
+Using extmapper simplemap for cells of type $eq.
+Using extmapper simplemap for cells of type $logic_and.
+Using extmapper simplemap for cells of type $logic_not.
+Using template $paramod$32a7b7b86c07519b7537abc18e96f0331f97914d\_90_alu for cells of type $alu.
+Using template $paramod$constmap:ee5af906ae0d3d414c6a0471604c553ef70c8e09$paramod$92adee9538f2381d8e5006822c900eb986d754e8\_90_shift_shiftx for cells of type $shiftx.
+Using extmapper simplemap for cells of type $and.
+Using extmapper simplemap for cells of type $reduce_xor.
+Using extmapper simplemap for cells of type $xor.
+Using extmapper simplemap for cells of type $reduce_bool.
+Using extmapper simplemap for cells of type $adff.
+Using extmapper simplemap for cells of type $adffe.
+Using extmapper simplemap for cells of type $pos.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000011 for cells of type $lcu.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000100 for cells of type $lcu.
+Using extmapper simplemap for cells of type $reduce_or.
+Using template $paramod$2407ada40cc3dda6c6015be2b49b748cddb5a800\_90_pmux for cells of type $pmux.
+Using template $paramod$025d767fc934a3e7d59a671de523743ebaa07759\_90_alu for cells of type $alu.
+Using template $paramod$constmap:82d13b1faa4b21cb1487e5b4ddefba1164cb15a1$paramod$40ccfd5a7f1418017a9af25543d0c43a198b5946\_90_shift_shiftx for cells of type $shift.
+Analyzing pattern of constant bits for this cell:
+Creating constmapped module `$paramod$constmap:9d7c541a436e2c9bb59914d3a53cc61c099f37b0$paramod$40ccfd5a7f1418017a9af25543d0c43a198b5946\_90_shift_shiftx'.
+
+13.20.34. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module $paramod$constmap:9d7c541a436e2c9bb59914d3a53cc61c099f37b0$paramod$40ccfd5a7f1418017a9af25543d0c43a198b5946\_90_shift_shiftx..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+    dead port 2/2 on $mux $procmux$1893.
+    dead port 2/2 on $mux $procmux$1887.
+    dead port 2/2 on $mux $procmux$1881.
+Removed 3 multiplexer ports.
+<suppressed ~945 debug messages>
+
+13.20.35. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod$constmap:9d7c541a436e2c9bb59914d3a53cc61c099f37b0$paramod$40ccfd5a7f1418017a9af25543d0c43a198b5946\_90_shift_shiftx.
+<suppressed ~2 debug messages>
+Removed 0 unused cells and 9 unused wires.
+Using template $paramod$constmap:9d7c541a436e2c9bb59914d3a53cc61c099f37b0$paramod$40ccfd5a7f1418017a9af25543d0c43a198b5946\_90_shift_shiftx for cells of type $shift.
+Using extmapper simplemap for cells of type $ne.
+Using template $paramod$56f7ce6d87f8add68ca646dc02d7695a3189f8e5\_90_pmux for cells of type $pmux.
+Using template $paramod$8f780356cb6cdb52f6a744190131b65634639c4e\_90_alu for cells of type $alu.
+Using template $paramod$b85fbb3374a1d9ba7ee4f4d6323c30f939df3ada\_90_alu for cells of type $alu.
+Using extmapper maccmap for cells of type $macc_v2.
+  add \div_int (12 bits, unsigned)
+  add \frac_sum [4] (1 bits, unsigned)
+  add 13'1111111111111 (13 bits, unsigned)
+  packed 1 (1) bits / 1 words into adder tree
+Using template $paramod$2780480d52179e2db572a6e5133edf36e733d32e\_90_alu for cells of type $alu.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000001100 for cells of type $lcu.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000101 for cells of type $lcu.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000001101 for cells of type $lcu.
+Using template $paramod$a285b5a57fe61eabc57c91b8c412748ee1151a85\_90_pmux for cells of type $pmux.
+Using extmapper simplemap for cells of type $reduce_and.
+Using template $paramod$fb2ccc7567b9f572f99303d62bd705e69acf8cd5\_90_pmux for cells of type $pmux.
+No more expansions possible.
+<suppressed ~928 debug messages>
+
+13.21. Executing OPT pass (performing simple optimizations).
+
+13.21.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module apb_regs.
+<suppressed ~150 debug messages>
+Optimizing module apb_slave.
+<suppressed ~123 debug messages>
+Optimizing module apb_uart.
+Optimizing module baud_gen.
+<suppressed ~138 debug messages>
+Optimizing module rx_controller.
+<suppressed ~26 debug messages>
+Optimizing module rx_datapath.
+<suppressed ~164 debug messages>
+Optimizing module tx_controller.
+<suppressed ~19 debug messages>
+Optimizing module tx_datapath.
+<suppressed ~58 debug messages>
+Optimizing module uart_rx.
+Optimizing module uart_tx.
+
+13.21.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\apb_regs'.
+<suppressed ~117 debug messages>
+Finding identical cells in module `\apb_slave'.
+<suppressed ~192 debug messages>
+Finding identical cells in module `\apb_uart'.
+Finding identical cells in module `\baud_gen'.
+<suppressed ~39 debug messages>
+Finding identical cells in module `\rx_controller'.
+<suppressed ~21 debug messages>
+Finding identical cells in module `\rx_datapath'.
+<suppressed ~42 debug messages>
+Finding identical cells in module `\tx_controller'.
+<suppressed ~18 debug messages>
+Finding identical cells in module `\tx_datapath'.
+<suppressed ~27 debug messages>
+Finding identical cells in module `\uart_rx'.
+Finding identical cells in module `\uart_tx'.
+Removed a total of 152 cells.
+
+13.21.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+13.21.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \apb_regs..
+Finding unused cells or wires in module \apb_slave..
+Finding unused cells or wires in module \apb_uart..
+Finding unused cells or wires in module \baud_gen..
+Finding unused cells or wires in module \rx_controller..
+Finding unused cells or wires in module \rx_datapath..
+Finding unused cells or wires in module \tx_controller..
+Finding unused cells or wires in module \tx_datapath..
+Finding unused cells or wires in module \uart_rx..
+Finding unused cells or wires in module \uart_tx..
+Removed 46 unused cells and 659 unused wires.
+<suppressed ~53 debug messages>
+
+13.21.5. Finished fast OPT passes.
+
+13.22. Executing ABC pass (technology mapping using ABC).
+
+13.22.1. Extracting gate netlist of module `\apb_regs' to `<abc-temp-dir>/input.blif'..
+Extracted 225 gates and 310 wires to a netlist network with 83 inputs and 58 outputs.
+
+13.22.1.1. Executing ABC.
+Running ABC command: "<yosys-exe-dir>/yosys-abc" -s -f <abc-temp-dir>/abc.script 2>&1
+ABC: ABC command line: "source <abc-temp-dir>/abc.script".
+ABC: 
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + dretime 
+ABC: + map 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+13.22.1.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:        8
+ABC RESULTS:            ANDNOT cells:      121
+ABC RESULTS:               MUX cells:        6
+ABC RESULTS:              NAND cells:        8
+ABC RESULTS:               NOR cells:        6
+ABC RESULTS:               NOT cells:        4
+ABC RESULTS:                OR cells:       39
+ABC RESULTS:             ORNOT cells:       11
+ABC RESULTS:        internal signals:      169
+ABC RESULTS:           input signals:       83
+ABC RESULTS:          output signals:       58
+Removing temp directory.
+
+13.22.2. Extracting gate netlist of module `\apb_slave' to `<abc-temp-dir>/input.blif'..
+Extracted 167 gates and 247 wires to a netlist network with 78 inputs and 38 outputs.
+
+13.22.2.1. Executing ABC.
+Running ABC command: "<yosys-exe-dir>/yosys-abc" -s -f <abc-temp-dir>/abc.script 2>&1
+ABC: ABC command line: "source <abc-temp-dir>/abc.script".
+ABC: 
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + dretime 
+ABC: + map 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+13.22.2.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:        1
+ABC RESULTS:            ANDNOT cells:       59
+ABC RESULTS:               MUX cells:       13
+ABC RESULTS:              NAND cells:        3
+ABC RESULTS:               NOR cells:        4
+ABC RESULTS:               NOT cells:        1
+ABC RESULTS:                OR cells:       52
+ABC RESULTS:             ORNOT cells:       10
+ABC RESULTS:        internal signals:      131
+ABC RESULTS:           input signals:       78
+ABC RESULTS:          output signals:       38
+Removing temp directory.
+
+13.22.3. Extracting gate netlist of module `\apb_uart' to `<abc-temp-dir>/input.blif'..
+Extracted 0 gates and 0 wires to a netlist network with 0 inputs and 0 outputs.
+Don't call ABC as there is nothing to map.
+Removing temp directory.
+
+13.22.4. Extracting gate netlist of module `\baud_gen' to `<abc-temp-dir>/input.blif'..
+Extracted 173 gates and 208 wires to a netlist network with 34 inputs and 18 outputs.
+
+13.22.4.1. Executing ABC.
+Running ABC command: "<yosys-exe-dir>/yosys-abc" -s -f <abc-temp-dir>/abc.script 2>&1
+ABC: ABC command line: "source <abc-temp-dir>/abc.script".
+ABC: 
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + dretime 
+ABC: + map 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+13.22.4.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:        3
+ABC RESULTS:            ANDNOT cells:       45
+ABC RESULTS:              NAND cells:        7
+ABC RESULTS:               NOR cells:        2
+ABC RESULTS:               NOT cells:       11
+ABC RESULTS:                OR cells:       46
+ABC RESULTS:             ORNOT cells:        1
+ABC RESULTS:              XNOR cells:        4
+ABC RESULTS:               XOR cells:       38
+ABC RESULTS:        internal signals:      156
+ABC RESULTS:           input signals:       34
+ABC RESULTS:          output signals:       18
+Removing temp directory.
+
+13.22.5. Extracting gate netlist of module `\rx_controller' to `<abc-temp-dir>/input.blif'..
+Extracted 134 gates and 152 wires to a netlist network with 16 inputs and 13 outputs.
+
+13.22.5.1. Executing ABC.
+Running ABC command: "<yosys-exe-dir>/yosys-abc" -s -f <abc-temp-dir>/abc.script 2>&1
+ABC: ABC command line: "source <abc-temp-dir>/abc.script".
+ABC: 
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + dretime 
+ABC: + map 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+13.22.5.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:        2
+ABC RESULTS:            ANDNOT cells:       41
+ABC RESULTS:               MUX cells:        4
+ABC RESULTS:              NAND cells:        8
+ABC RESULTS:               NOR cells:        3
+ABC RESULTS:               NOT cells:        7
+ABC RESULTS:                OR cells:       47
+ABC RESULTS:             ORNOT cells:        5
+ABC RESULTS:        internal signals:      123
+ABC RESULTS:           input signals:       16
+ABC RESULTS:          output signals:       13
+Removing temp directory.
+
+13.22.6. Extracting gate netlist of module `\rx_datapath' to `<abc-temp-dir>/input.blif'..
+Extracted 170 gates and 202 wires to a netlist network with 31 inputs and 29 outputs.
+
+13.22.6.1. Executing ABC.
+Running ABC command: "<yosys-exe-dir>/yosys-abc" -s -f <abc-temp-dir>/abc.script 2>&1
+ABC: ABC command line: "source <abc-temp-dir>/abc.script".
+ABC: 
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + dretime 
+ABC: + map 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+13.22.6.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:        1
+ABC RESULTS:            ANDNOT cells:       49
+ABC RESULTS:               MUX cells:       15
+ABC RESULTS:              NAND cells:        6
+ABC RESULTS:               NOR cells:        5
+ABC RESULTS:               NOT cells:        8
+ABC RESULTS:                OR cells:       35
+ABC RESULTS:             ORNOT cells:       17
+ABC RESULTS:              XNOR cells:        6
+ABC RESULTS:               XOR cells:       11
+ABC RESULTS:        internal signals:      142
+ABC RESULTS:           input signals:       31
+ABC RESULTS:          output signals:       29
+Removing temp directory.
+
+13.22.7. Extracting gate netlist of module `\tx_controller' to `<abc-temp-dir>/input.blif'..
+Extracted 85 gates and 106 wires to a netlist network with 19 inputs and 11 outputs.
+
+13.22.7.1. Executing ABC.
+Running ABC command: "<yosys-exe-dir>/yosys-abc" -s -f <abc-temp-dir>/abc.script 2>&1
+ABC: ABC command line: "source <abc-temp-dir>/abc.script".
+ABC: 
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + dretime 
+ABC: + map 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+13.22.7.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:        6
+ABC RESULTS:            ANDNOT cells:       20
+ABC RESULTS:               MUX cells:        3
+ABC RESULTS:              NAND cells:        5
+ABC RESULTS:               NOR cells:        2
+ABC RESULTS:               NOT cells:        3
+ABC RESULTS:                OR cells:       26
+ABC RESULTS:             ORNOT cells:        4
+ABC RESULTS:        internal signals:       76
+ABC RESULTS:           input signals:       19
+ABC RESULTS:          output signals:       11
+Removing temp directory.
+
+13.22.8. Extracting gate netlist of module `\tx_datapath' to `<abc-temp-dir>/input.blif'..
+Extracted 78 gates and 115 wires to a netlist network with 35 inputs and 26 outputs.
+
+13.22.8.1. Executing ABC.
+Running ABC command: "<yosys-exe-dir>/yosys-abc" -s -f <abc-temp-dir>/abc.script 2>&1
+ABC: ABC command line: "source <abc-temp-dir>/abc.script".
+ABC: 
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + dretime 
+ABC: + map 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+13.22.8.2. Re-integrating ABC results.
+ABC RESULTS:            ANDNOT cells:       20
+ABC RESULTS:               MUX cells:        7
+ABC RESULTS:              NAND cells:        5
+ABC RESULTS:               NOR cells:        2
+ABC RESULTS:               NOT cells:        2
+ABC RESULTS:                OR cells:       12
+ABC RESULTS:             ORNOT cells:        4
+ABC RESULTS:              XNOR cells:        5
+ABC RESULTS:               XOR cells:       10
+ABC RESULTS:        internal signals:       54
+ABC RESULTS:           input signals:       35
+ABC RESULTS:          output signals:       26
+Removing temp directory.
+
+13.22.9. Extracting gate netlist of module `\uart_rx' to `<abc-temp-dir>/input.blif'..
+Extracted 1 gates and 3 wires to a netlist network with 2 inputs and 1 outputs.
+
+13.22.9.1. Executing ABC.
+Running ABC command: "<yosys-exe-dir>/yosys-abc" -s -f <abc-temp-dir>/abc.script 2>&1
+ABC: ABC command line: "source <abc-temp-dir>/abc.script".
+ABC: 
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + dretime 
+ABC: + map 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+13.22.9.2. Re-integrating ABC results.
+ABC RESULTS:                OR cells:        1
+ABC RESULTS:        internal signals:        0
+ABC RESULTS:           input signals:        2
+ABC RESULTS:          output signals:        1
+Removing temp directory.
+
+13.22.10. Extracting gate netlist of module `\uart_tx' to `<abc-temp-dir>/input.blif'..
+Extracted 0 gates and 0 wires to a netlist network with 0 inputs and 0 outputs.
+Don't call ABC as there is nothing to map.
+Removing temp directory.
+
+13.23. Executing OPT pass (performing simple optimizations).
+
+13.23.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module apb_regs.
+<suppressed ~3 debug messages>
+Optimizing module apb_slave.
+Optimizing module apb_uart.
+Optimizing module baud_gen.
+Optimizing module rx_controller.
+Optimizing module rx_datapath.
+<suppressed ~9 debug messages>
+Optimizing module tx_controller.
+<suppressed ~2 debug messages>
+Optimizing module tx_datapath.
+<suppressed ~9 debug messages>
+Optimizing module uart_rx.
+Optimizing module uart_tx.
+
+13.23.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\apb_regs'.
+Finding identical cells in module `\apb_slave'.
+Finding identical cells in module `\apb_uart'.
+Finding identical cells in module `\baud_gen'.
+<suppressed ~12 debug messages>
+Finding identical cells in module `\rx_controller'.
+Finding identical cells in module `\rx_datapath'.
+Finding identical cells in module `\tx_controller'.
+Finding identical cells in module `\tx_datapath'.
+Finding identical cells in module `\uart_rx'.
+Finding identical cells in module `\uart_tx'.
+Removed a total of 4 cells.
+
+13.23.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+13.23.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \apb_regs..
+Finding unused cells or wires in module \apb_slave..
+Finding unused cells or wires in module \apb_uart..
+Finding unused cells or wires in module \baud_gen..
+Finding unused cells or wires in module \rx_controller..
+Finding unused cells or wires in module \rx_datapath..
+Finding unused cells or wires in module \tx_controller..
+Finding unused cells or wires in module \tx_datapath..
+Finding unused cells or wires in module \uart_rx..
+Finding unused cells or wires in module \uart_tx..
+Removed 1 unused cells and 966 unused wires.
+<suppressed ~23 debug messages>
+
+13.23.5. Finished fast OPT passes.
+
+13.24. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `apb_uart'. Setting top module to apb_uart.
+
+13.24.1. Analyzing design hierarchy..
+Top module:  \apb_uart
+Used module:     \apb_regs
+Used module:     \apb_slave
+Used module:     \baud_gen
+Used module:     \uart_rx
+Used module:         \rx_controller
+Used module:         \rx_datapath
+Used module:     \uart_tx
+Used module:         \tx_controller
+Used module:         \tx_datapath
+
+13.24.2. Analyzing design hierarchy..
+Top module:  \apb_uart
+Used module:     \apb_regs
+Used module:     \apb_slave
+Used module:     \baud_gen
+Used module:     \uart_rx
+Used module:         \rx_controller
+Used module:         \rx_datapath
+Used module:     \uart_tx
+Used module:         \tx_controller
+Used module:         \tx_datapath
+Removed 0 unused modules.
+
+13.25. Printing statistics.
+
+=== apb_regs ===
+
+   Number of wires:                190
+   Number of wire bits:            327
+   Number of public wires:          30
+   Number of public wire bits:     140
+   Number of ports:                 25
+   Number of port bits:            126
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                251
+     $_ANDNOT_                     121
+     $_AND_                          8
+     $_DFFE_PN0P_                   37
+     $_DFFE_PN1P_                    5
+     $_DFF_PN0_                      5
+     $_DFF_PN1_                      1
+     $_MUX_                          6
+     $_NAND_                         8
+     $_NOR_                          6
+     $_NOT_                          4
+     $_ORNOT_                       11
+     $_OR_                          39
+
+=== apb_slave ===
+
+   Number of wires:                124
+   Number of wire bits:            278
+   Number of public wires:          19
+   Number of public wire bits:     173
+   Number of ports:                 19
+   Number of port bits:            173
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                143
+     $_ANDNOT_                      59
+     $_AND_                          1
+     $_MUX_                         13
+     $_NAND_                         3
+     $_NOR_                          4
+     $_NOT_                          1
+     $_ORNOT_                       10
+     $_OR_                          52
+
+=== apb_uart ===
+
+   Number of wires:                 38
+   Number of wire bits:            215
+   Number of public wires:          38
+   Number of public wire bits:     215
+   Number of ports:                 19
+   Number of port bits:             95
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  5
+     apb_regs                        1
+     apb_slave                       1
+     baud_gen                        1
+     uart_rx                         1
+     uart_tx                         1
+
+=== baud_gen ===
+
+   Number of wires:                148
+   Number of wire bits:            190
+   Number of public wires:           9
+   Number of public wire bits:      37
+   Number of ports:                  7
+   Number of port bits:             21
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                170
+     $_ANDNOT_                      45
+     $_AND_                          3
+     $_DFFE_PN0P_                    4
+     $_DFF_PN0_                     13
+     $_NAND_                         7
+     $_NOR_                          2
+     $_NOT_                         11
+     $_ORNOT_                        1
+     $_OR_                          42
+     $_XNOR_                         4
+     $_XOR_                         38
+
+=== rx_controller ===
+
+   Number of wires:                129
+   Number of wire bits:            135
+   Number of public wires:          18
+   Number of public wire bits:      22
+   Number of ports:                 17
+   Number of port bits:             17
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                124
+     $_ANDNOT_                      41
+     $_AND_                          2
+     $_DFF_PN0_                      6
+     $_DFF_PN1_                      1
+     $_MUX_                          4
+     $_NAND_                         8
+     $_NOR_                          3
+     $_NOT_                          7
+     $_ORNOT_                        5
+     $_OR_                          47
+
+=== rx_datapath ===
+
+   Number of wires:                164
+   Number of wire bits:            192
+   Number of public wires:          29
+   Number of public wire bits:      45
+   Number of ports:                 23
+   Number of port bits:             31
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                175
+     $_ANDNOT_                      49
+     $_AND_                          1
+     $_DFFE_PN0P_                    7
+     $_DFFE_PN1P_                    1
+     $_DFF_PN0_                     12
+     $_DFF_PN1_                      2
+     $_MUX_                         15
+     $_NAND_                         6
+     $_NOR_                          5
+     $_NOT_                          8
+     $_ORNOT_                       17
+     $_OR_                          35
+     $_XNOR_                         6
+     $_XOR_                         11
+
+=== tx_controller ===
+
+   Number of wires:                 87
+   Number of wire bits:             93
+   Number of public wires:          23
+   Number of public wire bits:      29
+   Number of ports:                 21
+   Number of port bits:             21
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 77
+     $_ANDNOT_                      20
+     $_AND_                          6
+     $_DFF_PN0_                      5
+     $_DFF_PN1_                      3
+     $_MUX_                          3
+     $_NAND_                         5
+     $_NOR_                          2
+     $_NOT_                          3
+     $_ORNOT_                        4
+     $_OR_                          26
+
+=== tx_datapath ===
+
+   Number of wires:                 76
+   Number of wire bits:            117
+   Number of public wires:          26
+   Number of public wire bits:      55
+   Number of ports:                 20
+   Number of port bits:             28
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 84
+     $_ANDNOT_                      20
+     $_DFFE_PN0N_                    9
+     $_DFFE_PN0P_                    8
+     $_DFF_PN1_                      1
+     $_MUX_                          7
+     $_NAND_                         5
+     $_NOR_                          2
+     $_NOT_                          1
+     $_ORNOT_                        4
+     $_OR_                          12
+     $_XNOR_                         5
+     $_XOR_                         10
+
+=== uart_rx ===
+
+   Number of wires:                 24
+   Number of wire bits:             37
+   Number of public wires:          24
+   Number of public wire bits:      37
+   Number of ports:                 11
+   Number of port bits:             24
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  3
+     $_OR_                           1
+     rx_controller                   1
+     rx_datapath                     1
+
+=== uart_tx ===
+
+   Number of wires:                 22
+   Number of wire bits:             35
+   Number of public wires:          22
+   Number of public wire bits:      35
+   Number of ports:                 10
+   Number of port bits:             23
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  2
+     tx_controller                   1
+     tx_datapath                     1
+
+=== design hierarchy ===
+
+   apb_uart                          1
+     apb_regs                        1
+     apb_slave                       1
+     baud_gen                        1
+     uart_rx                         1
+       rx_controller                 1
+       rx_datapath                   1
+     uart_tx                         1
+       tx_controller                 1
+       tx_datapath                   1
+
+   Number of wires:               1002
+   Number of wire bits:           1619
+   Number of public wires:         238
+   Number of public wire bits:     788
+   Number of ports:                172
+   Number of port bits:            559
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               1025
+     $_ANDNOT_                     355
+     $_AND_                         21
+     $_DFFE_PN0N_                    9
+     $_DFFE_PN0P_                   56
+     $_DFFE_PN1P_                    6
+     $_DFF_PN0_                     41
+     $_DFF_PN1_                      8
+     $_MUX_                         48
+     $_NAND_                        42
+     $_NOR_                         24
+     $_NOT_                         35
+     $_ORNOT_                       52
+     $_OR_                         254
+     $_XNOR_                        15
+     $_XOR_                         59
+
+13.26. Executing CHECK pass (checking for obvious problems).
+Checking module apb_regs...
+Checking module apb_slave...
+Checking module apb_uart...
+Checking module baud_gen...
+Checking module rx_controller...
+Checking module rx_datapath...
+Checking module tx_controller...
+Checking module tx_datapath...
+Checking module uart_rx...
+Checking module uart_tx...
+Found and reported 0 problems.
+
+14. Executing CHECK pass (checking for obvious problems).
+Checking module apb_regs...
+Checking module apb_slave...
+Checking module apb_uart...
+Checking module baud_gen...
+Checking module rx_controller...
+Checking module rx_datapath...
+Checking module tx_controller...
+Checking module tx_datapath...
+Checking module uart_rx...
+Checking module uart_tx...
+Found and reported 0 problems.
+
+15. Executing Verilog backend.
+
+15.1. Executing BMUXMAP pass.
+
+15.2. Executing DEMUXMAP pass.
+Dumping module `\apb_regs'.
+Dumping module `\apb_slave'.
+Dumping module `\apb_uart'.
+Dumping module `\baud_gen'.
+Dumping module `\rx_controller'.
+Dumping module `\rx_datapath'.
+Dumping module `\tx_controller'.
+Dumping module `\tx_datapath'.
+Dumping module `\uart_rx'.
+Dumping module `\uart_tx'.
+
+End of script. Logfile hash: 9b5ab0296d, CPU: user 0.43s system 0.33s, MEM: 25.00 MB peak
+Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)
+Time spent: 50% 1x abc (0 sec), 11% 36x opt_expr (0 sec), ...

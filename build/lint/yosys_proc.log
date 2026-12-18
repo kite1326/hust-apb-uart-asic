@@ -1,0 +1,357 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2025  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)
+
+-- Executing script file `build/lint/check_latch.ys' --
+
+1. Executing Verilog-2005 frontend: rtl/apb_regs.v
+Parsing Verilog input from `rtl/apb_regs.v' to AST representation.
+Generating RTLIL representation for module `\apb_regs'.
+Successfully finished Verilog frontend.
+
+2. Executing Verilog-2005 frontend: rtl/apb_slave.v
+Parsing Verilog input from `rtl/apb_slave.v' to AST representation.
+Generating RTLIL representation for module `\apb_slave'.
+Successfully finished Verilog frontend.
+
+3. Executing Verilog-2005 frontend: rtl/apb_uart.v
+Parsing Verilog input from `rtl/apb_uart.v' to AST representation.
+Generating RTLIL representation for module `\apb_uart'.
+Successfully finished Verilog frontend.
+
+4. Executing Verilog-2005 frontend: rtl/baud_gen.v
+Parsing Verilog input from `rtl/baud_gen.v' to AST representation.
+Generating RTLIL representation for module `\baud_gen'.
+Successfully finished Verilog frontend.
+
+5. Executing Verilog-2005 frontend: rtl/rx_controller.v
+Parsing Verilog input from `rtl/rx_controller.v' to AST representation.
+Generating RTLIL representation for module `\rx_controller'.
+Successfully finished Verilog frontend.
+
+6. Executing Verilog-2005 frontend: rtl/rx_datapath.v
+Parsing Verilog input from `rtl/rx_datapath.v' to AST representation.
+Generating RTLIL representation for module `\rx_datapath'.
+Successfully finished Verilog frontend.
+
+7. Executing Verilog-2005 frontend: rtl/spi2apb.v
+Parsing Verilog input from `rtl/spi2apb.v' to AST representation.
+Generating RTLIL representation for module `\spi2apb'.
+Successfully finished Verilog frontend.
+
+8. Executing Verilog-2005 frontend: rtl/tt_um_hust_apb_uart.v
+Parsing Verilog input from `rtl/tt_um_hust_apb_uart.v' to AST representation.
+Generating RTLIL representation for module `\tt_um_hust_apb_uart'.
+Successfully finished Verilog frontend.
+
+9. Executing Verilog-2005 frontend: rtl/tx_controller.v
+Parsing Verilog input from `rtl/tx_controller.v' to AST representation.
+Generating RTLIL representation for module `\tx_controller'.
+Successfully finished Verilog frontend.
+
+10. Executing Verilog-2005 frontend: rtl/tx_datapath.v
+Parsing Verilog input from `rtl/tx_datapath.v' to AST representation.
+Generating RTLIL representation for module `\tx_datapath'.
+Successfully finished Verilog frontend.
+
+11. Executing Verilog-2005 frontend: rtl/uart_rx.v
+Parsing Verilog input from `rtl/uart_rx.v' to AST representation.
+Generating RTLIL representation for module `\uart_rx'.
+Successfully finished Verilog frontend.
+
+12. Executing Verilog-2005 frontend: rtl/uart_tx.v
+Parsing Verilog input from `rtl/uart_tx.v' to AST representation.
+Generating RTLIL representation for module `\uart_tx'.
+Successfully finished Verilog frontend.
+
+13. Executing HIERARCHY pass (managing design hierarchy).
+
+13.1. Analyzing design hierarchy..
+Top module:  \apb_uart
+Used module:     \uart_rx
+Used module:         \rx_datapath
+Used module:         \rx_controller
+Used module:     \uart_tx
+Used module:         \tx_datapath
+Used module:         \tx_controller
+Used module:     \baud_gen
+Used module:     \apb_regs
+Used module:     \apb_slave
+
+13.2. Analyzing design hierarchy..
+Top module:  \apb_uart
+Used module:     \uart_rx
+Used module:         \rx_datapath
+Used module:         \rx_controller
+Used module:     \uart_tx
+Used module:         \tx_datapath
+Used module:         \tx_controller
+Used module:     \baud_gen
+Used module:     \apb_regs
+Used module:     \apb_slave
+Removing unused module `\tt_um_hust_apb_uart'.
+Removing unused module `\spi2apb'.
+Removed 2 unused modules.
+
+14. Executing PROC pass (convert processes to netlists).
+
+14.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+14.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 4 switch rules as full_case in process $proc$rtl/tx_datapath.v:44$252 in module tx_datapath.
+Marked 7 switch rules as full_case in process $proc$rtl/tx_controller.v:101$239 in module tx_controller.
+Marked 9 switch rules as full_case in process $proc$rtl/tx_controller.v:55$222 in module tx_controller.
+Marked 2 switch rules as full_case in process $proc$rtl/tx_controller.v:40$220 in module tx_controller.
+Marked 6 switch rules as full_case in process $proc$rtl/rx_datapath.v:57$134 in module rx_datapath.
+Marked 1 switch rules as full_case in process $proc$rtl/rx_datapath.v:49$131 in module rx_datapath.
+Marked 7 switch rules as full_case in process $proc$rtl/rx_controller.v:45$95 in module rx_controller.
+Marked 2 switch rules as full_case in process $proc$rtl/rx_controller.v:35$93 in module rx_controller.
+Marked 3 switch rules as full_case in process $proc$rtl/baud_gen.v:21$87 in module baud_gen.
+Marked 1 switch rules as full_case in process $proc$rtl/apb_slave.v:39$34 in module apb_slave.
+Marked 2 switch rules as full_case in process $proc$rtl/apb_regs.v:142$25 in module apb_regs.
+Marked 3 switch rules as full_case in process $proc$rtl/apb_regs.v:107$21 in module apb_regs.
+Marked 2 switch rules as full_case in process $proc$rtl/apb_regs.v:76$19 in module apb_regs.
+Marked 1 switch rules as full_case in process $proc$rtl/apb_regs.v:62$18 in module apb_regs.
+Removed a total of 0 dead cases.
+
+14.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 10 redundant assignments.
+Promoted 8 assignments to connections.
+
+14.4. Executing PROC_INIT pass (extract init attributes).
+
+14.5. Executing PROC_ARST pass (detect async resets in processes).
+Found async reset \presetn in `\tx_datapath.$proc$rtl/tx_datapath.v:44$252'.
+Found async reset \presetn in `\tx_controller.$proc$rtl/tx_controller.v:40$220'.
+Found async reset \presetn in `\rx_datapath.$proc$rtl/rx_datapath.v:57$134'.
+Found async reset \presetn in `\rx_datapath.$proc$rtl/rx_datapath.v:49$131'.
+Found async reset \presetn in `\rx_controller.$proc$rtl/rx_controller.v:35$93'.
+Found async reset \presetn in `\baud_gen.$proc$rtl/baud_gen.v:21$87'.
+Found async reset \presetn in `\apb_regs.$proc$rtl/apb_regs.v:142$25'.
+Found async reset \presetn in `\apb_regs.$proc$rtl/apb_regs.v:107$21'.
+Found async reset \presetn in `\apb_regs.$proc$rtl/apb_regs.v:76$19'.
+
+14.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~56 debug messages>
+
+14.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\tx_datapath.$proc$rtl/tx_datapath.v:44$252'.
+     1/6: $0\tx[0:0]
+     2/6: $0\data_latched[7:0]
+     3/6: $0\parity_bit[0:0]
+     4/6: $0\first_stop_done[0:0]
+     5/6: $0\bit_idx[2:0]
+     6/6: $0\tick_cnt[3:0]
+Creating decoders for process `\tx_controller.$proc$rtl/tx_controller.v:101$239'.
+     1/7: $7\next_tx[0:0]
+     2/7: $6\next_tx[0:0]
+     3/7: $5\next_tx[0:0]
+     4/7: $4\next_tx[0:0]
+     5/7: $3\next_tx[0:0]
+     6/7: $2\next_tx[0:0]
+     7/7: $1\next_tx[0:0]
+Creating decoders for process `\tx_controller.$proc$rtl/tx_controller.v:55$222'.
+     1/9: $9\next_state[2:0]
+     2/9: $8\next_state[2:0]
+     3/9: $7\next_state[2:0]
+     4/9: $6\next_state[2:0]
+     5/9: $5\next_state[2:0]
+     6/9: $4\next_state[2:0]
+     7/9: $3\next_state[2:0]
+     8/9: $2\next_state[2:0]
+     9/9: $1\next_state[2:0]
+Creating decoders for process `\tx_controller.$proc$rtl/tx_controller.v:40$220'.
+     1/2: $0\state[2:0]
+     2/2: $0\cts_sync[1:0]
+Creating decoders for process `\rx_datapath.$proc$rtl/rx_datapath.v:57$134'.
+     1/14: $4$lookahead\rx_data$133[7:0]$145
+     2/14: $3$bitselwrite$pos$rtl/rx_datapath.v:97$120[2:0]$144
+     3/14: $3$lookahead\rx_data$133[7:0]$143
+     4/14: $0\rx_valid[0:0]
+     5/14: $2$lookahead\rx_data$133[7:0]$141
+     6/14: $2$bitselwrite$pos$rtl/rx_datapath.v:97$120[2:0]$140
+     7/14: $1$lookahead\rx_data$133[7:0]$139
+     8/14: $1$bitselwrite$pos$rtl/rx_datapath.v:97$120[2:0]$138
+     9/14: $0\first_stop_done[0:0]
+    10/14: $0\bit_idx[2:0]
+    11/14: $0\tick_cnt[3:0]
+    12/14: $0\rx_previous_tick[0:0]
+    13/14: $0\rx_frame_err[0:0]
+    14/14: $0\rx_parity_err[0:0]
+Creating decoders for process `\rx_datapath.$proc$rtl/rx_datapath.v:49$131'.
+     1/1: $0\rx_sync[1:0]
+Creating decoders for process `\rx_controller.$proc$rtl/rx_controller.v:45$95'.
+     1/7: $7\next_state[2:0]
+     2/7: $6\next_state[2:0]
+     3/7: $5\next_state[2:0]
+     4/7: $4\next_state[2:0]
+     5/7: $3\next_state[2:0]
+     6/7: $2\next_state[2:0]
+     7/7: $1\next_state[2:0]
+Creating decoders for process `\rx_controller.$proc$rtl/rx_controller.v:35$93'.
+     1/1: $0\state[2:0]
+Creating decoders for process `\baud_gen.$proc$rtl/baud_gen.v:21$87'.
+     1/3: $0\tick[0:0]
+     2/3: $0\cnt[11:0]
+     3/3: $0\acc[3:0]
+Creating decoders for process `\apb_slave.$proc$rtl/apb_slave.v:39$34'.
+     1/1: $1\reg_sel[2:0]
+Creating decoders for process `\apb_regs.$proc$rtl/apb_regs.v:142$25'.
+     1/2: $0\irq[0:0]
+     2/2: $0\rts_reset_hold[0:0]
+Creating decoders for process `\apb_regs.$proc$rtl/apb_regs.v:107$21'.
+     1/5: $0\overrun[0:0]
+     2/5: $0\frame_err[0:0]
+     3/5: $0\rxdata_reg[7:0]
+     4/5: $0\parity_err[0:0]
+     5/5: $0\rx_done[0:0]
+Creating decoders for process `\apb_regs.$proc$rtl/apb_regs.v:76$19'.
+     1/6: $0\div_int[11:0] [11:8]
+     2/6: $0\div_int[11:0] [7:0]
+     3/6: $0\div_frac[3:0]
+     4/6: $0\ier[2:0]
+     5/6: $0\cfg[6:0]
+     6/6: $0\tx_data[7:0]
+Creating decoders for process `\apb_regs.$proc$rtl/apb_regs.v:62$18'.
+     1/1: $1\reg_rdata[31:0]
+
+14.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `\tx_controller.\next_tx' from process `\tx_controller.$proc$rtl/tx_controller.v:101$239'.
+No latch inferred for signal `\tx_controller.\next_state' from process `\tx_controller.$proc$rtl/tx_controller.v:55$222'.
+No latch inferred for signal `\rx_controller.\next_state' from process `\rx_controller.$proc$rtl/rx_controller.v:45$95'.
+No latch inferred for signal `\apb_slave.\reg_sel' from process `\apb_slave.$proc$rtl/apb_slave.v:39$34'.
+No latch inferred for signal `\apb_regs.\reg_rdata' from process `\apb_regs.$proc$rtl/apb_regs.v:62$18'.
+
+14.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\tx_datapath.\tx' using process `\tx_datapath.$proc$rtl/tx_datapath.v:44$252'.
+  created $adff cell `$procdff$764' with positive edge clock and positive level reset.
+Creating register for signal `\tx_datapath.\tick_cnt' using process `\tx_datapath.$proc$rtl/tx_datapath.v:44$252'.
+  created $adff cell `$procdff$769' with positive edge clock and positive level reset.
+Creating register for signal `\tx_datapath.\bit_idx' using process `\tx_datapath.$proc$rtl/tx_datapath.v:44$252'.
+  created $adff cell `$procdff$774' with positive edge clock and positive level reset.
+Creating register for signal `\tx_datapath.\first_stop_done' using process `\tx_datapath.$proc$rtl/tx_datapath.v:44$252'.
+  created $adff cell `$procdff$779' with positive edge clock and positive level reset.
+Creating register for signal `\tx_datapath.\parity_bit' using process `\tx_datapath.$proc$rtl/tx_datapath.v:44$252'.
+  created $adff cell `$procdff$784' with positive edge clock and positive level reset.
+Creating register for signal `\tx_datapath.\data_latched' using process `\tx_datapath.$proc$rtl/tx_datapath.v:44$252'.
+  created $adff cell `$procdff$789' with positive edge clock and positive level reset.
+Creating register for signal `\tx_controller.\state' using process `\tx_controller.$proc$rtl/tx_controller.v:40$220'.
+  created $adff cell `$procdff$794' with positive edge clock and positive level reset.
+Creating register for signal `\tx_controller.\cts_sync' using process `\tx_controller.$proc$rtl/tx_controller.v:40$220'.
+  created $adff cell `$procdff$799' with positive edge clock and positive level reset.
+Creating register for signal `\rx_datapath.\rx_data' using process `\rx_datapath.$proc$rtl/rx_datapath.v:57$134'.
+  created $adff cell `$procdff$804' with positive edge clock and positive level reset.
+Creating register for signal `\rx_datapath.\rx_valid' using process `\rx_datapath.$proc$rtl/rx_datapath.v:57$134'.
+  created $adff cell `$procdff$809' with positive edge clock and positive level reset.
+Creating register for signal `\rx_datapath.\rx_parity_err' using process `\rx_datapath.$proc$rtl/rx_datapath.v:57$134'.
+  created $adff cell `$procdff$814' with positive edge clock and positive level reset.
+Creating register for signal `\rx_datapath.\rx_frame_err' using process `\rx_datapath.$proc$rtl/rx_datapath.v:57$134'.
+  created $adff cell `$procdff$819' with positive edge clock and positive level reset.
+Creating register for signal `\rx_datapath.\rx_previous_tick' using process `\rx_datapath.$proc$rtl/rx_datapath.v:57$134'.
+  created $adff cell `$procdff$824' with positive edge clock and positive level reset.
+Creating register for signal `\rx_datapath.\tick_cnt' using process `\rx_datapath.$proc$rtl/rx_datapath.v:57$134'.
+  created $adff cell `$procdff$829' with positive edge clock and positive level reset.
+Creating register for signal `\rx_datapath.\bit_idx' using process `\rx_datapath.$proc$rtl/rx_datapath.v:57$134'.
+  created $adff cell `$procdff$834' with positive edge clock and positive level reset.
+Creating register for signal `\rx_datapath.\first_stop_done' using process `\rx_datapath.$proc$rtl/rx_datapath.v:57$134'.
+  created $adff cell `$procdff$839' with positive edge clock and positive level reset.
+Creating register for signal `\rx_datapath.$bitselwrite$pos$rtl/rx_datapath.v:97$120' using process `\rx_datapath.$proc$rtl/rx_datapath.v:57$134'.
+  created $adff cell `$procdff$844' with positive edge clock and positive level reset.
+Creating register for signal `\rx_datapath.$lookahead\rx_data$133' using process `\rx_datapath.$proc$rtl/rx_datapath.v:57$134'.
+  created $adff cell `$procdff$849' with positive edge clock and positive level reset.
+Creating register for signal `\rx_datapath.\rx_sync' using process `\rx_datapath.$proc$rtl/rx_datapath.v:49$131'.
+  created $adff cell `$procdff$854' with positive edge clock and positive level reset.
+Creating register for signal `\rx_controller.\state' using process `\rx_controller.$proc$rtl/rx_controller.v:35$93'.
+  created $adff cell `$procdff$859' with positive edge clock and positive level reset.
+Creating register for signal `\baud_gen.\tick' using process `\baud_gen.$proc$rtl/baud_gen.v:21$87'.
+  created $adff cell `$procdff$864' with positive edge clock and positive level reset.
+Creating register for signal `\baud_gen.\cnt' using process `\baud_gen.$proc$rtl/baud_gen.v:21$87'.
+  created $adff cell `$procdff$869' with positive edge clock and positive level reset.
+Creating register for signal `\baud_gen.\acc' using process `\baud_gen.$proc$rtl/baud_gen.v:21$87'.
+  created $adff cell `$procdff$874' with positive edge clock and positive level reset.
+Creating register for signal `\apb_regs.\irq' using process `\apb_regs.$proc$rtl/apb_regs.v:142$25'.
+  created $adff cell `$procdff$879' with positive edge clock and positive level reset.
+Creating register for signal `\apb_regs.\rts_reset_hold' using process `\apb_regs.$proc$rtl/apb_regs.v:142$25'.
+  created $adff cell `$procdff$884' with positive edge clock and positive level reset.
+Creating register for signal `\apb_regs.\rx_done' using process `\apb_regs.$proc$rtl/apb_regs.v:107$21'.
+  created $adff cell `$procdff$889' with positive edge clock and positive level reset.
+Creating register for signal `\apb_regs.\parity_err' using process `\apb_regs.$proc$rtl/apb_regs.v:107$21'.
+  created $adff cell `$procdff$894' with positive edge clock and positive level reset.
+Creating register for signal `\apb_regs.\rxdata_reg' using process `\apb_regs.$proc$rtl/apb_regs.v:107$21'.
+  created $adff cell `$procdff$899' with positive edge clock and positive level reset.
+Creating register for signal `\apb_regs.\frame_err' using process `\apb_regs.$proc$rtl/apb_regs.v:107$21'.
+  created $adff cell `$procdff$904' with positive edge clock and positive level reset.
+Creating register for signal `\apb_regs.\overrun' using process `\apb_regs.$proc$rtl/apb_regs.v:107$21'.
+  created $adff cell `$procdff$909' with positive edge clock and positive level reset.
+Creating register for signal `\apb_regs.\tx_data' using process `\apb_regs.$proc$rtl/apb_regs.v:76$19'.
+  created $adff cell `$procdff$914' with positive edge clock and positive level reset.
+Creating register for signal `\apb_regs.\cfg' using process `\apb_regs.$proc$rtl/apb_regs.v:76$19'.
+  created $adff cell `$procdff$919' with positive edge clock and positive level reset.
+Creating register for signal `\apb_regs.\div_int' using process `\apb_regs.$proc$rtl/apb_regs.v:76$19'.
+  created $adff cell `$procdff$924' with positive edge clock and positive level reset.
+Creating register for signal `\apb_regs.\div_frac' using process `\apb_regs.$proc$rtl/apb_regs.v:76$19'.
+  created $adff cell `$procdff$929' with positive edge clock and positive level reset.
+Creating register for signal `\apb_regs.\ier' using process `\apb_regs.$proc$rtl/apb_regs.v:76$19'.
+  created $adff cell `$procdff$934' with positive edge clock and positive level reset.
+
+14.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+14.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 6 empty switches in `\tx_datapath.$proc$rtl/tx_datapath.v:44$252'.
+Removing empty process `tx_datapath.$proc$rtl/tx_datapath.v:44$252'.
+Found and cleaned up 7 empty switches in `\tx_controller.$proc$rtl/tx_controller.v:101$239'.
+Removing empty process `tx_controller.$proc$rtl/tx_controller.v:101$239'.
+Found and cleaned up 9 empty switches in `\tx_controller.$proc$rtl/tx_controller.v:55$222'.
+Removing empty process `tx_controller.$proc$rtl/tx_controller.v:55$222'.
+Found and cleaned up 1 empty switch in `\tx_controller.$proc$rtl/tx_controller.v:40$220'.
+Removing empty process `tx_controller.$proc$rtl/tx_controller.v:40$220'.
+Found and cleaned up 8 empty switches in `\rx_datapath.$proc$rtl/rx_datapath.v:57$134'.
+Removing empty process `rx_datapath.$proc$rtl/rx_datapath.v:57$134'.
+Removing empty process `rx_datapath.$proc$rtl/rx_datapath.v:49$131'.
+Found and cleaned up 7 empty switches in `\rx_controller.$proc$rtl/rx_controller.v:45$95'.
+Removing empty process `rx_controller.$proc$rtl/rx_controller.v:45$95'.
+Found and cleaned up 1 empty switch in `\rx_controller.$proc$rtl/rx_controller.v:35$93'.
+Removing empty process `rx_controller.$proc$rtl/rx_controller.v:35$93'.
+Found and cleaned up 2 empty switches in `\baud_gen.$proc$rtl/baud_gen.v:21$87'.
+Removing empty process `baud_gen.$proc$rtl/baud_gen.v:21$87'.
+Found and cleaned up 1 empty switch in `\apb_slave.$proc$rtl/apb_slave.v:39$34'.
+Removing empty process `apb_slave.$proc$rtl/apb_slave.v:39$34'.
+Found and cleaned up 1 empty switch in `\apb_regs.$proc$rtl/apb_regs.v:142$25'.
+Removing empty process `apb_regs.$proc$rtl/apb_regs.v:142$25'.
+Found and cleaned up 4 empty switches in `\apb_regs.$proc$rtl/apb_regs.v:107$21'.
+Removing empty process `apb_regs.$proc$rtl/apb_regs.v:107$21'.
+Found and cleaned up 8 empty switches in `\apb_regs.$proc$rtl/apb_regs.v:76$19'.
+Removing empty process `apb_regs.$proc$rtl/apb_regs.v:76$19'.
+Found and cleaned up 1 empty switch in `\apb_regs.$proc$rtl/apb_regs.v:62$18'.
+Removing empty process `apb_regs.$proc$rtl/apb_regs.v:62$18'.
+Cleaned up 56 empty switches.
+
+14.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module tx_datapath.
+<suppressed ~12 debug messages>
+Optimizing module tx_controller.
+<suppressed ~11 debug messages>
+Optimizing module uart_tx.
+Optimizing module uart_rx.
+Optimizing module rx_datapath.
+<suppressed ~22 debug messages>
+Optimizing module rx_controller.
+<suppressed ~5 debug messages>
+Optimizing module baud_gen.
+<suppressed ~6 debug messages>
+Optimizing module apb_uart.
+Optimizing module apb_slave.
+<suppressed ~4 debug messages>
+Optimizing module apb_regs.
+<suppressed ~26 debug messages>
+0 objects.
+
+End of script. Logfile hash: 57a638116c, CPU: user 0.02s system 0.02s, MEM: 15.25 MB peak
+Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)
+Time spent: 64% 24x read_verilog (0 sec), 13% 1x opt_expr (0 sec), ...

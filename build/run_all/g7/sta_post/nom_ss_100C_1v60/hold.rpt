@@ -1,0 +1,60 @@
+Startpoint: rst_n (input port clocked by clk)
+Endpoint: _1248_ (removal check against rising-edge clock clk)
+Path Group: asynchronous
+Path Type: min
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock clk (rise edge)
+   0.0000    0.0000   clock network delay (propagated)
+   8.0000    8.0000 ^ input external delay
+   0.0306    8.0306 ^ rst_n (in)
+   0.4493    8.4799 ^ input1/X (sky130_fd_sc_hd__clkdlybuf4s25_1)
+   0.9614    9.4413 ^ fanout82/X (sky130_fd_sc_hd__clkdlybuf4s25_1)
+   0.7413   10.1826 ^ fanout48/X (sky130_fd_sc_hd__clkdlybuf4s25_1)
+   0.0002   10.1828 ^ _1248_/RESET_B (sky130_fd_sc_hd__dfrtp_2)
+            10.1828   data arrival time
+
+   0.0000    0.0000   clock clk (rise edge)
+   1.0775    1.0775   clock network delay (propagated)
+   0.2500    1.3275   clock uncertainty
+   0.0000    1.3275   clock reconvergence pessimism
+             1.3275 ^ _1248_/CLK (sky130_fd_sc_hd__dfrtp_2)
+   0.6984    2.0259   library removal time
+             2.0259   data required time
+-------------------------------------------------------------
+             2.0259   data required time
+           -10.1828   data arrival time
+-------------------------------------------------------------
+             8.1569   slack (MET)
+
+
+Startpoint: _1242_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _1242_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock clk (rise edge)
+   0.9872    0.9872   clock network delay (propagated)
+   0.0000    0.9872 ^ _1242_/CLK (sky130_fd_sc_hd__dfstp_2)
+   0.7959    1.7831 v _1242_/Q (sky130_fd_sc_hd__dfstp_2)
+   0.3663    2.1494 v _0983_/X (sky130_fd_sc_hd__o22a_2)
+   0.0001    2.1495 v _1242_/D (sky130_fd_sc_hd__dfstp_2)
+             2.1495   data arrival time
+
+   0.0000    0.0000   clock clk (rise edge)
+   1.0911    1.0911   clock network delay (propagated)
+   0.2500    1.3411   clock uncertainty
+  -0.1038    1.2373   clock reconvergence pessimism
+             1.2373 ^ _1242_/CLK (sky130_fd_sc_hd__dfstp_2)
+   0.0139    1.2512   library hold time
+             1.2512   data required time
+-------------------------------------------------------------
+             1.2512   data required time
+            -2.1495   data arrival time
+-------------------------------------------------------------
+             0.8984   slack (MET)
+
+

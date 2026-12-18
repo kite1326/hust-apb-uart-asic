@@ -1,0 +1,237 @@
+# ** Note: (vsim-220) 'modelsim.ini' is used as the ini file.
+# vsim -c -t 1ps -nocvg -lib work_min0 -sdftyp "/tb_top/dut=D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core_min0\final\sdf\nom_tt_025C_1v80\apb_uart__nom_tt_025C_1v80.sdf" -l D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\debug_min0_tt.log tb_top "+TEST=P2.1" "+SEED=1" -do "onfinish stop; run -all; quit -f" 
+# Start time: 10:59:40 on Nov 30,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Note: (vopt-220) 'modelsim.ini' is used as the ini file.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core_min0\final\nl\apb_uart.nl.v(6972): (vopt-2685) [TFMPC] - Too few port connections for 'apb_uart'.  Expected 2, found 1.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core_min0\final\nl\apb_uart.nl.v(6972): (vopt-2718) [TFMPC] - Missing connection for port 'HI'.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core_min0\final\nl\apb_uart.nl.v(6973): (vopt-2685) [TFMPC] - Too few port connections for 'apb_uart_114'.  Expected 2, found 1.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core_min0\final\nl\apb_uart.nl.v(6973): (vopt-2718) [TFMPC] - Missing connection for port 'HI'.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core_min0\final\nl\apb_uart.nl.v(6974): (vopt-2685) [TFMPC] - Too few port connections for 'apb_uart_115'.  Expected 2, found 1.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core_min0\final\nl\apb_uart.nl.v(6974): (vopt-2718) [TFMPC] - Missing connection for port 'HI'.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core_min0\final\nl\apb_uart.nl.v(6975): (vopt-2685) [TFMPC] - Too few port connections for 'apb_uart_116'.  Expected 2, found 1.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core_min0\final\nl\apb_uart.nl.v(6975): (vopt-2718) [TFMPC] - Missing connection for port 'HI'.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core_min0\final\nl\apb_uart.nl.v(6976): (vopt-2685) [TFMPC] - Too few port connections for 'apb_uart_117'.  Expected 2, found 1.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core_min0\final\nl\apb_uart.nl.v(6976): (vopt-2718) [TFMPC] - Missing connection for port 'HI'.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core_min0\final\nl\apb_uart.nl.v(6977): (vopt-2685) [TFMPC] - Too few port connections for 'apb_uart_118'.  Expected 2, found 1.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core_min0\final\nl\apb_uart.nl.v(6977): (vopt-2718) [TFMPC] - Missing connection for port 'HI'.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core_min0\final\nl\apb_uart.nl.v(6978): (vopt-2685) [TFMPC] - Too few port connections for 'apb_uart_119'.  Expected 2, found 1.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core_min0\final\nl\apb_uart.nl.v(6978): (vopt-2718) [TFMPC] - Missing connection for port 'HI'.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core_min0\final\nl\apb_uart.nl.v(6979): (vopt-2685) [TFMPC] - Too few port connections for 'apb_uart_120'.  Expected 2, found 1.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core_min0\final\nl\apb_uart.nl.v(6979): (vopt-2718) [TFMPC] - Missing connection for port 'HI'.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core_min0\final\nl\apb_uart.nl.v(6980): (vopt-2685) [TFMPC] - Too few port connections for 'apb_uart_121'.  Expected 2, found 1.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core_min0\final\nl\apb_uart.nl.v(6980): (vopt-2718) [TFMPC] - Missing connection for port 'HI'.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core_min0\final\nl\apb_uart.nl.v(6981): (vopt-2685) [TFMPC] - Too few port connections for 'apb_uart_122'.  Expected 2, found 1.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core_min0\final\nl\apb_uart.nl.v(6981): (vopt-2718) [TFMPC] - Missing connection for port 'HI'.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core_min0\final\nl\apb_uart.nl.v(6982): (vopt-2685) [TFMPC] - Too few port connections for 'apb_uart_123'.  Expected 2, found 1.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core_min0\final\nl\apb_uart.nl.v(6982): (vopt-2718) [TFMPC] - Missing connection for port 'HI'.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core_min0\final\nl\apb_uart.nl.v(6983): (vopt-2685) [TFMPC] - Too few port connections for 'apb_uart_124'.  Expected 2, found 1.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core_min0\final\nl\apb_uart.nl.v(6983): (vopt-2718) [TFMPC] - Missing connection for port 'HI'.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core_min0\final\nl\apb_uart.nl.v(6984): (vopt-2685) [TFMPC] - Too few port connections for 'apb_uart_125'.  Expected 2, found 1.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core_min0\final\nl\apb_uart.nl.v(6984): (vopt-2718) [TFMPC] - Missing connection for port 'HI'.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core_min0\final\nl\apb_uart.nl.v(6985): (vopt-2685) [TFMPC] - Too few port connections for 'apb_uart_126'.  Expected 2, found 1.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core_min0\final\nl\apb_uart.nl.v(6985): (vopt-2718) [TFMPC] - Missing connection for port 'HI'.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core_min0\final\nl\apb_uart.nl.v(6986): (vopt-2685) [TFMPC] - Too few port connections for 'apb_uart_127'.  Expected 2, found 1.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core_min0\final\nl\apb_uart.nl.v(6986): (vopt-2718) [TFMPC] - Missing connection for port 'HI'.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core_min0\final\nl\apb_uart.nl.v(6987): (vopt-2685) [TFMPC] - Too few port connections for 'apb_uart_128'.  Expected 2, found 1.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core_min0\final\nl\apb_uart.nl.v(6987): (vopt-2718) [TFMPC] - Missing connection for port 'HI'.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core_min0\final\nl\apb_uart.nl.v(6988): (vopt-2685) [TFMPC] - Too few port connections for 'apb_uart_129'.  Expected 2, found 1.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core_min0\final\nl\apb_uart.nl.v(6988): (vopt-2718) [TFMPC] - Missing connection for port 'LO'.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core_min0\final\nl\apb_uart.nl.v(7023): (vopt-2685) [TFMPC] - Too few port connections for 'clkload0'.  Expected 2, found 1.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core_min0\final\nl\apb_uart.nl.v(7023): (vopt-2718) [TFMPC] - Missing connection for port 'X'.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core_min0\final\nl\apb_uart.nl.v(7024): (vopt-2685) [TFMPC] - Too few port connections for 'clkload1'.  Expected 2, found 1.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core_min0\final\nl\apb_uart.nl.v(7024): (vopt-2718) [TFMPC] - Missing connection for port 'X'.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core_min0\final\nl\apb_uart.nl.v(7025): (vopt-2685) [TFMPC] - Too few port connections for 'clkload10'.  Expected 2, found 1.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core_min0\final\nl\apb_uart.nl.v(7025): (vopt-2718) [TFMPC] - Missing connection for port 'X'.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core_min0\final\nl\apb_uart.nl.v(7026): (vopt-2685) [TFMPC] - Too few port connections for 'clkload11'.  Expected 2, found 1.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core_min0\final\nl\apb_uart.nl.v(7026): (vopt-2718) [TFMPC] - Missing connection for port 'X'.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core_min0\final\nl\apb_uart.nl.v(7027): (vopt-2685) [TFMPC] - Too few port connections for 'clkload12'.  Expected 2, found 1.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core_min0\final\nl\apb_uart.nl.v(7027): (vopt-2718) [TFMPC] - Missing connection for port 'X'.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core_min0\final\nl\apb_uart.nl.v(7028): (vopt-2685) [TFMPC] - Too few port connections for 'clkload13'.  Expected 2, found 1.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core_min0\final\nl\apb_uart.nl.v(7028): (vopt-2718) [TFMPC] - Missing connection for port 'X'.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core_min0\final\nl\apb_uart.nl.v(7029): (vopt-2685) [TFMPC] - Too few port connections for 'clkload2'.  Expected 2, found 1.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core_min0\final\nl\apb_uart.nl.v(7029): (vopt-2718) [TFMPC] - Missing connection for port 'X'.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core_min0\final\nl\apb_uart.nl.v(7030): (vopt-2685) [TFMPC] - Too few port connections for 'clkload3'.  Expected 2, found 1.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core_min0\final\nl\apb_uart.nl.v(7030): (vopt-2718) [TFMPC] - Missing connection for port 'X'.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core_min0\final\nl\apb_uart.nl.v(7031): (vopt-2685) [TFMPC] - Too few port connections for 'clkload4'.  Expected 2, found 1.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core_min0\final\nl\apb_uart.nl.v(7031): (vopt-2718) [TFMPC] - Missing connection for port 'X'.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core_min0\final\nl\apb_uart.nl.v(7032): (vopt-2685) [TFMPC] - Too few port connections for 'clkload5'.  Expected 2, found 1.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core_min0\final\nl\apb_uart.nl.v(7032): (vopt-2718) [TFMPC] - Missing connection for port 'X'.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core_min0\final\nl\apb_uart.nl.v(7033): (vopt-2685) [TFMPC] - Too few port connections for 'clkload6'.  Expected 2, found 1.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core_min0\final\nl\apb_uart.nl.v(7033): (vopt-2718) [TFMPC] - Missing connection for port 'X'.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core_min0\final\nl\apb_uart.nl.v(7034): (vopt-2685) [TFMPC] - Too few port connections for 'clkload7'.  Expected 2, found 1.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core_min0\final\nl\apb_uart.nl.v(7034): (vopt-2718) [TFMPC] - Missing connection for port 'X'.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core_min0\final\nl\apb_uart.nl.v(7035): (vopt-2685) [TFMPC] - Too few port connections for 'clkload8'.  Expected 2, found 1.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core_min0\final\nl\apb_uart.nl.v(7035): (vopt-2718) [TFMPC] - Missing connection for port 'X'.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core_min0\final\nl\apb_uart.nl.v(7036): (vopt-2685) [TFMPC] - Too few port connections for 'clkload9'.  Expected 2, found 1.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core_min0\final\nl\apb_uart.nl.v(7036): (vopt-2718) [TFMPC] - Missing connection for port 'X'.
+# ** Warning: ../sim/public-tests/tb/tb_top.sv(13): (vopt-2685) [TFMPC] - Too few port connections for 'dut'.  Expected 19, found 16.
+# ** Warning: ../sim/public-tests/tb/tb_top.sv(13): (vopt-2718) [TFMPC] - Missing connection for port 'tx_done'.
+# ** Warning: ../sim/public-tests/tb/tb_top.sv(13): (vopt-2718) [TFMPC] - Missing connection for port 'rx_done'.
+# ** Warning: ../sim/public-tests/tb/tb_top.sv(13): (vopt-2718) [TFMPC] - Missing connection for port 'parity_err'.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=66.
+# //  Questa Altera Starter FPGA Edition-64
+# //  Version 2025.2 win64 May 31 2025
+# //
+# // Unpublished work. Copyright 2025 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# Loading sv_std.std
+# Loading work.apb_if(fast)
+# Loading work.uart_if(fast)
+# Loading work.tb_pkg(fast)
+# Loading work.coverage_pkg(fast)
+# ** Warning: (vsim-3394) Covergroup object construction is disabled because of '-nocvg' switch. As a result, any hierarchical access of covergroup/coverpoint/cross option variable in a procedural context will crash.
+#    Time: 0 ps  Iteration: 0  Region: /coverage_pkg::Coverage::#cg_frame# File: D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/sim/public-tests/tb/coverage.sv
+# Loading work.scoreboard_pkg(fast)
+# Loading work.uart_ext_rx_pkg(fast)
+# Loading work.uart_ext_tx_pkg(fast)
+# Loading work.reg_model_pkg(fast)
+# Loading work.apb_master_pkg(fast)
+# Loading work.tests_pkg(fast)
+# Loading work.tb_top(fast)
+# Loading work.apb_uart(fast)
+# Loading work.sky130_fd_sc_hd__inv_2(fast)
+# Loading work.sky130_fd_sc_hd__or2_2(fast)
+# Loading work.sky130_fd_sc_hd__or4_2(fast)
+# Loading work.sky130_fd_sc_hd__and3_2(fast)
+# Loading work.sky130_fd_sc_hd__or3_2(fast)
+# Loading work.sky130_fd_sc_hd__nor4_2(fast)
+# Loading work.sky130_fd_sc_hd__nor2_2(fast)
+# Loading work.sky130_fd_sc_hd__and2b_2(fast)
+# Loading work.sky130_fd_sc_hd__and2_2(fast)
+# Loading work.sky130_fd_sc_hd__or3b_2(fast)
+# Loading work.sky130_fd_sc_hd__and4b_2(fast)
+# Loading work.sky130_fd_sc_hd__a21o_2(fast)
+# Loading work.sky130_fd_sc_hd__and3b_2(fast)
+# Loading work.sky130_fd_sc_hd__mux2_1(fast)
+# Loading work.sky130_fd_sc_hd__nand2_2(fast)
+# Loading work.sky130_fd_sc_hd__or4b_2(fast)
+# Loading work.sky130_fd_sc_hd__nor4_4(fast)
+# Loading work.sky130_fd_sc_hd__a32o_2(fast)
+# Loading work.sky130_fd_sc_hd__a221o_2(fast)
+# Loading work.sky130_fd_sc_hd__o211a_2(fast)
+# Loading work.sky130_fd_sc_hd__nand4_2(fast)
+# Loading work.sky130_fd_sc_hd__xnor2_2(fast)
+# Loading work.sky130_fd_sc_hd__o21a_2(fast)
+# Loading work.sky130_fd_sc_hd__a22o_2(fast)
+# Loading work.sky130_fd_sc_hd__a31o_2(fast)
+# Loading work.sky130_fd_sc_hd__a41o_2(fast)
+# Loading work.sky130_fd_sc_hd__a211o_2(fast)
+# Loading work.sky130_fd_sc_hd__nand3_2(fast)
+# Loading work.sky130_fd_sc_hd__o221a_2(fast)
+# Loading work.sky130_fd_sc_hd__o32a_2(fast)
+# Loading work.sky130_fd_sc_hd__nor3b_2(fast)
+# Loading work.sky130_fd_sc_hd__and4_2(fast)
+# Loading work.sky130_fd_sc_hd__a22oi_2(fast)
+# Loading work.sky130_fd_sc_hd__a21oi_2(fast)
+# Loading work.sky130_fd_sc_hd__a31oi_2(fast)
+# Loading work.sky130_fd_sc_hd__o31a_2(fast)
+# Loading work.sky130_fd_sc_hd__a21bo_2(fast)
+# Loading work.sky130_fd_sc_hd__a2111o_2(fast)
+# Loading work.sky130_fd_sc_hd__xor2_2(fast)
+# Loading work.sky130_fd_sc_hd__o41a_2(fast)
+# Loading work.sky130_fd_sc_hd__o21ai_2(fast)
+# Loading work.sky130_fd_sc_hd__or4bb_2(fast)
+# Loading work.sky130_fd_sc_hd__o22a_2(fast)
+# Loading work.sky130_fd_sc_hd__nand2b_2(fast)
+# Loading work.sky130_fd_sc_hd__o31ai_2(fast)
+# Loading work.sky130_fd_sc_hd__o2111a_2(fast)
+# Loading work.sky130_fd_sc_hd__o311a_2(fast)
+# Loading work.sky130_fd_sc_hd__o21ba_2(fast)
+# Loading work.sky130_fd_sc_hd__o2bb2a_2(fast)
+# Loading work.sky130_fd_sc_hd__a2bb2o_2(fast)
+# Loading work.sky130_fd_sc_hd__mux4_2(fast)
+# Loading work.sky130_fd_sc_hd__nor3_2(fast)
+# Loading work.sky130_fd_sc_hd__dfrtp_2(fast)
+# Loading work.sky130_fd_sc_hd__dfstp_2(fast)
+# Loading work.sky130_fd_sc_hd__conb_1(fast)
+# Loading work.sky130_fd_sc_hd__clkbuf_16(fast)
+# Loading work.sky130_fd_sc_hd__clkbuf_8(fast)
+# Loading work.sky130_fd_sc_hd__clkbuf_4(fast)
+# Loading work.sky130_fd_sc_hd__clkdlybuf4s25_1(fast)
+# Loading work.sky130_fd_sc_hd__dlygate4sd3_1(fast)
+# Loading work.sky130_fd_sc_hd__clkbuf_4(fast__1)
+# Loading work.sky130_fd_sc_hd__buf_4(fast)
+# Loading work.sky130_fd_sc_hd__buf_1(fast)
+# Loading work.sky130_fd_sc_hd__clkbuf_2(fast)
+# Loading instances from D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core_min0\final\sdf\nom_tt_025C_1v80\apb_uart__nom_tt_025C_1v80.sdf
+# Loading timing data from D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core_min0\final\sdf\nom_tt_025C_1v80\apb_uart__nom_tt_025C_1v80.sdf
+# ** Warning: (vsim-SDF-16107) D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core_min0\final\sdf\nom_tt_025C_1v80\apb_uart__nom_tt_025C_1v80.sdf(1374): The interconnect '/tb_top/dut/apb_uart/LO' is not connected to the destination '/tb_top/dut/prdata'.
+# The interconnect request will be replaced with a port annotation at the destination.
+# ** Warning: (vsim-SDF-16107) D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core_min0\final\sdf\nom_tt_025C_1v80\apb_uart__nom_tt_025C_1v80.sdf(1375): The interconnect '/tb_top/dut/apb_uart_114/LO' is not connected to the destination '/tb_top/dut/prdata'.
+# The interconnect request will be replaced with a port annotation at the destination.
+# ** Warning: (vsim-SDF-16107) D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core_min0\final\sdf\nom_tt_025C_1v80\apb_uart__nom_tt_025C_1v80.sdf(1376): The interconnect '/tb_top/dut/apb_uart_115/LO' is not connected to the destination '/tb_top/dut/prdata'.
+# The interconnect request will be replaced with a port annotation at the destination.
+# ** Warning: (vsim-SDF-16107) D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core_min0\final\sdf\nom_tt_025C_1v80\apb_uart__nom_tt_025C_1v80.sdf(1377): The interconnect '/tb_top/dut/apb_uart_116/LO' is not connected to the destination '/tb_top/dut/prdata'.
+# The interconnect request will be replaced with a port annotation at the destination.
+# ** Warning: (vsim-SDF-16107) D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core_min0\final\sdf\nom_tt_025C_1v80\apb_uart__nom_tt_025C_1v80.sdf(1378): The interconnect '/tb_top/dut/apb_uart_117/LO' is not connected to the destination '/tb_top/dut/prdata'.
+# The interconnect request will be replaced with a port annotation at the destination.
+# ** Warning: (vsim-SDF-16107) D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core_min0\final\sdf\nom_tt_025C_1v80\apb_uart__nom_tt_025C_1v80.sdf(1379): The interconnect '/tb_top/dut/apb_uart_118/LO' is not connected to the destination '/tb_top/dut/prdata'.
+# The interconnect request will be replaced with a port annotation at the destination.
+# ** Warning: (vsim-SDF-16107) D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core_min0\final\sdf\nom_tt_025C_1v80\apb_uart__nom_tt_025C_1v80.sdf(1380): The interconnect '/tb_top/dut/apb_uart_119/LO' is not connected to the destination '/tb_top/dut/prdata'.
+# The interconnect request will be replaced with a port annotation at the destination.
+# ** Warning: (vsim-SDF-16107) D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core_min0\final\sdf\nom_tt_025C_1v80\apb_uart__nom_tt_025C_1v80.sdf(1381): The interconnect '/tb_top/dut/apb_uart_120/LO' is not connected to the destination '/tb_top/dut/prdata'.
+# The interconnect request will be replaced with a port annotation at the destination.
+# ** Warning: (vsim-SDF-16107) D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core_min0\final\sdf\nom_tt_025C_1v80\apb_uart__nom_tt_025C_1v80.sdf(1382): The interconnect '/tb_top/dut/apb_uart_121/LO' is not connected to the destination '/tb_top/dut/prdata'.
+# The interconnect request will be replaced with a port annotation at the destination.
+# ** Warning: (vsim-SDF-16107) D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core_min0\final\sdf\nom_tt_025C_1v80\apb_uart__nom_tt_025C_1v80.sdf(1383): The interconnect '/tb_top/dut/apb_uart_122/LO' is not connected to the destination '/tb_top/dut/prdata'.
+# The interconnect request will be replaced with a port annotation at the destination.
+# ** Warning: (vsim-SDF-16107) D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core_min0\final\sdf\nom_tt_025C_1v80\apb_uart__nom_tt_025C_1v80.sdf(1384): The interconnect '/tb_top/dut/apb_uart_123/LO' is not connected to the destination '/tb_top/dut/prdata'.
+# The interconnect request will be replaced with a port annotation at the destination.
+# ** Warning: (vsim-SDF-16107) D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core_min0\final\sdf\nom_tt_025C_1v80\apb_uart__nom_tt_025C_1v80.sdf(1385): The interconnect '/tb_top/dut/apb_uart_124/LO' is not connected to the destination '/tb_top/dut/prdata'.
+# The interconnect request will be replaced with a port annotation at the destination.
+# ** Warning: (vsim-SDF-16107) D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core_min0\final\sdf\nom_tt_025C_1v80\apb_uart__nom_tt_025C_1v80.sdf(1386): The interconnect '/tb_top/dut/apb_uart_125/LO' is not connected to the destination '/tb_top/dut/prdata'.
+# The interconnect request will be replaced with a port annotation at the destination.
+# ** Warning: (vsim-SDF-16107) D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core_min0\final\sdf\nom_tt_025C_1v80\apb_uart__nom_tt_025C_1v80.sdf(1387): The interconnect '/tb_top/dut/apb_uart_126/LO' is not connected to the destination '/tb_top/dut/prdata'.
+# The interconnect request will be replaced with a port annotation at the destination.
+# ** Warning: (vsim-SDF-16107) D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core_min0\final\sdf\nom_tt_025C_1v80\apb_uart__nom_tt_025C_1v80.sdf(1388): The interconnect '/tb_top/dut/apb_uart_127/LO' is not connected to the destination '/tb_top/dut/prdata'.
+# The interconnect request will be replaced with a port annotation at the destination.
+# ** Warning: (vsim-SDF-16107) D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core_min0\final\sdf\nom_tt_025C_1v80\apb_uart__nom_tt_025C_1v80.sdf(1389): The interconnect '/tb_top/dut/apb_uart_128/LO' is not connected to the destination '/tb_top/dut/prdata'.
+# The interconnect request will be replaced with a port annotation at the destination.
+# ** Warning: (vsim-SDF-16107) D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core_min0\final\sdf\nom_tt_025C_1v80\apb_uart__nom_tt_025C_1v80.sdf(1390): The interconnect '/tb_top/dut/apb_uart_129/HI' is not connected to the destination '/tb_top/dut/pready'.
+# The interconnect request will be replaced with a port annotation at the destination.
+# ** Warning: (vsim-SDF-3438) D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core_min0\final\sdf\nom_tt_025C_1v80\apb_uart__nom_tt_025C_1v80.sdf(2059): Annotating cell drivers of INTERCONNECT source port.
+# ** Warning: (vsim-SDF-3438) D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core_min0\final\sdf\nom_tt_025C_1v80\apb_uart__nom_tt_025C_1v80.sdf(2060): Annotating cell drivers of INTERCONNECT source port.
+# ** Warning: (vsim-SDF-3438) D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core_min0\final\sdf\nom_tt_025C_1v80\apb_uart__nom_tt_025C_1v80.sdf(2061): Annotating cell drivers of INTERCONNECT source port.
+# ** Warning: (vsim-SDF-3438) D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core_min0\final\sdf\nom_tt_025C_1v80\apb_uart__nom_tt_025C_1v80.sdf(2062): Annotating cell drivers of INTERCONNECT source port.
+# ** Warning: (vsim-SDF-3438) D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core_min0\final\sdf\nom_tt_025C_1v80\apb_uart__nom_tt_025C_1v80.sdf(2063): Annotating cell drivers of INTERCONNECT source port.
+# ** Warning: (vsim-SDF-3438) D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core_min0\final\sdf\nom_tt_025C_1v80\apb_uart__nom_tt_025C_1v80.sdf(2064): Annotating cell drivers of INTERCONNECT source port.
+# ** Warning: (vsim-SDF-3438) D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core_min0\final\sdf\nom_tt_025C_1v80\apb_uart__nom_tt_025C_1v80.sdf(2065): Annotating cell drivers of INTERCONNECT source port.
+# ** Warning: (vsim-SDF-3438) D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core_min0\final\sdf\nom_tt_025C_1v80\apb_uart__nom_tt_025C_1v80.sdf(2066): Annotating cell drivers of INTERCONNECT source port.
+# ** Warning: (vsim-SDF-3438) D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core_min0\final\sdf\nom_tt_025C_1v80\apb_uart__nom_tt_025C_1v80.sdf(2067): Annotating cell drivers of INTERCONNECT source port.
+# ** Warning: (vsim-SDF-3438) D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core_min0\final\sdf\nom_tt_025C_1v80\apb_uart__nom_tt_025C_1v80.sdf(2068): Annotating cell drivers of INTERCONNECT source port.
+# ** Warning: (vsim-SDF-3438) D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core_min0\final\sdf\nom_tt_025C_1v80\apb_uart__nom_tt_025C_1v80.sdf(2069): Annotating cell drivers of INTERCONNECT source port.
+# ** Warning: (vsim-SDF-3438) D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core_min0\final\sdf\nom_tt_025C_1v80\apb_uart__nom_tt_025C_1v80.sdf(2070): Annotating cell drivers of INTERCONNECT source port.
+# ** Warning: (vsim-SDF-3438) D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core_min0\final\sdf\nom_tt_025C_1v80\apb_uart__nom_tt_025C_1v80.sdf(2071): Annotating cell drivers of INTERCONNECT source port.
+# ** Warning: (vsim-SDF-3438) D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core_min0\final\sdf\nom_tt_025C_1v80\apb_uart__nom_tt_025C_1v80.sdf(2072): Annotating cell drivers of INTERCONNECT source port.
+# ** Warning: (vsim-SDF-3438) D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core_min0\final\sdf\nom_tt_025C_1v80\apb_uart__nom_tt_025C_1v80.sdf(2073): Annotating cell drivers of INTERCONNECT source port.
+# ** Warning: (vsim-SDF-3438) D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core_min0\final\sdf\nom_tt_025C_1v80\apb_uart__nom_tt_025C_1v80.sdf(2074): Annotating cell drivers of INTERCONNECT source port.
+# ** Warning: (vsim-SDF-3438) D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core_min0\final\sdf\nom_tt_025C_1v80\apb_uart__nom_tt_025C_1v80.sdf(2075): Annotating cell drivers of INTERCONNECT source port.
+# ** Warning: (vsim-SDF-3438) D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core_min0\final\sdf\nom_tt_025C_1v80\apb_uart__nom_tt_025C_1v80.sdf(2076): Annotating cell drivers of INTERCONNECT source port.
+# ** Warning: (vsim-SDF-3438) D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core_min0\final\sdf\nom_tt_025C_1v80\apb_uart__nom_tt_025C_1v80.sdf(2077): Annotating cell drivers of INTERCONNECT source port.
+# ** Warning: (vsim-SDF-3438) D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core_min0\final\sdf\nom_tt_025C_1v80\apb_uart__nom_tt_025C_1v80.sdf(2078): Annotating cell drivers of INTERCONNECT source port.
+# ** Warning: (vsim-SDF-3438) D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core_min0\final\sdf\nom_tt_025C_1v80\apb_uart__nom_tt_025C_1v80.sdf(2079): Annotating cell drivers of INTERCONNECT source port.
+# ** Warning: (vsim-SDF-3438) D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core_min0\final\sdf\nom_tt_025C_1v80\apb_uart__nom_tt_025C_1v80.sdf(2080): Annotating cell drivers of INTERCONNECT source port.
+# ** Warning: (vsim-SDF-3438) D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core_min0\final\sdf\nom_tt_025C_1v80\apb_uart__nom_tt_025C_1v80.sdf(2081): Annotating cell drivers of INTERCONNECT source port.
+# ** Note: (vsim-3587) SDF Backannotation Successfully Completed.
+#    Time: 0 ps  Iteration: 0  Instance: /tb_top File: D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/sim/public-tests/tb/tb_top.sv
+# onfinish stop
+#  run -all
+# SEED 1 TEST P2.1
+# PASS P2.1 checks=66 errors=0
+# ** Note: $finish    : D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/sim/public-tests/tb/tb_pkg.sv(185)
+#    Time: 1980 ns  Iteration: 2  Instance: /tb_top
+# Break at D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/sim/public-tests/tb/tb_pkg.sv line 185
+# Stopped at D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/sim/public-tests/tb/tb_pkg.sv line 185
+#  quit -f
+# End time: 10:59:42 on Nov 30,2026, Elapsed time: 0:00:02
+# Errors: 0, Warnings: 107, Suppressed Errors: 530

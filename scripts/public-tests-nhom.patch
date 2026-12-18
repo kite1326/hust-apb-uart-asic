@@ -1,0 +1,311 @@
+# Patch các sửa của nhóm cho gói đề apb-uart-sinh-vien_2026-11-20/public-tests (Makefile: ghi kết quả vào build/sim,
+# -nocvg tự động, SIM_TIMEOUT + chạy lại 1 lần khi vsim treo; tests_pkg.sv: include và gọi test D; sta/Makefile: chạy được từ thư mục khác; README: đường dẫn).
+# Dùng: giải nén public-tests của thầy vào sim/public-tests rồi chạy, từ thư mục gốc repo:
+#   patch -p1 -d sim/public-tests < scripts/public-tests-nhom.patch
+# Test D (tb/tests/t_d*.sv) và suites/doi.txt đã nằm trong git.
+diff -ruN a/Makefile b/Makefile
+--- a/Makefile	2026-12-13 19:28:39.352960242 +0700
++++ b/Makefile	2026-12-13 19:28:39.353960273 +0700
+@@ -1,15 +1,15 @@
+ # public-tests/Makefile — chạy khung testbench công khai của đồ án APB-UART bằng Questa (rút gọn từ ref/dv/Makefile của lời giải tham chiếu).
+-#   make sim TEST=P1.1 [SEED=1] [RTL="..."] [COV=1]       một test, cwd = thư mục này; log ở run_<TEST>_<SEED>/{vlog.log,sim.log,sim.status}
++#   make sim TEST=P1.1 [SEED=1] [RTL="..."] [COV=1]       cập nhật P1.1.log và waveform trong thư mục kết quả
+ #   make regress [SUITE=public] [SEED=1 | SEEDS="1 7 2026"] [RTL="..."] [STOP_ON_FAIL=1]
+-#                                                          chạy tuần tự suites/$(SUITE).txt → run_regress_<YYYYMMDD_HHMMSS>_<SUITE>/summary.csv
++#                                                          cập nhật summary.csv trong thư mục kết quả của suite
+ #   make regress RTL=tb/stub/apb_uart.v                    tự kiểm khung: mọi test P phải FAIL trên module rỗng
+ #   make clean
+-# RTL: mặc định mọi tệp ../rtl/*.v (đội đặt RTL ở thư mục rtl/ cạnh public-tests/, hoặc truyền RTL="đường/dẫn/*.v").
++# RTL: mặc định mọi tệp ../../rtl/*.v, hoặc truyền RTL="đường/dẫn/*.v".
+ # files.f liệt kê tệp SV của khung (đường dẫn tương đối so với thư mục này), không chứa RTL.
+-# Mã thoát: sim trả khác 0 khi vlog có ** Warning/** Error, vsim trả khác 0 (sim.status do tb_pkg::report ghi: 0 PASS, 1 FAIL, 2 chưa kết thúc),
++# Mã thoát: sim trả khác 0 khi vlog có ** Warning/** Error, vsim trả khác 0, sim.status khác 0,
+ #   sim.log thiếu dòng "PASS <TEST>", hoặc có ** Error/** Fatal/FAIL. Dòng kết quả: "PASS <mã> checks=<n> errors=0" hoặc "FAIL <mã> checks=<n> errors=<m>".
+ SHELL    := /bin/bash
+-RTL      ?= $(wildcard ../rtl/*.v)
++RTL      ?= $(wildcard ../../rtl/*.v)
+ TEST     ?= P1.1
+ SEED     ?= 1
+ COV      ?=
+@@ -18,52 +18,81 @@
+ FILES_F  ?= files.f
+ TOP      ?= tb_top
+ RUNTAG   ?=
+-RUN       = run_$(TEST)_$(SEED)$(RUNTAG)
++BUILD_SIM := ../../build/sim
++REGRESS_DIR ?= $(BUILD_SIM)/$(if $(filter doi,$(SUITE)),doi,public-tests/$(SUITE))
+ VLOG_COV  = $(if $(COV),+cover=sbfec)
+-VSIM_COV  = $(if $(COV),-coverage)
++# NOCVG: Questa Altera Starter không có license svverification nên không dựng được covergroup của tb/coverage.sv.
++#   auto (mặc định): tự thêm -nocvg khi vsim -version báo bản Starter; NOCVG=0: bắt buộc chạy covergroup (Questa đầy đủ);
++#   NOCVG=1: luôn tắt covergroup. -nocvg không ảnh hưởng PASS/FAIL và độ phủ code (statement, branch, FSM).
++NOCVG    ?= auto
++ifeq ($(NOCVG),auto)
++  NOCVG := $(if $(shell vsim -version 2>/dev/null | grep -i starter),1,0)
++endif
++VSIM_COV  = $(if $(COV),-coverage) $(if $(filter 1,$(NOCVG)),-nocvg)
+ # vopt-2685, vopt-2718 (TFMPC): apb_uart được phép có cổng ra ngoài 16 cổng của bảng (đặc tả 1.2 mục 2),
+ # tb_top chỉ nối 16 cổng; hai cảnh báo này không phải lỗi của RTL nên bị tắt.
+ VSIM_SUPP = -suppress 2685,2718
+ DO_COV    = $(if $(COV),coverage save cov.ucdb;)
++# SIM_TIMEOUT (giây, nhóm thêm): Questa Starter đôi khi treo ở 100 % CPU sau $finish dù test đã in PASS
++# (gặp ở H4.06 seed 1 ngày 13/12/2026; chạy riêng thì thoát sau 9 s). Test dài nhất chỉ khoảng 60 s.
++# Quá hạn thì giết vsim và chạy lại test đó đúng một lần, in dòng RETRY. Cùng seed thì mô phỏng tất định,
++# nên chạy lại chỉ gỡ lỗi treo của công cụ; lỗi của thiết kế vẫn FAIL ở lần chạy lại (watchdog của khung là $fatal).
++SIM_TIMEOUT ?= 900
+ 
+ .PHONY: sim regress cov clean
+ 
+ sim:
+ 	@command -v vsim >/dev/null || { echo "thiếu Questa (vsim) trong PATH"; exit 2; }
+-	@test -n "$(RTL)" || { echo "thiếu RTL: đặt ../rtl/*.v hoặc truyền RTL=\"...\""; exit 2; }
++	@test -n "$(RTL)" || { echo "thiếu RTL: đặt ../../rtl/*.v hoặc truyền RTL=\"...\""; exit 2; }
+ 	@for f in $(RTL); do test -f $$f || { echo "thiếu tệp RTL $$f"; exit 2; }; done
+-	rm -rf $(RUN) && mkdir -p $(RUN) && vlib $(RUN)/work > /dev/null && echo 2 > $(RUN)/sim.status
+-	LC_ALL=C vlog -sv -mfcu -lint -quiet -work $(RUN)/work $(VLOG_COV) -f $(FILES_F) $(RTL) > $(RUN)/vlog.log 2>&1; rc=$$?; \
+-	  if [ $$rc -ne 0 ] || grep -qE "^\*\* (Warning|Error)" $(RUN)/vlog.log; then \
+-	    grep -E "^\*\* (Warning|Error)" $(RUN)/vlog.log | head -20; echo "FAIL $(TEST) seed=$(SEED) run=$(RUN) (vlog rc=$$rc, xem $(RUN)/vlog.log)"; exit 1; fi
+-	cd $(RUN) && LC_ALL=C vsim -c -quiet $(VSIM_SUPP) -lib work $(TOP) +TEST=$(TEST) +SEED=$(SEED) $(VSIM_COV) -l transcript -wlf vsim.wlf \
+-	  -do "onfinish stop; run -all; $(DO_COV) quit -code [exec cat sim.status]" > sim.log 2>&1; echo $$? > vsim.rc
+-	@grep -E "^# (PASS|FAIL) |^# \*\* (Error|Fatal)" $(RUN)/sim.log | head -20 | sed 's/^# //'
+-	@[ "$$(cat $(RUN)/vsim.rc)" = 0 ] && grep -qE "^# PASS $(TEST)( |$$)" $(RUN)/sim.log && ! grep -qE "^# (\*\* (Error|Fatal)|FAIL)" $(RUN)/sim.log \
+-	  && echo "PASS $(TEST) seed=$(SEED) run=$(RUN)" \
+-	  || { echo "FAIL $(TEST) seed=$(SEED) run=$(RUN) (vsim rc=$$(cat $(RUN)/vsim.rc), sim.status=$$(cat $(RUN)/sim.status), xem $(RUN)/sim.log)"; exit 1; }
++	@set -e; \
++	  dest=$$(realpath -m -- "$(REGRESS_DIR)"); name="$(TEST)$(if $(filter 1,$(SEED)),,.$(SEED))$(RUNTAG)"; \
++	  case "$$name" in ''|*[!a-zA-Z0-9_.-]*|.*) echo "Tên ca test không hợp lệ: $$name"; exit 2;; esac; \
++	  mkdir -p -- "$$dest"; \
++	  scratch=$$(mktemp -d "$$dest/.sim.XXXXXX"); \
++	  trap 'rm -rf -- "$$scratch"' EXIT; \
++	  base="$$dest/$$name"; \
++	  rm -f -- "$$base.log" "$$base.transcript" "$$base.wlf" "$$base.ucdb"; \
++	  echo 2 > "$$scratch/sim.status"; \
++	  vlib "$$scratch/work" > /dev/null; \
++	  rc=0; LC_ALL=C vlog -sv -mfcu -lint -quiet -work "$$scratch/work" $(VLOG_COV) -f $(FILES_F) $(RTL) > "$$scratch/vlog.log" 2>&1 || rc=$$?; \
++	  if [ $$rc -ne 0 ] || grep -qE "^\*\* (Warning|Error)" "$$scratch/vlog.log"; then \
++	    cp "$$scratch/vlog.log" "$$base.log"; echo "FAIL $(TEST) seed=$(SEED) (vlog rc=$$rc, xem $$base.log)"; exit 1; \
++	  fi; \
++	  for attempt in 1 2; do \
++	    rc=0; echo 2 > "$$scratch/sim.status"; \
++	    (cd "$$scratch" && LC_ALL=C timeout -k 10 $(SIM_TIMEOUT) vsim -c -quiet $(VSIM_SUPP) -lib work $(TOP) +TEST=$(TEST) +SEED=$(SEED) $(VSIM_COV) \
++	      -l "$$base.transcript" -wlf "$$base.wlf" -do "onfinish stop; run -all; $(DO_COV) quit -f") > "$$base.log" 2>&1 || rc=$$?; \
++	    if [ $$rc -ne 124 ] && [ $$rc -ne 137 ]; then break; fi; \
++	    echo "RETRY $(TEST) seed=$(SEED): vsim chưa thoát sau $(SIM_TIMEOUT) s (lần $$attempt)"; \
++	  done; \
++	  status=$$(tr -d '\r\n' < "$$scratch/sim.status"); \
++	  grep -E "^# (PASS|FAIL) |^# \*\* (Error|Fatal)" "$$base.log" | head -20 | sed 's/^# //'; \
++	  if [ $$rc -eq 0 ] && [ "$$status" = 0 ] && grep -qE "^# PASS $(TEST)( |$$)" "$$base.log" && ! grep -qE "^# (\*\* (Error|Fatal)|FAIL)" "$$base.log"; then \
++	    if [ -f "$$scratch/cov.ucdb" ]; then mv -- "$$scratch/cov.ucdb" "$$base.ucdb"; fi; \
++	    echo "PASS $(TEST) seed=$(SEED) log=$$base.log"; \
++	  else echo "FAIL $(TEST) seed=$(SEED) (vsim rc=$$rc, sim.status=$$status, xem $$base.log)"; exit 1; fi
+ 
+-ifndef REGRESS_DIR
+-REGRESS_DIR := run_regress_$(shell date +%Y%m%d_%H%M%S)_$(SUITE)
+-endif
+ SEEDS ?= $(SEED)
+ SUITE_FILE ?= suites/$(SUITE).txt
+ 
+ regress:
++	@command -v vsim >/dev/null || { echo "thiếu Questa (vsim) trong PATH"; exit 2; }
+ 	@test -f $(SUITE_FILE) || { echo "thiếu $(SUITE_FILE)"; exit 2; }
+ 	@mkdir -p $(REGRESS_DIR)
+ 	@echo "test,seed,checks,errors,result,seconds" > $(REGRESS_DIR)/summary.csv
+ 	@npass=0; nfail=0; t0=$$(date +%s); \
+ 	for s in $(SEEDS); do \
+ 	  for t in $$(grep -vE '^\s*(#|$$)' $(SUITE_FILE) | awk '{print $$1}'); do \
+-	    run=run_$${t}_$${s}$(RUNTAG); ts=$$(date +%s); \
+-	    $(MAKE) --no-print-directory sim TEST=$$t SEED=$$s RTL="$(RTL)" RUNTAG=$(RUNTAG) $(if $(COV),COV=1) > $(REGRESS_DIR)/$$t.$$s.out 2>&1; rc=$$?; \
++	    suffix=; if [ "$$s" != 1 ]; then suffix=".$$s"; fi; \
++	    log="$(REGRESS_DIR)/$${t}$$suffix$(RUNTAG).log"; ts=$$(date +%s); \
++	    $(MAKE) --no-print-directory sim TEST=$$t SEED=$$s RTL="$(RTL)" RUNTAG=$(RUNTAG) $(if $(COV),COV=1); rc=$$?; \
+ 	    sec=$$(( $$(date +%s) - ts )); \
+-	    ce=$$(sed -nE 's/^# (PASS|FAIL) [^ ]+ checks=([0-9]+) errors=([0-9]+).*/\2,\3/p' $$run/sim.log 2>/dev/null | tail -1); \
++	    ce=$$(sed -nE 's/^# (PASS|FAIL) [^ ]+ checks=([0-9]+) errors=([0-9]+).*/\2,\3/p' "$$log" 2>/dev/null | tail -1); \
+ 	    [ -n "$$ce" ] || ce=","; \
+ 	    if [ $$rc -eq 0 ]; then res=PASS; npass=$$((npass+1)); else res=FAIL; nfail=$$((nfail+1)); fi; \
+ 	    echo "$$t,$$s,$$ce,$$res,$$sec" >> $(REGRESS_DIR)/summary.csv; \
+-	    printf "%-8s seed=%-5s %-4s %4ss  %s\n" $$t $$s $$res $$sec $$run/sim.log; \
++	    printf "%-8s seed=%-5s %-4s %4ss  %s\n" $$t $$s $$res $$sec "$$log"; \
+ 	    if [ $$res = FAIL ] && [ -n "$(STOP_ON_FAIL)" ]; then break 2; fi; \
+ 	  done; \
+ 	done; \
+@@ -71,19 +100,20 @@
+ 	[ $$nfail -eq 0 ]
+ 
+ # Độ phủ mã của RTL (phần D1): chạy sim/regress với COV=1 trước, rồi make cov.
+-#   Gộp mọi run_*/cov.ucdb → merged.ucdb; in statement, branch, FSM state theo từng module RTL (bỏ module, package, interface của khung tb).
++#   Gộp cov.ucdb của suite → merged.ucdb; in statement, branch, FSM state theo từng module RTL.
+ #   Chi tiết từng dòng chưa phủ: cov.txt.
+ TB_DUS = tb_top tb_checker apb_if uart_if tb_pkg apb_master_pkg reg_model_pkg uart_ext_tx_pkg uart_ext_rx_pkg scoreboard_pkg coverage_pkg tests_pkg
+ cov:
+-	@ls run_*/cov.ucdb >/dev/null 2>&1 || { echo "chưa có run_*/cov.ucdb: chạy make sim hoặc make regress với COV=1"; exit 2; }
+-	vcover merge merged.ucdb run_*/cov.ucdb > /dev/null
+-	vcover report -details -codeAll merged.ucdb > cov.txt
+-	vcover report -summary -code bfs -du='*' merged.ucdb > cov_summary.txt
++	@ls "$(REGRESS_DIR)"/[PDH][0-9]*.ucdb >/dev/null 2>&1 || { echo "chưa có UCDB: chạy make sim hoặc make regress với COV=1"; exit 2; }
++	vcover merge "$(REGRESS_DIR)/merged.ucdb" "$(REGRESS_DIR)"/[PDH][0-9]*.ucdb > /dev/null
++	vcover report -details -codeAll "$(REGRESS_DIR)/merged.ucdb" > "$(REGRESS_DIR)/cov.txt"
++	vcover report -summary -code bfs -du='*' "$(REGRESS_DIR)/merged.ucdb" > "$(REGRESS_DIR)/cov_summary.txt"
+ 	@printf "%-24s %10s %10s %10s\n" module statement branch fsm_state
+ 	@awk -v skip="$(TB_DUS)" 'BEGIN{n=split(skip,a," "); for(i=1;i<=n;i++) no[a[i]]=1} \
+ 	     /^=== Design Unit: /{m=$$NF; sub(/^[^.]*\./,"",m); p=!(m in no)} \
+ 	     p && /^ *Statements /{st[m]=$$NF} p && /^ *Branches /{br[m]=$$NF} p && /^ *FSM States /{fs[m]=$$NF} \
+-	     END{for (k in st) printf "%-24s %10s %10s %10s\n", k, st[k], br[k], (k in fs)?fs[k]:"-"}' cov_summary.txt | sort
++	     END{for (k in st) printf "%-24s %10s %10s %10s\n", k, st[k], br[k], (k in fs)?fs[k]:"-"}' "$(REGRESS_DIR)/cov_summary.txt" | sort
+ 
+ clean:
+-	rm -rf run_* transcript vsim.wlf work merged.ucdb cov.txt cov_summary.txt
++	rm -f -- "$(REGRESS_DIR)"/[PDH][0-9]*.{log,transcript,wlf,ucdb} "$(REGRESS_DIR)/summary.csv" \
++	  "$(REGRESS_DIR)/merged.ucdb" "$(REGRESS_DIR)/cov.txt" "$(REGRESS_DIR)/cov_summary.txt"
+diff -ruN a/README.md b/README.md
+--- a/README.md	2026-12-13 19:28:39.352960242 +0700
++++ b/README.md	2026-12-13 19:28:39.353960273 +0700
+@@ -44,18 +44,18 @@
+ 
+ RTL của đội không nằm trong `files.f`; biến `RTL` của `Makefile` trỏ tới các tệp RTL. `tb_top` nối DUT theo tên đúng 16 cổng của spec mục 2. `apb_uart` của đội được phép có thêm cổng ra (spec 1.2 mục 2); các cổng đó để hở và Questa không báo cảnh báo vì `Makefile` tắt vopt-2685, vopt-2718.
+ 
+-## 2. Chạy bằng Questa
++## 2. Chạy bằng QuestaSim
+ 
+ ```bash
+ source ~/tools/env.sh                                   # Questa Sim-64 2025.1_2 trong PATH (đường dẫn theo máy)
+-cd public-tests
+-make sim TEST=P1.1                                      # RTL mặc định: ../rtl/*.v; kết quả ở run_P1.1_1/sim.log
+-make sim TEST=P3.1 SEED=7 RTL="$(ls ../my_rtl/*.v)"     # RTL ở thư mục khác, seed 7
+-make regress SUITE=public SEEDS="1 7 2026"              # 20 test × 3 seed → run_regress_<thời gian>_public/summary.csv
+-make sim TEST=P1.1 RTL=tb/stub/apb_uart.v               # tự kiểm khung: phải FAIL
++cd sim/public-tests
++make sim TEST=P1.1
++make sim TEST=P3.1 SEED=7
++make regress SUITE=public SEEDS="1 7 2026"
++make sim TEST=P1.1 RTL=tb/stub/apb_uart.v REGRESS_DIR=../../build/sim/public-tests/stub
+ ```
+ 
+-Lệnh Questa tương đương, chạy từ `public-tests/`:
++Lệnh Questa tương đương, chạy từ `sim/public-tests/`:
+ 
+ ```bash
+ vlog -sv -mfcu -lint -quiet -work run/work -f files.f <rtl>.v
+@@ -63,19 +63,27 @@
+   -do "onfinish stop; run -all; quit -code [exec cat sim.status]"
+ ```
+ 
+-`+TEST=<mã>` chọn test; `+SEED=<n>` đặt seed cho `$urandom` và `randomize()` (mặc định 1); dòng đầu của log in `SEED <n> TEST <mã>`. `LC_ALL=C` giữ chữ có dấu trong transcript.
++`+TEST=<mã>` chọn test. `+SEED=<n>` đặt seed cho `$urandom` và `randomize()` (mặc định 1). `make` dùng RTL trong `../../rtl/` và cập nhật log, waveform cùng `summary.csv` của suite tại `build/sim/public-tests/<suite>/`. Suite `doi` dùng `build/sim/doi/`. Ví dụ, `P1.1.log` là log seed 1 và `P1.1.7.log` là log seed 7. Có thể dùng `REGRESS_DIR` cho trường hợp chạy riêng như netlist hoặc stub.
++
++Để kiểm tra netlist Yosys ở đường dẫn cố định, chạy từ cùng thư mục.
++
++```bash
++make regress SUITE=public RTL=../../build/sim/netlist/apb_uart_netlist.v REGRESS_DIR=../../build/sim/netlist/tests
++```
+ 
+ ## 2a. Bộ 108 test H mã hoá, độ phủ
+ 
+ ```bash
+ make regress SUITE=hidden FILES_F=files_hidden.f              # 108 test H, seed 1
+ make regress SUITE=all    FILES_F=files_hidden.f SEEDS="1 7"   # 128 test × 2 seed
+-make sim TEST=H3.07 FILES_F=files_hidden.f                     # một test
+-make regress SUITE=hidden FILES_F=files_hidden.f RTL=tb/stub/apb_uart.v   # tự kiểm gói: mọi test FAIL
+-make regress SUITE=public COV=1                                # ghi cov.ucdb cho từng test
+-make cov                                                       # statement, branch, FSM state theo module RTL; chi tiết ở cov.txt
++make sim SUITE=hidden TEST=H3.07 FILES_F=files_hidden.f        # một test
++make regress SUITE=hidden FILES_F=files_hidden.f RTL=tb/stub/apb_uart.v REGRESS_DIR=../../build/sim/public-tests/stub-hidden
++make regress SUITE=public COV=1                              # ghi UCDB cho từng test
++make cov SUITE=public                                        # ghi cov.txt và cov_summary.txt của suite
+ ```
+ 
++Mặc định Questa chạy với `-nocvg` để dùng được trên bản Starter. `COV=1` bật đo độ phủ mã RTL.
++
+ Gói mã hoá đã chạy thử ngày 19/11/2026 trên Questa Sim-64 2025.1_2, seed 1: RTL tham chiếu đạt 128/128 (281 s), module rỗng đạt 0/108, một bản RTL cài lỗi đảo parity chẵn và lẻ đạt 50/108. Phiên bản Questa khác chưa kiểm. Dòng `ERR` của test H in mục đặc tả và nội dung kiểm; mã nguồn test không đọc được.
+ 
+ ## 3. Định dạng kết quả và mã thoát
+@@ -87,7 +95,7 @@
+ FAIL P1.1 checks=49 errors=36
+ ```
+ 
+-`checks` là số phép kiểm đã thực hiện, `errors` là số phép kiểm sai cộng số lần assertion vi phạm. Khi FAIL, `report()` gọi `$fatal(1)`; vì `vsim -c` trả mã 0 sau `$fatal`, `report()` ghi thêm tệp `sim.status` (0 PASS, 1 FAIL, 2 chưa kết thúc) và do-script kết thúc bằng `quit -code [exec cat sim.status]`, nên `vsim` và `make sim` trả khác 0 khi FAIL. Mã test không tồn tại cho `FAIL <mã> checks=0 errors=1`. Mỗi test có watchdog theo tốc độ baud; test quá hạn in `ERR watchdog` và FAIL.
++`checks` là số phép kiểm đã thực hiện. `errors` là số phép kiểm sai cộng số lần assertion vi phạm. `make sim` kiểm tra mã thoát Questa, dòng kết quả trong log và `sim.status` (0 PASS, 1 FAIL, 2 chưa kết thúc). Mã test không tồn tại cho `FAIL <mã> checks=0 errors=1`. Mỗi test có watchdog theo tốc độ baud. Test quá hạn in `ERR watchdog` và FAIL.
+ 
+ Dòng `<thời gian> ERR <nội dung>` ghi từng phép kiểm sai kèm giá trị đọc và kỳ vọng; dòng `INFO` ghi số đo chỉ để tham khảo. Assertion vi phạm in tối đa 5 dòng mỗi tên và tổng số ở cuối (`INFO SVA <tên>: <n> vi phạm`).
+ 
+diff -ruN a/sta/Makefile b/sta/Makefile
+--- a/sta/Makefile	2026-12-13 19:28:39.351960212 +0700
++++ b/sta/Makefile	2026-12-13 19:28:39.356960364 +0700
+@@ -4,6 +4,8 @@
+ #   make all   TOP=tt_um_<đội> SRCS="..."                     synth rồi sta ở 3 corner
+ # Biến: PDK_ROOT (thư mục chứa sky130A/, cài bằng ciel hoặc volare), YOSYS, STA (lệnh yosys, sta).
+ SHELL    := /bin/bash
++STA_MAKEFILE := $(abspath $(lastword $(MAKEFILE_LIST)))
++STA_SCRIPTS  := $(dir $(STA_MAKEFILE))
+ PDK_ROOT ?= $(HOME)/.ciel
+ SKY130A  ?= $(PDK_ROOT)/sky130A
+ PDK_HD   := $(SKY130A)/libs.ref/sky130_fd_sc_hd
+@@ -16,7 +18,7 @@
+ TOP      ?=
+ SRCS     ?=
+ CORNER   ?= ss
+-SDC      ?= tt_wrapper.sdc
++SDC      ?= $(STA_SCRIPTS)tt_wrapper.sdc
+ NL        = out/$(TOP).v
+ 
+ .PHONY: synth sta all clean
+@@ -30,7 +32,7 @@
+ 	@test -n "$(TOP)" || { echo "thiếu TOP=tt_um_<đội>"; exit 2; }
+ 	@test -n "$(SRCS)" || { echo "thiếu SRCS=\"<các tệp RTL>\""; exit 2; }
+ 	TOP=$(TOP) LIB=$(LIB_tt) DONT_USE=$(abspath out/dont_use.txt) OUT_V=$(NL) SRCS="$(SRCS)" \
+-	  $(YOSYS) -q -l out/synth_$(TOP).log -c synth.tcl
++	  $(YOSYS) -q -l out/synth_$(TOP).log -c "$(STA_SCRIPTS)synth.tcl"
+ 	@grep -E "Chip area|cells$$" out/$(TOP).stat.txt | tail -2
+ 
+ sta:
+@@ -38,11 +40,11 @@
+ 	@test -f $(NL) || { echo "chưa có $(NL): chạy make synth trước"; exit 2; }
+ 	@test -n "$(LIB_$(CORNER))" || { echo "CORNER phải là tt, ss hoặc ff"; exit 2; }
+ 	CORNER=$(CORNER) LIB=$(LIB_$(CORNER)) NETLIST=$(NL) SDC=$(SDC) OUT=out/$(CORNER) TOP=$(TOP) \
+-	  $(STA) -no_splash -exit sta.tcl > out/sta_$(CORNER).log 2>&1
++	  $(STA) -no_splash -exit "$(STA_SCRIPTS)sta.tcl" > out/sta_$(CORNER).log 2>&1
+ 	@cat out/$(CORNER)/summary.txt
+ 
+ all: synth
+-	@for c in tt ss ff; do $(MAKE) --no-print-directory sta TOP=$(TOP) CORNER=$$c || exit 1; done
++	@for c in tt ss ff; do $(MAKE) --no-print-directory -f "$(STA_MAKEFILE)" sta TOP=$(TOP) CORNER=$$c || exit 1; done
+ 
+ clean:
+ 	rm -rf out
+diff -ruN a/tb/tests_pkg.sv b/tb/tests_pkg.sv
+--- a/tb/tests_pkg.sv	2026-12-13 19:28:39.349960151 +0700
++++ b/tb/tests_pkg.sv	2026-12-13 19:28:39.354960303 +0700
+@@ -212,6 +212,16 @@
+   `include "tests/t_p6_1.sv"
+   `include "tests/t_p6_2.sv"
+   `include "tests/t_p7_1.sv"
++  `include "tests/t_d1_01.sv"
++  `include "tests/t_d2_01.sv"
++  `include "tests/t_d3_01.sv"
++  `include "tests/t_d4_01.sv"
++  `include "tests/t_d4_02.sv"
++  `include "tests/t_d4_03.sv"
++  `include "tests/t_d5_01.sv"
++  `include "tests/t_d6_01.sv"
++  `include "tests/t_d6_02.sv"
++  `include "tests/t_d7_01.sv"
+ 
+   task automatic run_test(input string name, output bit found);
+     found = 1'b1;
+@@ -236,6 +246,16 @@
+       "P6.1": t_p6_1();
+       "P6.2": t_p6_2();
+       "P7.1": t_p7_1();
++      "D1.01": t_d1_01();
++      "D2.01": t_d2_01();
++      "D3.01": t_d3_01();
++      "D4.01": t_d4_01();
++      "D4.02": t_d4_02();
++      "D4.03": t_d4_03();
++      "D5.01": t_d5_01();
++      "D6.01": t_d6_01();
++      "D6.02": t_d6_02();
++      "D7.01": t_d7_01();
+       default: found = 1'b0;
+     endcase
+   endtask

@@ -1,0 +1,131 @@
+# ** Note: (vsim-220) 'D:/AppsStudy/Questa/25.1std/questa_fse/win64/../modelsim.ini' is used as the ini file.
+# vsim -c -quiet -t 1ps -sdfmin "/tb_tt_um_hust_apb_uart/dut=D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\G7 Result\GDS_logs\runs\wokwi\final\sdf\min_ff_n40C_1v95\tt_um_hust_apb_uart__min_ff_n40C_1v95.sdf" -l min_ff_n40C_1v95.log -wlf min_ff_n40C_1v95.wlf work.tb_tt_um_hust_apb_uart -do "onfinish stop; run -all; quit -f" 
+# Start time: 21:41:22 on Nov 29,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Note: (vopt-220) 'D:/AppsStudy/Questa/25.1std/questa_fse/win64/../modelsim.ini' is used as the ini file.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\G7 Result\GDS_logs\runs\wokwi\final\nl\tt_um_hust_apb_uart.nl.v(5392): (vopt-2685) [TFMPC] - Too few port connections for 'clkload0'.  Expected 2, found 1.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\G7 Result\GDS_logs\runs\wokwi\final\nl\tt_um_hust_apb_uart.nl.v(5392): (vopt-2718) [TFMPC] - Missing connection for port 'X'.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\G7 Result\GDS_logs\runs\wokwi\final\nl\tt_um_hust_apb_uart.nl.v(5393): (vopt-2685) [TFMPC] - Too few port connections for 'clkload1'.  Expected 2, found 1.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\G7 Result\GDS_logs\runs\wokwi\final\nl\tt_um_hust_apb_uart.nl.v(5393): (vopt-2718) [TFMPC] - Missing connection for port 'X'.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\G7 Result\GDS_logs\runs\wokwi\final\nl\tt_um_hust_apb_uart.nl.v(5394): (vopt-2685) [TFMPC] - Too few port connections for 'clkload10'.  Expected 2, found 1.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\G7 Result\GDS_logs\runs\wokwi\final\nl\tt_um_hust_apb_uart.nl.v(5394): (vopt-2718) [TFMPC] - Missing connection for port 'X'.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\G7 Result\GDS_logs\runs\wokwi\final\nl\tt_um_hust_apb_uart.nl.v(5395): (vopt-2685) [TFMPC] - Too few port connections for 'clkload11'.  Expected 2, found 1.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\G7 Result\GDS_logs\runs\wokwi\final\nl\tt_um_hust_apb_uart.nl.v(5395): (vopt-2718) [TFMPC] - Missing connection for port 'X'.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\G7 Result\GDS_logs\runs\wokwi\final\nl\tt_um_hust_apb_uart.nl.v(5396): (vopt-2685) [TFMPC] - Too few port connections for 'clkload12'.  Expected 2, found 1.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\G7 Result\GDS_logs\runs\wokwi\final\nl\tt_um_hust_apb_uart.nl.v(5396): (vopt-2718) [TFMPC] - Missing connection for port 'X'.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\G7 Result\GDS_logs\runs\wokwi\final\nl\tt_um_hust_apb_uart.nl.v(5397): (vopt-2685) [TFMPC] - Too few port connections for 'clkload13'.  Expected 2, found 1.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\G7 Result\GDS_logs\runs\wokwi\final\nl\tt_um_hust_apb_uart.nl.v(5397): (vopt-2718) [TFMPC] - Missing connection for port 'X'.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\G7 Result\GDS_logs\runs\wokwi\final\nl\tt_um_hust_apb_uart.nl.v(5398): (vopt-2685) [TFMPC] - Too few port connections for 'clkload14'.  Expected 2, found 1.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\G7 Result\GDS_logs\runs\wokwi\final\nl\tt_um_hust_apb_uart.nl.v(5398): (vopt-2718) [TFMPC] - Missing connection for port 'X'.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\G7 Result\GDS_logs\runs\wokwi\final\nl\tt_um_hust_apb_uart.nl.v(5399): (vopt-2685) [TFMPC] - Too few port connections for 'clkload2'.  Expected 2, found 1.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\G7 Result\GDS_logs\runs\wokwi\final\nl\tt_um_hust_apb_uart.nl.v(5399): (vopt-2718) [TFMPC] - Missing connection for port 'X'.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\G7 Result\GDS_logs\runs\wokwi\final\nl\tt_um_hust_apb_uart.nl.v(5400): (vopt-2685) [TFMPC] - Too few port connections for 'clkload3'.  Expected 2, found 1.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\G7 Result\GDS_logs\runs\wokwi\final\nl\tt_um_hust_apb_uart.nl.v(5400): (vopt-2718) [TFMPC] - Missing connection for port 'X'.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\G7 Result\GDS_logs\runs\wokwi\final\nl\tt_um_hust_apb_uart.nl.v(5401): (vopt-2685) [TFMPC] - Too few port connections for 'clkload4'.  Expected 2, found 1.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\G7 Result\GDS_logs\runs\wokwi\final\nl\tt_um_hust_apb_uart.nl.v(5401): (vopt-2718) [TFMPC] - Missing connection for port 'X'.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\G7 Result\GDS_logs\runs\wokwi\final\nl\tt_um_hust_apb_uart.nl.v(5402): (vopt-2685) [TFMPC] - Too few port connections for 'clkload5'.  Expected 2, found 1.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\G7 Result\GDS_logs\runs\wokwi\final\nl\tt_um_hust_apb_uart.nl.v(5402): (vopt-2718) [TFMPC] - Missing connection for port 'Y'.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\G7 Result\GDS_logs\runs\wokwi\final\nl\tt_um_hust_apb_uart.nl.v(5403): (vopt-2685) [TFMPC] - Too few port connections for 'clkload6'.  Expected 2, found 1.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\G7 Result\GDS_logs\runs\wokwi\final\nl\tt_um_hust_apb_uart.nl.v(5403): (vopt-2718) [TFMPC] - Missing connection for port 'X'.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\G7 Result\GDS_logs\runs\wokwi\final\nl\tt_um_hust_apb_uart.nl.v(5404): (vopt-2685) [TFMPC] - Too few port connections for 'clkload7'.  Expected 2, found 1.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\G7 Result\GDS_logs\runs\wokwi\final\nl\tt_um_hust_apb_uart.nl.v(5404): (vopt-2718) [TFMPC] - Missing connection for port 'X'.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\G7 Result\GDS_logs\runs\wokwi\final\nl\tt_um_hust_apb_uart.nl.v(5405): (vopt-2685) [TFMPC] - Too few port connections for 'clkload8'.  Expected 2, found 1.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\G7 Result\GDS_logs\runs\wokwi\final\nl\tt_um_hust_apb_uart.nl.v(5405): (vopt-2718) [TFMPC] - Missing connection for port 'X'.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\G7 Result\GDS_logs\runs\wokwi\final\nl\tt_um_hust_apb_uart.nl.v(5406): (vopt-2685) [TFMPC] - Too few port connections for 'clkload9'.  Expected 2, found 1.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\G7 Result\GDS_logs\runs\wokwi\final\nl\tt_um_hust_apb_uart.nl.v(5406): (vopt-2718) [TFMPC] - Missing connection for port 'X'.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\G7 Result\GDS_logs\runs\wokwi\final\nl\tt_um_hust_apb_uart.nl.v(5879): (vopt-2685) [TFMPC] - Too few port connections for 'tt_um_hust_apb_uart'.  Expected 2, found 1.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\G7 Result\GDS_logs\runs\wokwi\final\nl\tt_um_hust_apb_uart.nl.v(5879): (vopt-2718) [TFMPC] - Missing connection for port 'HI'.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\G7 Result\GDS_logs\runs\wokwi\final\nl\tt_um_hust_apb_uart.nl.v(5880): (vopt-2685) [TFMPC] - Too few port connections for 'tt_um_hust_apb_uart_83'.  Expected 2, found 1.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\G7 Result\GDS_logs\runs\wokwi\final\nl\tt_um_hust_apb_uart.nl.v(5880): (vopt-2718) [TFMPC] - Missing connection for port 'HI'.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\G7 Result\GDS_logs\runs\wokwi\final\nl\tt_um_hust_apb_uart.nl.v(5881): (vopt-2685) [TFMPC] - Too few port connections for 'tt_um_hust_apb_uart_84'.  Expected 2, found 1.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\G7 Result\GDS_logs\runs\wokwi\final\nl\tt_um_hust_apb_uart.nl.v(5881): (vopt-2718) [TFMPC] - Missing connection for port 'HI'.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\G7 Result\GDS_logs\runs\wokwi\final\nl\tt_um_hust_apb_uart.nl.v(5882): (vopt-2685) [TFMPC] - Too few port connections for 'tt_um_hust_apb_uart_85'.  Expected 2, found 1.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\G7 Result\GDS_logs\runs\wokwi\final\nl\tt_um_hust_apb_uart.nl.v(5882): (vopt-2718) [TFMPC] - Missing connection for port 'HI'.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\G7 Result\GDS_logs\runs\wokwi\final\nl\tt_um_hust_apb_uart.nl.v(5883): (vopt-2685) [TFMPC] - Too few port connections for 'tt_um_hust_apb_uart_86'.  Expected 2, found 1.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\G7 Result\GDS_logs\runs\wokwi\final\nl\tt_um_hust_apb_uart.nl.v(5883): (vopt-2718) [TFMPC] - Missing connection for port 'HI'.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\G7 Result\GDS_logs\runs\wokwi\final\nl\tt_um_hust_apb_uart.nl.v(5884): (vopt-2685) [TFMPC] - Too few port connections for 'tt_um_hust_apb_uart_87'.  Expected 2, found 1.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\G7 Result\GDS_logs\runs\wokwi\final\nl\tt_um_hust_apb_uart.nl.v(5884): (vopt-2718) [TFMPC] - Missing connection for port 'HI'.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\G7 Result\GDS_logs\runs\wokwi\final\nl\tt_um_hust_apb_uart.nl.v(5885): (vopt-2685) [TFMPC] - Too few port connections for 'tt_um_hust_apb_uart_88'.  Expected 2, found 1.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\G7 Result\GDS_logs\runs\wokwi\final\nl\tt_um_hust_apb_uart.nl.v(5885): (vopt-2718) [TFMPC] - Missing connection for port 'HI'.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\G7 Result\GDS_logs\runs\wokwi\final\nl\tt_um_hust_apb_uart.nl.v(5886): (vopt-2685) [TFMPC] - Too few port connections for 'tt_um_hust_apb_uart_89'.  Expected 2, found 1.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\G7 Result\GDS_logs\runs\wokwi\final\nl\tt_um_hust_apb_uart.nl.v(5886): (vopt-2718) [TFMPC] - Missing connection for port 'HI'.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\G7 Result\GDS_logs\runs\wokwi\final\nl\tt_um_hust_apb_uart.nl.v(5887): (vopt-2685) [TFMPC] - Too few port connections for 'tt_um_hust_apb_uart_90'.  Expected 2, found 1.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\G7 Result\GDS_logs\runs\wokwi\final\nl\tt_um_hust_apb_uart.nl.v(5887): (vopt-2718) [TFMPC] - Missing connection for port 'HI'.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\G7 Result\GDS_logs\runs\wokwi\final\nl\tt_um_hust_apb_uart.nl.v(5888): (vopt-2685) [TFMPC] - Too few port connections for 'tt_um_hust_apb_uart_91'.  Expected 2, found 1.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\G7 Result\GDS_logs\runs\wokwi\final\nl\tt_um_hust_apb_uart.nl.v(5888): (vopt-2718) [TFMPC] - Missing connection for port 'HI'.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\G7 Result\GDS_logs\runs\wokwi\final\nl\tt_um_hust_apb_uart.nl.v(5889): (vopt-2685) [TFMPC] - Too few port connections for 'tt_um_hust_apb_uart_92'.  Expected 2, found 1.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\G7 Result\GDS_logs\runs\wokwi\final\nl\tt_um_hust_apb_uart.nl.v(5889): (vopt-2718) [TFMPC] - Missing connection for port 'HI'.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\G7 Result\GDS_logs\runs\wokwi\final\nl\tt_um_hust_apb_uart.nl.v(5890): (vopt-2685) [TFMPC] - Too few port connections for 'tt_um_hust_apb_uart_93'.  Expected 2, found 1.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\G7 Result\GDS_logs\runs\wokwi\final\nl\tt_um_hust_apb_uart.nl.v(5890): (vopt-2718) [TFMPC] - Missing connection for port 'HI'.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\G7 Result\GDS_logs\runs\wokwi\final\nl\tt_um_hust_apb_uart.nl.v(5891): (vopt-2685) [TFMPC] - Too few port connections for 'tt_um_hust_apb_uart_94'.  Expected 2, found 1.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\G7 Result\GDS_logs\runs\wokwi\final\nl\tt_um_hust_apb_uart.nl.v(5891): (vopt-2718) [TFMPC] - Missing connection for port 'HI'.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\G7 Result\GDS_logs\runs\wokwi\final\nl\tt_um_hust_apb_uart.nl.v(5892): (vopt-2685) [TFMPC] - Too few port connections for 'tt_um_hust_apb_uart_95'.  Expected 2, found 1.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\G7 Result\GDS_logs\runs\wokwi\final\nl\tt_um_hust_apb_uart.nl.v(5892): (vopt-2718) [TFMPC] - Missing connection for port 'HI'.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\G7 Result\GDS_logs\runs\wokwi\final\nl\tt_um_hust_apb_uart.nl.v(5893): (vopt-2685) [TFMPC] - Too few port connections for 'tt_um_hust_apb_uart_96'.  Expected 2, found 1.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\G7 Result\GDS_logs\runs\wokwi\final\nl\tt_um_hust_apb_uart.nl.v(5893): (vopt-2718) [TFMPC] - Missing connection for port 'HI'.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\G7 Result\GDS_logs\runs\wokwi\final\nl\tt_um_hust_apb_uart.nl.v(5894): (vopt-2685) [TFMPC] - Too few port connections for 'tt_um_hust_apb_uart_97'.  Expected 2, found 1.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\G7 Result\GDS_logs\runs\wokwi\final\nl\tt_um_hust_apb_uart.nl.v(5894): (vopt-2718) [TFMPC] - Missing connection for port 'HI'.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\G7 Result\GDS_logs\runs\wokwi\final\nl\tt_um_hust_apb_uart.nl.v(5895): (vopt-2685) [TFMPC] - Too few port connections for 'tt_um_hust_apb_uart_98'.  Expected 2, found 1.
+# ** Warning: D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\G7 Result\GDS_logs\runs\wokwi\final\nl\tt_um_hust_apb_uart.nl.v(5895): (vopt-2718) [TFMPC] - Missing connection for port 'HI'.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=64.
+# //  Questa Altera Starter FPGA Edition-64
+# //  Version 2025.2 win64 May 31 2025
+# //
+# // Unpublished work. Copyright 2025 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# ** Warning: (vsim-SDF-16107) D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\G7 Result\GDS_logs\runs\wokwi\final\sdf\min_ff_n40C_1v95\tt_um_hust_apb_uart__min_ff_n40C_1v95.sdf(2712): The interconnect '/tb_tt_um_hust_apb_uart/dut/tt_um_hust_apb_uart/LO' is not connected to the destination '/tb_tt_um_hust_apb_uart/dut/uio_oe'.
+# The interconnect request will be replaced with a port annotation at the destination.
+# ** Warning: (vsim-SDF-16107) D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\G7 Result\GDS_logs\runs\wokwi\final\sdf\min_ff_n40C_1v95\tt_um_hust_apb_uart__min_ff_n40C_1v95.sdf(2713): The interconnect '/tb_tt_um_hust_apb_uart/dut/tt_um_hust_apb_uart_83/LO' is not connected to the destination '/tb_tt_um_hust_apb_uart/dut/uio_oe'.
+# The interconnect request will be replaced with a port annotation at the destination.
+# ** Warning: (vsim-SDF-16107) D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\G7 Result\GDS_logs\runs\wokwi\final\sdf\min_ff_n40C_1v95\tt_um_hust_apb_uart__min_ff_n40C_1v95.sdf(2714): The interconnect '/tb_tt_um_hust_apb_uart/dut/tt_um_hust_apb_uart_84/LO' is not connected to the destination '/tb_tt_um_hust_apb_uart/dut/uio_oe'.
+# The interconnect request will be replaced with a port annotation at the destination.
+# ** Warning: (vsim-SDF-16107) D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\G7 Result\GDS_logs\runs\wokwi\final\sdf\min_ff_n40C_1v95\tt_um_hust_apb_uart__min_ff_n40C_1v95.sdf(2715): The interconnect '/tb_tt_um_hust_apb_uart/dut/tt_um_hust_apb_uart_85/LO' is not connected to the destination '/tb_tt_um_hust_apb_uart/dut/uio_oe'.
+# The interconnect request will be replaced with a port annotation at the destination.
+# ** Warning: (vsim-SDF-16107) D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\G7 Result\GDS_logs\runs\wokwi\final\sdf\min_ff_n40C_1v95\tt_um_hust_apb_uart__min_ff_n40C_1v95.sdf(2716): The interconnect '/tb_tt_um_hust_apb_uart/dut/tt_um_hust_apb_uart_86/LO' is not connected to the destination '/tb_tt_um_hust_apb_uart/dut/uio_oe'.
+# The interconnect request will be replaced with a port annotation at the destination.
+# ** Warning: (vsim-SDF-16107) D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\G7 Result\GDS_logs\runs\wokwi\final\sdf\min_ff_n40C_1v95\tt_um_hust_apb_uart__min_ff_n40C_1v95.sdf(2717): The interconnect '/tb_tt_um_hust_apb_uart/dut/tt_um_hust_apb_uart_87/LO' is not connected to the destination '/tb_tt_um_hust_apb_uart/dut/uio_oe'.
+# The interconnect request will be replaced with a port annotation at the destination.
+# ** Warning: (vsim-SDF-16107) D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\G7 Result\GDS_logs\runs\wokwi\final\sdf\min_ff_n40C_1v95\tt_um_hust_apb_uart__min_ff_n40C_1v95.sdf(2718): The interconnect '/tb_tt_um_hust_apb_uart/dut/tt_um_hust_apb_uart_88/LO' is not connected to the destination '/tb_tt_um_hust_apb_uart/dut/uio_oe'.
+# The interconnect request will be replaced with a port annotation at the destination.
+# ** Warning: (vsim-SDF-16107) D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\G7 Result\GDS_logs\runs\wokwi\final\sdf\min_ff_n40C_1v95\tt_um_hust_apb_uart__min_ff_n40C_1v95.sdf(2719): The interconnect '/tb_tt_um_hust_apb_uart/dut/tt_um_hust_apb_uart_89/LO' is not connected to the destination '/tb_tt_um_hust_apb_uart/dut/uio_oe'.
+# The interconnect request will be replaced with a port annotation at the destination.
+# ** Warning: (vsim-SDF-16107) D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\G7 Result\GDS_logs\runs\wokwi\final\sdf\min_ff_n40C_1v95\tt_um_hust_apb_uart__min_ff_n40C_1v95.sdf(2720): The interconnect '/tb_tt_um_hust_apb_uart/dut/tt_um_hust_apb_uart_90/LO' is not connected to the destination '/tb_tt_um_hust_apb_uart/dut/uio_out'.
+# The interconnect request will be replaced with a port annotation at the destination.
+# ** Warning: (vsim-SDF-16107) D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\G7 Result\GDS_logs\runs\wokwi\final\sdf\min_ff_n40C_1v95\tt_um_hust_apb_uart__min_ff_n40C_1v95.sdf(2721): The interconnect '/tb_tt_um_hust_apb_uart/dut/tt_um_hust_apb_uart_91/LO' is not connected to the destination '/tb_tt_um_hust_apb_uart/dut/uio_out'.
+# The interconnect request will be replaced with a port annotation at the destination.
+# ** Warning: (vsim-SDF-16107) D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\G7 Result\GDS_logs\runs\wokwi\final\sdf\min_ff_n40C_1v95\tt_um_hust_apb_uart__min_ff_n40C_1v95.sdf(2722): The interconnect '/tb_tt_um_hust_apb_uart/dut/tt_um_hust_apb_uart_92/LO' is not connected to the destination '/tb_tt_um_hust_apb_uart/dut/uio_out'.
+# The interconnect request will be replaced with a port annotation at the destination.
+# ** Warning: (vsim-SDF-16107) D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\G7 Result\GDS_logs\runs\wokwi\final\sdf\min_ff_n40C_1v95\tt_um_hust_apb_uart__min_ff_n40C_1v95.sdf(2723): The interconnect '/tb_tt_um_hust_apb_uart/dut/tt_um_hust_apb_uart_93/LO' is not connected to the destination '/tb_tt_um_hust_apb_uart/dut/uio_out'.
+# The interconnect request will be replaced with a port annotation at the destination.
+# ** Warning: (vsim-SDF-16107) D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\G7 Result\GDS_logs\runs\wokwi\final\sdf\min_ff_n40C_1v95\tt_um_hust_apb_uart__min_ff_n40C_1v95.sdf(2724): The interconnect '/tb_tt_um_hust_apb_uart/dut/tt_um_hust_apb_uart_94/LO' is not connected to the destination '/tb_tt_um_hust_apb_uart/dut/uio_out'.
+# The interconnect request will be replaced with a port annotation at the destination.
+# ** Warning: (vsim-SDF-16107) D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\G7 Result\GDS_logs\runs\wokwi\final\sdf\min_ff_n40C_1v95\tt_um_hust_apb_uart__min_ff_n40C_1v95.sdf(2725): The interconnect '/tb_tt_um_hust_apb_uart/dut/tt_um_hust_apb_uart_95/LO' is not connected to the destination '/tb_tt_um_hust_apb_uart/dut/uio_out'.
+# The interconnect request will be replaced with a port annotation at the destination.
+# ** Warning: (vsim-SDF-16107) D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\G7 Result\GDS_logs\runs\wokwi\final\sdf\min_ff_n40C_1v95\tt_um_hust_apb_uart__min_ff_n40C_1v95.sdf(2726): The interconnect '/tb_tt_um_hust_apb_uart/dut/tt_um_hust_apb_uart_96/LO' is not connected to the destination '/tb_tt_um_hust_apb_uart/dut/uio_out'.
+# The interconnect request will be replaced with a port annotation at the destination.
+# ** Warning: (vsim-SDF-16107) D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\G7 Result\GDS_logs\runs\wokwi\final\sdf\min_ff_n40C_1v95\tt_um_hust_apb_uart__min_ff_n40C_1v95.sdf(2727): The interconnect '/tb_tt_um_hust_apb_uart/dut/tt_um_hust_apb_uart_97/LO' is not connected to the destination '/tb_tt_um_hust_apb_uart/dut/uio_out'.
+# The interconnect request will be replaced with a port annotation at the destination.
+# ** Warning: (vsim-SDF-16107) D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\G7 Result\GDS_logs\runs\wokwi\final\sdf\min_ff_n40C_1v95\tt_um_hust_apb_uart__min_ff_n40C_1v95.sdf(2728): The interconnect '/tb_tt_um_hust_apb_uart/dut/tt_um_hust_apb_uart_98/LO' is not connected to the destination '/tb_tt_um_hust_apb_uart/dut/uo_out'.
+# The interconnect request will be replaced with a port annotation at the destination.
+# ** Warning: (vsim-16066) D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\G7 Result\GDS_logs\runs\wokwi\final\sdf\min_ff_n40C_1v95\tt_um_hust_apb_uart__min_ff_n40C_1v95.sdf(3796): Setting negative delay value to zero. Use '-negverbose' to report all such occurrence. 
+# ** Note: (vsim-3587) SDF Backannotation Successfully Completed.
+#    Time: 0 ps  Iteration: 0  Instance: /tb_tt_um_hust_apb_uart File: D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/sim/tb/tb_tt_um_hust_apb_uart.v
+# onfinish stop
+#  run -all
+# PASS: tb_tt_um_hust_apb_uart (56 checks)
+# ** Note: $finish    : D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/sim/tb/tb_tt_um_hust_apb_uart.v(176)
+#    Time: 993327 ns  Iteration: 0  Instance: /tb_tt_um_hust_apb_uart
+# Break at D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/sim/tb/tb_tt_um_hust_apb_uart.v line 176
+# Stopped at D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/sim/tb/tb_tt_um_hust_apb_uart.v line 176
+#  quit -f
+# End time: 21:41:32 on Nov 29,2026, Elapsed time: 0:00:10
+# Errors: 0, Warnings: 82, Suppressed Errors: 560

@@ -1,0 +1,4 @@
+"metric","bins","hits","misses","percent"
+"Branches","154","151","3","98.05"
+"FSM States","11","11","0","100"
+"Statements","207","204","3","98.55"

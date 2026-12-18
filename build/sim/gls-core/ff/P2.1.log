@@ -1,0 +1,85 @@
+# ** Note: (vsim-220) 'D:/AppsStudy/Questa/25.1std/questa_fse/win64/../modelsim.ini' is used as the ini file.
+# vsim -c -quiet -t 1ps -nocvg -lib work -sdfmin "/tb_top/dut=D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core\final\sdf\min_ff_n40C_1v95\apb_uart__min_ff_n40C_1v95.sdf" -l D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\ff\P2.1.log tb_top "+TEST=P2.1" "+SEED=1" -do "onfinish stop; run -all; quit -f" 
+# Start time: 09:26:50 on Nov 30,2026
+# ** Note: (vsim-8009) Loading existing optimized design _opt2
+# //  Questa Altera Starter FPGA Edition-64
+# //  Version 2025.2 win64 May 31 2025
+# //
+# // Unpublished work. Copyright 2025 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# ** Warning: (vsim-3394) Covergroup object construction is disabled because of '-nocvg' switch. As a result, any hierarchical access of covergroup/coverpoint/cross option variable in a procedural context will crash.
+#    Time: 0 ps  Iteration: 0  Region: /coverage_pkg::Coverage::#cg_frame# File: D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/sim/public-tests/tb/coverage.sv
+# ** Warning: (vsim-SDF-16107) D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core\final\sdf\min_ff_n40C_1v95\apb_uart__min_ff_n40C_1v95.sdf(1378): The interconnect '/tb_top/dut/apb_uart/LO' is not connected to the destination '/tb_top/dut/prdata'.
+# The interconnect request will be replaced with a port annotation at the destination.
+# ** Warning: (vsim-SDF-16107) D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core\final\sdf\min_ff_n40C_1v95\apb_uart__min_ff_n40C_1v95.sdf(1379): The interconnect '/tb_top/dut/apb_uart_114/LO' is not connected to the destination '/tb_top/dut/prdata'.
+# The interconnect request will be replaced with a port annotation at the destination.
+# ** Warning: (vsim-SDF-16107) D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core\final\sdf\min_ff_n40C_1v95\apb_uart__min_ff_n40C_1v95.sdf(1380): The interconnect '/tb_top/dut/apb_uart_115/LO' is not connected to the destination '/tb_top/dut/prdata'.
+# The interconnect request will be replaced with a port annotation at the destination.
+# ** Warning: (vsim-SDF-16107) D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core\final\sdf\min_ff_n40C_1v95\apb_uart__min_ff_n40C_1v95.sdf(1381): The interconnect '/tb_top/dut/apb_uart_116/LO' is not connected to the destination '/tb_top/dut/prdata'.
+# The interconnect request will be replaced with a port annotation at the destination.
+# ** Warning: (vsim-SDF-16107) D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core\final\sdf\min_ff_n40C_1v95\apb_uart__min_ff_n40C_1v95.sdf(1382): The interconnect '/tb_top/dut/apb_uart_117/LO' is not connected to the destination '/tb_top/dut/prdata'.
+# The interconnect request will be replaced with a port annotation at the destination.
+# ** Warning: (vsim-SDF-16107) D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core\final\sdf\min_ff_n40C_1v95\apb_uart__min_ff_n40C_1v95.sdf(1383): The interconnect '/tb_top/dut/apb_uart_118/LO' is not connected to the destination '/tb_top/dut/prdata'.
+# The interconnect request will be replaced with a port annotation at the destination.
+# ** Warning: (vsim-SDF-16107) D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core\final\sdf\min_ff_n40C_1v95\apb_uart__min_ff_n40C_1v95.sdf(1384): The interconnect '/tb_top/dut/apb_uart_119/LO' is not connected to the destination '/tb_top/dut/prdata'.
+# The interconnect request will be replaced with a port annotation at the destination.
+# ** Warning: (vsim-SDF-16107) D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core\final\sdf\min_ff_n40C_1v95\apb_uart__min_ff_n40C_1v95.sdf(1385): The interconnect '/tb_top/dut/apb_uart_120/LO' is not connected to the destination '/tb_top/dut/prdata'.
+# The interconnect request will be replaced with a port annotation at the destination.
+# ** Warning: (vsim-SDF-16107) D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core\final\sdf\min_ff_n40C_1v95\apb_uart__min_ff_n40C_1v95.sdf(1386): The interconnect '/tb_top/dut/apb_uart_121/LO' is not connected to the destination '/tb_top/dut/prdata'.
+# The interconnect request will be replaced with a port annotation at the destination.
+# ** Warning: (vsim-SDF-16107) D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core\final\sdf\min_ff_n40C_1v95\apb_uart__min_ff_n40C_1v95.sdf(1387): The interconnect '/tb_top/dut/apb_uart_122/LO' is not connected to the destination '/tb_top/dut/prdata'.
+# The interconnect request will be replaced with a port annotation at the destination.
+# ** Warning: (vsim-SDF-16107) D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core\final\sdf\min_ff_n40C_1v95\apb_uart__min_ff_n40C_1v95.sdf(1388): The interconnect '/tb_top/dut/apb_uart_123/LO' is not connected to the destination '/tb_top/dut/prdata'.
+# The interconnect request will be replaced with a port annotation at the destination.
+# ** Warning: (vsim-SDF-16107) D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core\final\sdf\min_ff_n40C_1v95\apb_uart__min_ff_n40C_1v95.sdf(1389): The interconnect '/tb_top/dut/apb_uart_124/LO' is not connected to the destination '/tb_top/dut/prdata'.
+# The interconnect request will be replaced with a port annotation at the destination.
+# ** Warning: (vsim-SDF-16107) D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core\final\sdf\min_ff_n40C_1v95\apb_uart__min_ff_n40C_1v95.sdf(1390): The interconnect '/tb_top/dut/apb_uart_125/LO' is not connected to the destination '/tb_top/dut/prdata'.
+# The interconnect request will be replaced with a port annotation at the destination.
+# ** Warning: (vsim-SDF-16107) D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core\final\sdf\min_ff_n40C_1v95\apb_uart__min_ff_n40C_1v95.sdf(1391): The interconnect '/tb_top/dut/apb_uart_126/LO' is not connected to the destination '/tb_top/dut/prdata'.
+# The interconnect request will be replaced with a port annotation at the destination.
+# ** Warning: (vsim-SDF-16107) D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core\final\sdf\min_ff_n40C_1v95\apb_uart__min_ff_n40C_1v95.sdf(1392): The interconnect '/tb_top/dut/apb_uart_127/LO' is not connected to the destination '/tb_top/dut/prdata'.
+# The interconnect request will be replaced with a port annotation at the destination.
+# ** Warning: (vsim-SDF-16107) D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core\final\sdf\min_ff_n40C_1v95\apb_uart__min_ff_n40C_1v95.sdf(1393): The interconnect '/tb_top/dut/apb_uart_128/LO' is not connected to the destination '/tb_top/dut/prdata'.
+# The interconnect request will be replaced with a port annotation at the destination.
+# ** Warning: (vsim-SDF-16107) D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core\final\sdf\min_ff_n40C_1v95\apb_uart__min_ff_n40C_1v95.sdf(1394): The interconnect '/tb_top/dut/apb_uart_129/HI' is not connected to the destination '/tb_top/dut/pready'.
+# The interconnect request will be replaced with a port annotation at the destination.
+# ** Warning: (vsim-SDF-3438) D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core\final\sdf\min_ff_n40C_1v95\apb_uart__min_ff_n40C_1v95.sdf(2026): Annotating cell drivers of INTERCONNECT source port.
+# ** Warning: (vsim-SDF-3438) D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core\final\sdf\min_ff_n40C_1v95\apb_uart__min_ff_n40C_1v95.sdf(2027): Annotating cell drivers of INTERCONNECT source port.
+# ** Warning: (vsim-SDF-3438) D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core\final\sdf\min_ff_n40C_1v95\apb_uart__min_ff_n40C_1v95.sdf(2028): Annotating cell drivers of INTERCONNECT source port.
+# ** Warning: (vsim-SDF-3438) D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core\final\sdf\min_ff_n40C_1v95\apb_uart__min_ff_n40C_1v95.sdf(2030): Annotating cell drivers of INTERCONNECT source port.
+# ** Warning: (vsim-SDF-3438) D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core\final\sdf\min_ff_n40C_1v95\apb_uart__min_ff_n40C_1v95.sdf(2031): Annotating cell drivers of INTERCONNECT source port.
+# ** Warning: (vsim-SDF-3438) D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core\final\sdf\min_ff_n40C_1v95\apb_uart__min_ff_n40C_1v95.sdf(2032): Annotating cell drivers of INTERCONNECT source port.
+# ** Warning: (vsim-SDF-3438) D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core\final\sdf\min_ff_n40C_1v95\apb_uart__min_ff_n40C_1v95.sdf(2034): Annotating cell drivers of INTERCONNECT source port.
+# ** Warning: (vsim-SDF-3438) D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core\final\sdf\min_ff_n40C_1v95\apb_uart__min_ff_n40C_1v95.sdf(2036): Annotating cell drivers of INTERCONNECT source port.
+# ** Warning: (vsim-SDF-3438) D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core\final\sdf\min_ff_n40C_1v95\apb_uart__min_ff_n40C_1v95.sdf(2045): Annotating cell drivers of INTERCONNECT source port.
+# ** Warning: (vsim-16066) D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core\final\sdf\min_ff_n40C_1v95\apb_uart__min_ff_n40C_1v95.sdf(3054): Setting negative delay value to zero. Use '-negverbose' to report all such occurrence. 
+# ** Note: (vsim-3587) SDF Backannotation Successfully Completed.
+#    Time: 0 ps  Iteration: 0  Instance: /tb_top File: D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/sim/public-tests/tb/tb_top.sv
+# onfinish stop
+#  run -all
+# SEED 1 TEST P2.1
+# ** Error: $setup( negedge D &&& cond0:380289 ps, posedge CLK &&& cond0:380319 ps, 44 ps );
+#    Time: 380408 ps  Iteration: 0  Process: /tb_top/dut/_1043_/_1043_ File: D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sim/gls-core/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v Line: 49476
+# 1740.0 ns ERR  prdata có X khi đọc 0x014
+# 1740.0 ns ERR  sau E1: BAUD: đọc 0x0000X145, kỳ vọng 0x00008145
+# 1740.0 ns ERR  SVA ap_prdata_known vi phạm (lần 1)
+# 1980.0 ns INFO SVA ap_prdata_known: 1 vi phạm
+# FAIL P2.1 checks=66 errors=3
+# ** Fatal: test P2.1 kết thúc với 3 lỗi
+#    Time: 1980 ns  Scope: tb_pkg.report File: D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/sim/public-tests/tb/tb_pkg.sv Line: 188
+# ** Note: $finish    : D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/sim/public-tests/tb/tb_pkg.sv(188)
+#    Time: 1980 ns  Iteration: 2  Instance: /tb_top
+# Break at D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/sim/public-tests/tb/tb_pkg.sv line 188
+# Stopped at D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/sim/public-tests/tb/tb_pkg.sv line 188
+#  quit -f
+# End time: 09:26:50 on Nov 30,2026, Elapsed time: 0:00:00
+# Errors: 2, Warnings: 28

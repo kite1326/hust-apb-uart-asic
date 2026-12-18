@@ -1,0 +1,4 @@
+
+vsim Message # 16066:
+By-default negative value present in SDF delays are converted into zero. 
+

@@ -1,0 +1,122 @@
+Reading pref.tcl
+
+# 2025.2
+
+# ** Note: (vsim-220) 'modelsim.ini' is used as the ini file.
+# vsim -c -t 1ps -sdfmin "/tb_tt_um_hust_apb_uart/dut=D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/G7 Result/GDS_3/runs/wokwi/final/sdf/min_ff_n40C_1v95/tt_um_hust_apb_uart__min_ff_n40C_1v95.sdf" -sdfreport=ff-sdfreport.txt "+sdf_verbose" -negverbose -sdflog ff-annotation.log -sdfannotatepercentage -msglimit none -l ff-transcript.log -wlf ff.wlf work.wrapper_ff_opt -do "onfinish stop; echo === BEGIN_RUNTIME ===; run -all; echo === END_RUNTIME ===; quit -f" 
+# Start time: 23:55:37 on Nov 30,2026
+# //  Questa Altera Starter FPGA Edition-64
+# //  Version 2025.2 win64 May 31 2025
+# //
+# // Unpublished work. Copyright 2025 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# Loading sv_std.std
+# Loading work.tb_tt_um_hust_apb_uart(fast)
+# Loading work.tt_um_hust_apb_uart(fast)
+# Loading work.sky130_fd_sc_hd__diode_2(fast)
+# Loading work.sky130_fd_sc_hd__inv_2(fast)
+# Loading work.sky130_fd_sc_hd__nand2b_2(fast)
+# Loading work.sky130_fd_sc_hd__and3b_2(fast)
+# Loading work.sky130_fd_sc_hd__and4bb_2(fast)
+# Loading work.sky130_fd_sc_hd__o21ai_2(fast)
+# Loading work.sky130_fd_sc_hd__mux2_1(fast)
+# Loading work.sky130_fd_sc_hd__or4_2(fast)
+# Loading work.sky130_fd_sc_hd__or3b_2(fast)
+# Loading work.sky130_fd_sc_hd__nor2_2(fast)
+# Loading work.sky130_fd_sc_hd__nor4_4(fast)
+# Loading work.sky130_fd_sc_hd__a31o_2(fast)
+# Loading work.sky130_fd_sc_hd__o22a_2(fast)
+# Loading work.sky130_fd_sc_hd__a211o_2(fast)
+# Loading work.sky130_fd_sc_hd__nor4b_4(fast)
+# Loading work.sky130_fd_sc_hd__a2111oi_2(fast)
+# Loading work.sky130_fd_sc_hd__o21a_2(fast)
+# Loading work.sky130_fd_sc_hd__and3_2(fast)
+# Loading work.sky130_fd_sc_hd__nand2_2(fast)
+# Loading work.sky130_fd_sc_hd__nand3_2(fast)
+# Loading work.sky130_fd_sc_hd__and2_2(fast)
+# Loading work.sky130_fd_sc_hd__xor2_2(fast)
+# Loading work.sky130_fd_sc_hd__a22o_2(fast)
+# Loading work.sky130_fd_sc_hd__a221o_2(fast)
+# Loading work.sky130_fd_sc_hd__o211a_2(fast)
+# Loading work.sky130_fd_sc_hd__or2_2(fast)
+# Loading work.sky130_fd_sc_hd__and4b_2(fast)
+# Loading work.sky130_fd_sc_hd__a32o_2(fast)
+# Loading work.sky130_fd_sc_hd__o221ai_2(fast)
+# Loading work.sky130_fd_sc_hd__and4_2(fast)
+# Loading work.sky130_fd_sc_hd__or3_2(fast)
+# Loading work.sky130_fd_sc_hd__a2bb2o_2(fast)
+# Loading work.sky130_fd_sc_hd__a21oi_2(fast)
+# Loading work.sky130_fd_sc_hd__nor3b_2(fast)
+# Loading work.sky130_fd_sc_hd__and2b_2(fast)
+# Loading work.sky130_fd_sc_hd__o31a_2(fast)
+# Loading work.sky130_fd_sc_hd__a21o_2(fast)
+# Loading work.sky130_fd_sc_hd__a31oi_2(fast)
+# Loading work.sky130_fd_sc_hd__a2111o_2(fast)
+# Loading work.sky130_fd_sc_hd__o32a_2(fast)
+# Loading work.sky130_fd_sc_hd__a21boi_2(fast)
+# Loading work.sky130_fd_sc_hd__a311o_2(fast)
+# Loading work.sky130_fd_sc_hd__xnor2_2(fast)
+# Loading work.sky130_fd_sc_hd__o311a_2(fast)
+# Loading work.sky130_fd_sc_hd__a21bo_2(fast)
+# Loading work.sky130_fd_sc_hd__nand3b_2(fast)
+# Loading work.sky130_fd_sc_hd__o21bai_2(fast)
+# Loading work.sky130_fd_sc_hd__o31ai_2(fast)
+# Loading work.sky130_fd_sc_hd__a311oi_2(fast)
+# Loading work.sky130_fd_sc_hd__or4b_2(fast)
+# Loading work.sky130_fd_sc_hd__nor3_2(fast)
+# Loading work.sky130_fd_sc_hd__a22oi_2(fast)
+# Loading work.sky130_fd_sc_hd__mux4_2(fast)
+# Loading work.sky130_fd_sc_hd__o2111a_2(fast)
+# Loading work.sky130_fd_sc_hd__a41o_2(fast)
+# Loading work.sky130_fd_sc_hd__dfrtp_2(fast)
+# Loading work.sky130_fd_sc_hd__dfstp_2(fast)
+# Loading work.sky130_fd_sc_hd__buf_2(fast)
+# Loading work.sky130_fd_sc_hd__clkbuf_16(fast)
+# Loading work.sky130_fd_sc_hd__clkbuf_8(fast)
+# Loading work.sky130_fd_sc_hd__clkbuf_4(fast)
+# Loading work.sky130_fd_sc_hd__bufinv_16(fast)
+# Loading work.sky130_fd_sc_hd__clkdlybuf4s25_1(fast)
+# Loading work.sky130_fd_sc_hd__dlygate4sd3_1(fast)
+# Loading work.sky130_fd_sc_hd__clkbuf_4(fast__1)
+# Loading work.sky130_fd_sc_hd__buf_4(fast)
+# Loading work.sky130_fd_sc_hd__clkbuf_2(fast)
+# Loading work.sky130_fd_sc_hd__buf_1(fast)
+# Loading work.sky130_fd_sc_hd__conb_1(fast)
+# Loading instances from D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/G7 Result/GDS_3/runs/wokwi/final/sdf/min_ff_n40C_1v95/tt_um_hust_apb_uart__min_ff_n40C_1v95.sdf
+#
+# Annotation Summary
+#
+# SDF statistics: No. of Pathdelays = 4383 Annotated = 100.00% No. of Tchecks = 1212 Annotated = 100.00%
+# 
+#                         Total    Annotated   Percentage
+#      Path Delays         4383         4383       100.00
+#        SETUPHOLD          404          404       100.00
+#            WIDTH          606          606       100.00
+#           RECREM          202          202       100.00
+#
+# ******************************************************************************
+# ** Note: (vsim-3587) SDF Backannotation Successfully Completed.
+#    Time: 0 ps  Iteration: 0  Instance: /tb_tt_um_hust_apb_uart File: D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/sim/tb/tb_tt_um_hust_apb_uart.v
+# onfinish stop
+#  echo === BEGIN_RUNTIME ===
+# === BEGIN_RUNTIME ===
+#  run -all
+# PASS: tb_tt_um_hust_apb_uart (56 checks)
+# ** Note: $finish    : D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/sim/tb/tb_tt_um_hust_apb_uart.v(176)
+#    Time: 993327 ns  Iteration: 0  Instance: /tb_tt_um_hust_apb_uart
+# Break at D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/sim/tb/tb_tt_um_hust_apb_uart.v line 176
+# Stopped at D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/sim/tb/tb_tt_um_hust_apb_uart.v line 176
+#  echo === END_RUNTIME ===
+# === END_RUNTIME ===
+#  quit -f
+# End time: 23:55:43 on Nov 30,2026, Elapsed time: 0:00:06
+# Errors: 0, Warnings: 20

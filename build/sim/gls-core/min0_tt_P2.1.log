@@ -1,0 +1,10 @@
+# ** Note: (vsim-220) 'D:/AppsStudy/Questa/25.1std/questa_fse/win64/../modelsim.ini' is used as the ini file.
+# vsim -c -quiet -t 1ps -nocvg -lib D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\work_min0 -sdftyp "/tb_top/dut=D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\runs\core_min0\final\sdf\nom_tt_025C_1v80\apb_uart__nom_tt_025C_1v80.sdf" -l D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\min0_tt_P2.1.log tb_top "+TEST=P2.1" "+SEED=1" -do "onfinish stop; run -all; quit -f" 
+# Start time: 10:47:45 on Nov 30,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Note: (vopt-220) 'D:/AppsStudy/Questa/25.1std/questa_fse/win64/../modelsim.ini' is used as the ini file.
+# ** Error: (vopt-2253) No module name found in command-line argument "D:\HUST\EDABK\BaiTapTKS\Cuoi_ki_TKS\build\sim\gls-core\work_min0.tb_top"
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=1, Warnings=0.
+# Error loading design
+# End time: 10:47:46 on Nov 30,2026, Elapsed time: 0:00:01
+# Errors: 1, Warnings: 0

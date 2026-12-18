@@ -1,0 +1,7 @@
+
+26. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `\tx_controller.\next_tx' from process `\tx_controller.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/tx_controller.v:101$192'.
+No latch inferred for signal `\tx_controller.\next_state' from process `\tx_controller.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/tx_controller.v:55$175'.
+No latch inferred for signal `\apb_slave.\reg_sel' from process `\apb_slave.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/apb_slave.v:39$105'.
+No latch inferred for signal `\apb_regs.\reg_rdata' from process `\apb_regs.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/apb_regs.v:62$89'.
+No latch inferred for signal `\rx_controller.\next_state' from process `\rx_controller.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/rx_controller.v:45$236'.

@@ -1,0 +1,30 @@
+"D:/AppsStudy/Questa/25.1std/questa_fse/win64/vmap.exe" "-c"
+exit=0
+"D:/AppsStudy/Questa/25.1std/questa_fse/win64/vlib.exe" "work"
+exit=0
+"D:/AppsStudy/Questa/25.1std/questa_fse/win64/vmap.exe" "work" "work"
+exit=0
+"D:/AppsStudy/Questa/25.1std/questa_fse/win64/vlog.exe" "-sv" "-warning" "2892,13522" "-msglimit" "none" "-work" "work" "D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/primitives.v" "D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v"
+exit=0
+"D:/AppsStudy/Questa/25.1std/questa_fse/win64/vlog.exe" "-sv" "-work" "work" "D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/G7 Result/GDS_3/runs/wokwi/final/nl/tt_um_hust_apb_uart.nl.v" "D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/sim/tb/tb_tt_um_hust_apb_uart.v"
+exit=0
+"D:/AppsStudy/Questa/25.1std/questa_fse/win64/vopt.exe" "work.tb_tt_um_hust_apb_uart" "-o" "wrapper_ff_opt" "-work" "work" "-sdf" "-sdfmin" "/tb_tt_um_hust_apb_uart/dut=D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/G7 Result/GDS_3/runs/wokwi/final/sdf/min_ff_n40C_1v95/tt_um_hust_apb_uart__min_ff_n40C_1v95.sdf" "-msglimit" "none"
+exit=0
+"D:/AppsStudy/Questa/25.1std/questa_fse/win64/vsim.exe" "-c" "-t" "1ps" "-sdfmin" "/tb_tt_um_hust_apb_uart/dut=D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/G7 Result/GDS_3/runs/wokwi/final/sdf/min_ff_n40C_1v95/tt_um_hust_apb_uart__min_ff_n40C_1v95.sdf" "-sdfreport=ff-sdfreport.txt" "+sdf_verbose" "-negverbose" "-sdflog" "ff-annotation.log" "-sdfannotatepercentage" "-msglimit" "none" "-l" "ff-transcript.log" "-wlf" "ff.wlf" "work.wrapper_ff_opt" "-do" "onfinish stop; echo === BEGIN_RUNTIME ===; run -all; echo === END_RUNTIME ===; quit -f"
+exit=0
+[legacy-load] "D:/AppsStudy/Questa/25.1std/questa_fse/win64/vmap.exe" "-c"
+exit=0
+[legacy-load] "D:/AppsStudy/Questa/25.1std/questa_fse/win64/vlib.exe" "work"
+exit=0
+[legacy-load] "D:/AppsStudy/Questa/25.1std/questa_fse/win64/vmap.exe" "work" "work"
+exit=0
+[legacy-load] "D:/AppsStudy/Questa/25.1std/questa_fse/win64/vlog.exe" "-sv" "-suppress" "2892,13522" "-work" "work" "D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/primitives.v" "D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v"
+exit=0
+[legacy-load] "D:/AppsStudy/Questa/25.1std/questa_fse/win64/vlog.exe" "-sv" "-work" "work" "D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/G7 Result/GDS_3/runs/wokwi/final/nl/tt_um_hust_apb_uart.nl.v" "D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/sim/tb/tb_tt_um_hust_apb_uart.v"
+exit=0
+[legacy-load] "D:/AppsStudy/Questa/25.1std/questa_fse/win64/vsim.exe" "-c" "-t" "1ps" "-sdfmin" "/tb_tt_um_hust_apb_uart/dut=D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/G7 Result/GDS_3/runs/wokwi/final/sdf/min_ff_n40C_1v95/tt_um_hust_apb_uart__min_ff_n40C_1v95.sdf" "-vopt_verbose" "-l" "legacy-load-transcript.log" "-wlf" "legacy-load.wlf" "work.tb_tt_um_hust_apb_uart" "-do" "echo === ELABORATION_ONLY ===; quit -f"
+exit=0
+[legacy-load] "D:/AppsStudy/Questa/25.1std/questa_fse/win64/vlog.exe" "-sv" "-warning" "2892" "-suppress" "13522" "-work" "work" "D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/primitives.v" "D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v"
+exit=0
+[legacy-load] "D:/AppsStudy/Questa/25.1std/questa_fse/win64/vsim.exe" "-c" "-t" "1ps" "-sdfmin" "/tb_tt_um_hust_apb_uart/dut=D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/G7 Result/GDS_3/runs/wokwi/final/sdf/min_ff_n40C_1v95/tt_um_hust_apb_uart__min_ff_n40C_1v95.sdf" "-vopt_verbose" "-l" "show-2892-load-transcript.log" "-wlf" "show-2892-load.wlf" "work.tb_tt_um_hust_apb_uart" "-do" "echo === ELABORATION_ONLY ===; quit -f"
+exit=0

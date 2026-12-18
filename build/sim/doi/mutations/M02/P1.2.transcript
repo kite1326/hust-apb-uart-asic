@@ -1,0 +1,40 @@
+# ** Note: (vsim-220) 'D:/AppsStudy/Questa/25.1std/questa_fse/win64/../modelsim.ini' is used as the ini file.
+# vsim -c -quiet -nocvg -suppress 2685,2718 -lib work tb_top "+TEST=P1.2" "+SEED=1" -l P1.2.transcript -wlf P1.2.wlf -do "onfinish stop; run -all; set fh [open sim.status r]; set rc [string trim [read $fh]]; close $fh; quit -code $rc" 
+# Start time: 09:00:12 on Nov 27,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Note: (vopt-220) 'D:/AppsStudy/Questa/25.1std/questa_fse/win64/../modelsim.ini' is used as the ini file.
+# //  Questa Altera Starter FPGA Edition-64
+# //  Version 2025.2 win64 May 31 2025
+# //
+# // Unpublished work. Copyright 2025 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# ** Warning: (vsim-3394) Covergroup object construction is disabled because of '-nocvg' switch. As a result, any hierarchical access of covergroup/coverpoint/cross option variable in a procedural context will crash.
+#    Time: 0 ns  Iteration: 0  Region: /coverage_pkg::Coverage::#cg_frame# File: D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/sim/public-tests/tb/coverage.sv
+# onfinish stop
+#  run -all
+# SEED 1 TEST P1.2
+# 220.0 ns ERR  reset TXDATA: đọc 0x00000001, kỳ vọng 0x00000000
+# FAIL P1.2 checks=28 errors=1
+# ** Fatal: test P1.2 kết thúc với 1 lỗi
+#    Time: 700 ns  Scope: tb_pkg.report File: D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/sim/public-tests/tb/tb_pkg.sv Line: 188
+# ** Note: $finish    : D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/sim/public-tests/tb/tb_pkg.sv(188)
+#    Time: 700 ns  Iteration: 2  Instance: /tb_top
+# Break at D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/sim/public-tests/tb/tb_pkg.sv line 188
+# Stopped at D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/sim/public-tests/tb/tb_pkg.sv line 188
+#  set fh [open sim.status r]
+# file1118b450
+#  set rc [string trim [read $fh]]
+# 1
+#  close $fh
+#  quit -code $rc
+# End time: 09:00:13 on Nov 27,2026, Elapsed time: 0:00:01
+# Errors: 1, Warnings: 1, Suppressed Warnings: 4

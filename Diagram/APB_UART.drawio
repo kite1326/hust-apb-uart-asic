@@ -1,0 +1,371 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" compressed="false">
+  <diagram id="uart-tx-datapath" name="UART TX - Datapath">
+    <mxGraphModel dx="1440" dy="1070" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1440" pageHeight="1070" math="0" shadow="0" background="#FFFFFF">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="header-rule" value="" style="shape=rectangle;html=1;whiteSpace=wrap;overflow=visible;verticalAlign=middle;spacing=0;align=center;spacingLeft=0;spacingRight=0;rounded=0;absoluteArcSize=1;arcSize=0;fillColor=#CCD9E4;strokeColor=none;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="48" y="121" width="1344" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="lane-0" value="" style="shape=rectangle;html=1;whiteSpace=wrap;overflow=visible;verticalAlign=middle;spacing=0;align=center;spacingLeft=0;spacingRight=0;rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#F6F9FC;strokeColor=#CCD9E4;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="48" y="174" width="1344" height="116" as="geometry"/>
+        </mxCell>
+        <mxCell id="lane-1" value="" style="shape=rectangle;html=1;whiteSpace=wrap;overflow=visible;verticalAlign=middle;spacing=0;align=center;spacingLeft=0;spacingRight=0;rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#F6F9FC;strokeColor=#CCD9E4;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="48" y="305" width="1344" height="116" as="geometry"/>
+        </mxCell>
+        <mxCell id="lane-2" value="" style="shape=rectangle;html=1;whiteSpace=wrap;overflow=visible;verticalAlign=middle;spacing=0;align=center;spacingLeft=0;spacingRight=0;rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#F6F9FC;strokeColor=#CCD9E4;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="48" y="436" width="1344" height="116" as="geometry"/>
+        </mxCell>
+        <mxCell id="lane-3" value="" style="shape=rectangle;html=1;whiteSpace=wrap;overflow=visible;verticalAlign=middle;spacing=0;align=center;spacingLeft=0;spacingRight=0;rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#F6F9FC;strokeColor=#CCD9E4;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="48" y="567" width="1344" height="116" as="geometry"/>
+        </mxCell>
+        <mxCell id="lane-4" value="" style="shape=rectangle;html=1;whiteSpace=wrap;overflow=visible;verticalAlign=middle;spacing=0;align=center;spacingLeft=0;spacingRight=0;rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#F6F9FC;strokeColor=#CCD9E4;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="48" y="698" width="1344" height="116" as="geometry"/>
+        </mxCell>
+        <mxCell id="lane-5" value="" style="shape=rectangle;html=1;whiteSpace=wrap;overflow=visible;verticalAlign=middle;spacing=0;align=center;spacingLeft=0;spacingRight=0;rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#F6F9FC;strokeColor=#CCD9E4;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="48" y="829" width="1344" height="116" as="geometry"/>
+        </mxCell>
+        <mxCell id="datapath-foot" value="" style="shape=rectangle;html=1;whiteSpace=wrap;overflow=visible;verticalAlign=middle;spacing=0;align=center;spacingLeft=0;spacingRight=0;rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#F8FAFC;strokeColor=#CCD9E4;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="48" y="965" width="1344" height="74" as="geometry"/>
+        </mxCell>
+        <mxCell id="data-input-wire" style="noEdgeStyle=1;rounded=0;html=1;strokeColor=#54728C;strokeWidth=1.65;endArrow=block;endFill=1;endSize=7;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" edge="1" parent="1" source="data-in" target="data-latched">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="data-latched-wire" style="noEdgeStyle=1;rounded=0;html=1;strokeColor=#54728C;strokeWidth=1.65;endArrow=block;endFill=1;endSize=7;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" edge="1" parent="1" source="data-latched" target="data-select">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="first-data-bit-wire" style="noEdgeStyle=1;rounded=0;html=1;strokeColor=#54728C;strokeWidth=1.65;endArrow=block;endFill=1;endSize=7;exitX=1;exitY=0.1736111111111111;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" edge="1" parent="1" source="data-select" target="first-data-bit">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="next-data-bit-wire" style="noEdgeStyle=1;rounded=0;html=1;strokeColor=#54728C;strokeWidth=1.65;endArrow=block;endFill=1;endSize=7;exitX=1;exitY=0.8263888888888888;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" edge="1" parent="1" source="data-select" target="next-data-bit">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="parity-input-wire" style="noEdgeStyle=1;rounded=0;html=1;strokeColor=#54728C;strokeWidth=1.65;endArrow=block;endFill=1;endSize=7;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" edge="1" parent="1" source="parity-in" target="parity-logic">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="parity-logic-wire" style="noEdgeStyle=1;rounded=0;html=1;strokeColor=#54728C;strokeWidth=1.65;endArrow=block;endFill=1;endSize=7;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" edge="1" parent="1" source="parity-logic" target="parity-reg">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="parity-output-wire" style="noEdgeStyle=1;rounded=0;html=1;strokeColor=#54728C;strokeWidth=1.65;endArrow=block;endFill=1;endSize=7;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" edge="1" parent="1" source="parity-reg" target="parity-bit">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="idx-input-wire" style="noEdgeStyle=1;rounded=0;html=1;strokeColor=#54728C;strokeWidth=1.65;endArrow=block;endFill=1;endSize=7;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" edge="1" parent="1" source="idx-in" target="idx-reg">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="idx-end-wire" style="noEdgeStyle=1;rounded=0;html=1;strokeColor=#54728C;strokeWidth=1.65;endArrow=block;endFill=1;endSize=7;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" edge="1" parent="1" source="idx-reg" target="idx-end">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="last-data-wire" style="noEdgeStyle=1;rounded=0;html=1;strokeColor=#54728C;strokeWidth=1.65;endArrow=block;endFill=1;endSize=7;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" edge="1" parent="1" source="idx-end" target="last-data">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="tick-input-wire" style="noEdgeStyle=1;rounded=0;html=1;strokeColor=#54728C;strokeWidth=1.65;endArrow=block;endFill=1;endSize=7;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" edge="1" parent="1" source="tick-in" target="tick-reg">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="tick-reg-wire" style="noEdgeStyle=1;rounded=0;html=1;strokeColor=#54728C;strokeWidth=1.65;endArrow=block;endFill=1;endSize=7;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" edge="1" parent="1" source="tick-reg" target="bit-end-logic">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="bit-end-wire" style="noEdgeStyle=1;rounded=0;html=1;strokeColor=#54728C;strokeWidth=1.65;endArrow=block;endFill=1;endSize=7;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" edge="1" parent="1" source="bit-end-logic" target="bit-end">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="stop-input-wire" style="noEdgeStyle=1;rounded=0;html=1;strokeColor=#54728C;strokeWidth=1.65;endArrow=block;endFill=1;endSize=7;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" edge="1" parent="1" source="stop-in" target="stop-reg">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="stop-reg-wire" style="noEdgeStyle=1;rounded=0;html=1;strokeColor=#54728C;strokeWidth=1.65;endArrow=block;endFill=1;endSize=7;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" edge="1" parent="1" source="stop-reg" target="stop-end-logic">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="last-stop-wire" style="noEdgeStyle=1;rounded=0;html=1;strokeColor=#54728C;strokeWidth=1.65;endArrow=block;endFill=1;endSize=7;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" edge="1" parent="1" source="stop-end-logic" target="last-stop">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="tx-input-wire" style="noEdgeStyle=1;rounded=0;html=1;strokeColor=#54728C;strokeWidth=1.65;endArrow=block;endFill=1;endSize=7;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" edge="1" parent="1" source="next-tx" target="tx-reg">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="tx-drive-wire" style="noEdgeStyle=1;rounded=0;html=1;strokeColor=#54728C;strokeWidth=1.65;endArrow=none;endFill=1;endSize=7;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0.5;entryY=0.5;entryPerimeter=0;" edge="1" parent="1" source="tx-reg" target="tx-split">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="tx-pin-wire" style="noEdgeStyle=1;rounded=0;html=1;strokeColor=#54728C;strokeWidth=1.65;endArrow=block;endFill=1;endSize=7;exitX=0.5;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" edge="1" parent="1" source="tx-split" target="tx-out">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1047" y="864"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tx-feedback-wire" style="noEdgeStyle=1;rounded=0;html=1;strokeColor=#54728C;strokeWidth=1.65;endArrow=block;endFill=1;endSize=7;exitX=0.5;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" edge="1" parent="1" source="tx-split" target="tx-current">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1047" y="910"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="title" value="&lt;div style=&quot;font-family:Arial;font-size:35px;color:#162638;font-weight:bold;line-height:46px;white-space:nowrap;&quot;&gt;UART TX / Datapath&lt;/div&gt;" style="shape=rectangle;html=1;whiteSpace=wrap;overflow=visible;verticalAlign=middle;spacing=0;align=left;spacingLeft=0;spacingRight=0;rounded=0;absoluteArcSize=1;arcSize=0;fillColor=none;strokeColor=none;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="48" y="31" width="1344" height="46" as="geometry"/>
+        </mxCell>
+        <mxCell id="subtitle" value="&lt;div style=&quot;font-family:Arial;font-size:15px;color:#486077;font-weight:normal;line-height:20px;white-space:nowrap;&quot;&gt;tx_datapath.v&amp;nbsp;&amp;nbsp;·&amp;nbsp;&amp;nbsp;Luồng dữ liệu, thanh ghi và tín hiệu phản hồi về controller&lt;/div&gt;" style="shape=rectangle;html=1;whiteSpace=wrap;overflow=visible;verticalAlign=middle;spacing=0;align=left;spacingLeft=0;spacingRight=0;rounded=0;absoluteArcSize=1;arcSize=0;fillColor=none;strokeColor=none;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="48" y="83" width="1344" height="25" as="geometry"/>
+        </mxCell>
+        <mxCell id="column-in" value="&lt;div style=&quot;font-family:Arial;font-size:16px;color:#174D75;font-weight:bold;line-height:21px;white-space:nowrap;&quot;&gt;Đầu vào&lt;/div&gt;" style="shape=rectangle;html=1;whiteSpace=wrap;overflow=visible;verticalAlign=middle;spacing=0;align=left;spacingLeft=0;spacingRight=0;rounded=0;absoluteArcSize=1;arcSize=0;fillColor=none;strokeColor=none;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="64" y="137" width="244" height="29" as="geometry"/>
+        </mxCell>
+        <mxCell id="column-logic" value="&lt;div style=&quot;font-family:Arial;font-size:16px;color:#174D75;font-weight:bold;line-height:21px;white-space:nowrap;&quot;&gt;Thanh ghi và logic tổ hợp&lt;/div&gt;" style="shape=rectangle;html=1;whiteSpace=wrap;overflow=visible;verticalAlign=middle;spacing=0;align=left;spacingLeft=0;spacingRight=0;rounded=0;absoluteArcSize=1;arcSize=0;fillColor=none;strokeColor=none;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="354" y="137" width="734" height="29" as="geometry"/>
+        </mxCell>
+        <mxCell id="column-out" value="&lt;div style=&quot;font-family:Arial;font-size:16px;color:#174D75;font-weight:bold;line-height:21px;white-space:nowrap;&quot;&gt;Đầu ra&lt;/div&gt;" style="shape=rectangle;html=1;whiteSpace=wrap;overflow=visible;verticalAlign=middle;spacing=0;align=left;spacingLeft=0;spacingRight=0;rounded=0;absoluteArcSize=1;arcSize=0;fillColor=none;strokeColor=none;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="1142" y="137" width="232" height="29" as="geometry"/>
+        </mxCell>
+        <mxCell id="data-in" value="&lt;div style=&quot;font-family:Consolas;font-size:15px;color:#162638;font-weight:bold;line-height:20px;white-space:nowrap;&quot;&gt;tx_data[7:0]&lt;/div&gt;&lt;div style=&quot;font-family:Consolas;font-size:14px;color:#34495D;font-weight:normal;line-height:19px;white-space:nowrap;&quot;&gt;load_data&lt;/div&gt;" style="shape=rectangle;html=1;whiteSpace=wrap;overflow=visible;verticalAlign=middle;spacing=0;align=center;spacingLeft=0;spacingRight=0;rounded=1;absoluteArcSize=1;arcSize=16;fillColor=#FFFFFF;strokeColor=#B0C3D3;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="64" y="196" width="244" height="72" as="geometry"/>
+        </mxCell>
+        <mxCell id="data-latched" value="&lt;div style=&quot;font-family:Consolas;font-size:15px;color:#162638;font-weight:bold;line-height:20px;white-space:nowrap;&quot;&gt;data_latched[7:0]&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:14px;color:#34495D;font-weight:normal;line-height:19px;white-space:nowrap;&quot;&gt;Nạp tx_data khi load_data = 1&lt;/div&gt;" style="shape=rectangle;html=1;whiteSpace=wrap;overflow=visible;verticalAlign=middle;spacing=0;align=center;spacingLeft=0;spacingRight=0;rounded=1;absoluteArcSize=1;arcSize=18;fillColor=#E7F1FC;strokeColor=#7FA8CC;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="354" y="196" width="291" height="72" as="geometry"/>
+        </mxCell>
+        <mxCell id="data-select" value="&lt;div style=&quot;font-family:Arial;font-size:15px;color:#162638;font-weight:bold;line-height:20px;white-space:nowrap;&quot;&gt;Chọn bit dữ liệu&lt;/div&gt;&lt;div style=&quot;font-family:Consolas;font-size:14px;color:#34495D;font-weight:normal;line-height:19px;white-space:nowrap;&quot;&gt;data_latched[0]&lt;/div&gt;&lt;div style=&quot;font-family:Consolas;font-size:14px;color:#34495D;font-weight:normal;line-height:19px;white-space:nowrap;&quot;&gt;data_latched[bit_idx + 3&amp;apos;d1]&lt;/div&gt;" style="shape=rectangle;html=1;whiteSpace=wrap;overflow=visible;verticalAlign=middle;spacing=0;align=center;spacingLeft=0;spacingRight=0;rounded=1;absoluteArcSize=1;arcSize=18;fillColor=#FFFFFF;strokeColor=#B0C3D3;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="697" y="196" width="391" height="72" as="geometry"/>
+        </mxCell>
+        <mxCell id="first-data-bit" value="&lt;div style=&quot;font-family:Consolas;font-size:15px;color:#162638;font-weight:bold;line-height:20px;white-space:nowrap;&quot;&gt;first_data_bit&lt;/div&gt;" style="shape=rectangle;html=1;whiteSpace=wrap;overflow=visible;verticalAlign=middle;spacing=0;align=center;spacingLeft=0;spacingRight=0;rounded=1;absoluteArcSize=1;arcSize=16;fillColor=#E7F6F3;strokeColor=#7EBBB0;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="1142" y="191" width="232" height="35" as="geometry"/>
+        </mxCell>
+        <mxCell id="next-data-bit" value="&lt;div style=&quot;font-family:Consolas;font-size:15px;color:#162638;font-weight:bold;line-height:20px;white-space:nowrap;&quot;&gt;next_data_bit&lt;/div&gt;" style="shape=rectangle;html=1;whiteSpace=wrap;overflow=visible;verticalAlign=middle;spacing=0;align=center;spacingLeft=0;spacingRight=0;rounded=1;absoluteArcSize=1;arcSize=16;fillColor=#E7F6F3;strokeColor=#7EBBB0;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="1142" y="238" width="232" height="35" as="geometry"/>
+        </mxCell>
+        <mxCell id="parity-in" value="&lt;div style=&quot;font-family:Consolas;font-size:15px;color:#162638;font-weight:bold;line-height:20px;white-space:nowrap;&quot;&gt;tx_data[7:0]&lt;/div&gt;&lt;div style=&quot;font-family:Consolas;font-size:14px;color:#34495D;font-weight:normal;line-height:19px;white-space:nowrap;&quot;&gt;cfg[1:0] → data_width&lt;/div&gt;&lt;div style=&quot;font-family:Consolas;font-size:14px;color:#34495D;font-weight:normal;line-height:19px;white-space:nowrap;&quot;&gt;cfg[4]&amp;nbsp;&amp;nbsp;&amp;nbsp;→ even_parity&lt;/div&gt;" style="shape=rectangle;html=1;whiteSpace=wrap;overflow=visible;verticalAlign=middle;spacing=0;align=center;spacingLeft=0;spacingRight=0;rounded=1;absoluteArcSize=1;arcSize=16;fillColor=#FFFFFF;strokeColor=#B0C3D3;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="64" y="327" width="244" height="72" as="geometry"/>
+        </mxCell>
+        <mxCell id="parity-logic" value="&lt;div style=&quot;font-family:Arial;font-size:15px;color:#162638;font-weight:bold;line-height:20px;white-space:nowrap;&quot;&gt;Mặt nạ và XOR tính parity&lt;/div&gt;&lt;div style=&quot;font-family:Consolas;font-size:14px;color:#34495D;font-weight:normal;line-height:19px;white-space:nowrap;&quot;&gt;data_mask = 8&amp;apos;hff &amp;gt;&amp;gt;&lt;/div&gt;&lt;div style=&quot;font-family:Consolas;font-size:14px;color:#34495D;font-weight:normal;line-height:19px;white-space:nowrap;&quot;&gt;(2&amp;apos;d3 - data_width)&lt;/div&gt;&lt;div style=&quot;font-family:Consolas;font-size:14px;color:#34495D;font-weight:normal;line-height:19px;white-space:nowrap;&quot;&gt;^(tx_data &amp;amp; data_mask) ^ !even_parity&lt;/div&gt;" style="shape=rectangle;html=1;whiteSpace=wrap;overflow=visible;verticalAlign=middle;spacing=0;align=center;spacingLeft=0;spacingRight=0;rounded=1;absoluteArcSize=1;arcSize=18;fillColor=#FFFFFF;strokeColor=#B0C3D3;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="354" y="321" width="312" height="84" as="geometry"/>
+        </mxCell>
+        <mxCell id="parity-reg" value="&lt;div style=&quot;font-family:Consolas;font-size:15px;color:#162638;font-weight:bold;line-height:20px;white-space:nowrap;&quot;&gt;Thanh ghi parity_bit&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:14px;color:#34495D;font-weight:normal;line-height:19px;white-space:nowrap;&quot;&gt;Chốt kết quả khi load_data = 1&lt;/div&gt;" style="shape=rectangle;html=1;whiteSpace=wrap;overflow=visible;verticalAlign=middle;spacing=0;align=center;spacingLeft=0;spacingRight=0;rounded=1;absoluteArcSize=1;arcSize=18;fillColor=#E7F1FC;strokeColor=#7FA8CC;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="697" y="327" width="391" height="72" as="geometry"/>
+        </mxCell>
+        <mxCell id="parity-bit" value="&lt;div style=&quot;font-family:Consolas;font-size:15px;color:#162638;font-weight:bold;line-height:20px;white-space:nowrap;&quot;&gt;parity_bit&lt;/div&gt;" style="shape=rectangle;html=1;whiteSpace=wrap;overflow=visible;verticalAlign=middle;spacing=0;align=center;spacingLeft=0;spacingRight=0;rounded=1;absoluteArcSize=1;arcSize=16;fillColor=#E7F6F3;strokeColor=#7EBBB0;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="1142" y="345" width="232" height="36" as="geometry"/>
+        </mxCell>
+        <mxCell id="idx-in" value="&lt;div style=&quot;font-family:Consolas;font-size:15px;color:#162638;font-weight:bold;line-height:20px;white-space:nowrap;&quot;&gt;load_data&lt;/div&gt;&lt;div style=&quot;font-family:Consolas;font-size:15px;color:#162638;font-weight:bold;line-height:20px;white-space:nowrap;&quot;&gt;advance_data&lt;/div&gt;" style="shape=rectangle;html=1;whiteSpace=wrap;overflow=visible;verticalAlign=middle;spacing=0;align=center;spacingLeft=0;spacingRight=0;rounded=1;absoluteArcSize=1;arcSize=16;fillColor=#FFFFFF;strokeColor=#B0C3D3;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="64" y="458" width="244" height="72" as="geometry"/>
+        </mxCell>
+        <mxCell id="idx-reg" value="&lt;div style=&quot;font-family:Consolas;font-size:15px;color:#162638;font-weight:bold;line-height:20px;white-space:nowrap;&quot;&gt;bit_idx[2:0]&lt;/div&gt;&lt;div style=&quot;font-family:Consolas;font-size:14px;color:#34495D;font-weight:normal;line-height:19px;white-space:nowrap;&quot;&gt;load_data → 0&lt;/div&gt;&lt;div style=&quot;font-family:Consolas;font-size:14px;color:#34495D;font-weight:normal;line-height:19px;white-space:nowrap;&quot;&gt;advance_data → bit_idx + 3&amp;apos;d1&lt;/div&gt;" style="shape=rectangle;html=1;whiteSpace=wrap;overflow=visible;verticalAlign=middle;spacing=0;align=center;spacingLeft=0;spacingRight=0;rounded=1;absoluteArcSize=1;arcSize=18;fillColor=#E7F1FC;strokeColor=#7FA8CC;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="354" y="458" width="291" height="72" as="geometry"/>
+        </mxCell>
+        <mxCell id="idx-end" value="&lt;div style=&quot;font-family:Arial;font-size:15px;color:#162638;font-weight:bold;line-height:20px;white-space:nowrap;&quot;&gt;So sánh vị trí bit cuối&lt;/div&gt;&lt;div style=&quot;font-family:Consolas;font-size:14px;color:#34495D;font-weight:normal;line-height:19px;white-space:nowrap;&quot;&gt;last_index = {1&amp;apos;b1, data_width}&lt;/div&gt;&lt;div style=&quot;font-family:Consolas;font-size:14px;color:#34495D;font-weight:normal;line-height:19px;white-space:nowrap;&quot;&gt;bit_idx == last_index&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:13px;color:#486077;font-weight:normal;line-height:17px;white-space:nowrap;&quot;&gt;data_width lấy từ cfg[1:0]&lt;/div&gt;" style="shape=rectangle;html=1;whiteSpace=wrap;overflow=visible;verticalAlign=middle;spacing=0;align=center;spacingLeft=0;spacingRight=0;rounded=1;absoluteArcSize=1;arcSize=18;fillColor=#FFFFFF;strokeColor=#B0C3D3;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="697" y="449" width="391" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="last-data" value="&lt;div style=&quot;font-family:Consolas;font-size:15px;color:#162638;font-weight:bold;line-height:20px;white-space:nowrap;&quot;&gt;last_data&lt;/div&gt;" style="shape=rectangle;html=1;whiteSpace=wrap;overflow=visible;verticalAlign=middle;spacing=0;align=center;spacingLeft=0;spacingRight=0;rounded=1;absoluteArcSize=1;arcSize=16;fillColor=#E7F6F3;strokeColor=#7EBBB0;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="1142" y="476" width="232" height="36" as="geometry"/>
+        </mxCell>
+        <mxCell id="tick-in" value="&lt;div style=&quot;font-family:Consolas;font-size:15px;color:#162638;font-weight:bold;line-height:20px;white-space:nowrap;&quot;&gt;tick&lt;/div&gt;&lt;div style=&quot;font-family:Consolas;font-size:15px;color:#162638;font-weight:bold;line-height:20px;white-space:nowrap;&quot;&gt;clear_ticks&lt;/div&gt;" style="shape=rectangle;html=1;whiteSpace=wrap;overflow=visible;verticalAlign=middle;spacing=0;align=center;spacingLeft=0;spacingRight=0;rounded=1;absoluteArcSize=1;arcSize=16;fillColor=#FFFFFF;strokeColor=#B0C3D3;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="64" y="589" width="244" height="72" as="geometry"/>
+        </mxCell>
+        <mxCell id="tick-reg" value="&lt;div style=&quot;font-family:Consolas;font-size:15px;color:#162638;font-weight:bold;line-height:20px;white-space:nowrap;&quot;&gt;tick_cnt[3:0]&lt;/div&gt;&lt;div style=&quot;font-family:Consolas;font-size:14px;color:#34495D;font-weight:normal;line-height:19px;white-space:nowrap;&quot;&gt;clear_ticks → 0&lt;/div&gt;&lt;div style=&quot;font-family:Consolas;font-size:14px;color:#34495D;font-weight:normal;line-height:19px;white-space:nowrap;&quot;&gt;tick → tick_cnt + 4&amp;apos;d1&lt;/div&gt;" style="shape=rectangle;html=1;whiteSpace=wrap;overflow=visible;verticalAlign=middle;spacing=0;align=center;spacingLeft=0;spacingRight=0;rounded=1;absoluteArcSize=1;arcSize=18;fillColor=#E7F1FC;strokeColor=#7FA8CC;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="354" y="589" width="291" height="72" as="geometry"/>
+        </mxCell>
+        <mxCell id="bit-end-logic" value="&lt;div style=&quot;font-family:Arial;font-size:15px;color:#162638;font-weight:bold;line-height:20px;white-space:nowrap;&quot;&gt;Kết thúc chu kỳ bit&lt;/div&gt;&lt;div style=&quot;font-family:Consolas;font-size:14px;color:#34495D;font-weight:normal;line-height:19px;white-space:nowrap;&quot;&gt;tick &amp;amp;&amp;amp; (tick_cnt == 4&amp;apos;d15)&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:13px;color:#486077;font-weight:normal;line-height:17px;white-space:nowrap;&quot;&gt;16 tick cho mỗi bit&lt;/div&gt;" style="shape=rectangle;html=1;whiteSpace=wrap;overflow=visible;verticalAlign=middle;spacing=0;align=center;spacingLeft=0;spacingRight=0;rounded=1;absoluteArcSize=1;arcSize=18;fillColor=#FFFFFF;strokeColor=#B0C3D3;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="697" y="589" width="391" height="72" as="geometry"/>
+        </mxCell>
+        <mxCell id="bit-end" value="&lt;div style=&quot;font-family:Consolas;font-size:15px;color:#162638;font-weight:bold;line-height:20px;white-space:nowrap;&quot;&gt;bit_done&lt;/div&gt;" style="shape=rectangle;html=1;whiteSpace=wrap;overflow=visible;verticalAlign=middle;spacing=0;align=center;spacingLeft=0;spacingRight=0;rounded=1;absoluteArcSize=1;arcSize=16;fillColor=#E7F6F3;strokeColor=#7EBBB0;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="1142" y="607" width="232" height="36" as="geometry"/>
+        </mxCell>
+        <mxCell id="stop-in" value="&lt;div style=&quot;font-family:Consolas;font-size:15px;color:#162638;font-weight:bold;line-height:20px;white-space:nowrap;&quot;&gt;load_data&lt;/div&gt;&lt;div style=&quot;font-family:Consolas;font-size:15px;color:#162638;font-weight:bold;line-height:20px;white-space:nowrap;&quot;&gt;mark_stop&lt;/div&gt;" style="shape=rectangle;html=1;whiteSpace=wrap;overflow=visible;verticalAlign=middle;spacing=0;align=center;spacingLeft=0;spacingRight=0;rounded=1;absoluteArcSize=1;arcSize=16;fillColor=#FFFFFF;strokeColor=#B0C3D3;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="64" y="720" width="244" height="72" as="geometry"/>
+        </mxCell>
+        <mxCell id="stop-reg" value="&lt;div style=&quot;font-family:Consolas;font-size:15px;color:#162638;font-weight:bold;line-height:20px;white-space:nowrap;&quot;&gt;first_stop_done&lt;/div&gt;&lt;div style=&quot;font-family:Consolas;font-size:14px;color:#34495D;font-weight:normal;line-height:19px;white-space:nowrap;&quot;&gt;load_data → 0&lt;/div&gt;&lt;div style=&quot;font-family:Consolas;font-size:14px;color:#34495D;font-weight:normal;line-height:19px;white-space:nowrap;&quot;&gt;mark_stop → 1&lt;/div&gt;" style="shape=rectangle;html=1;whiteSpace=wrap;overflow=visible;verticalAlign=middle;spacing=0;align=center;spacingLeft=0;spacingRight=0;rounded=1;absoluteArcSize=1;arcSize=18;fillColor=#E7F1FC;strokeColor=#7FA8CC;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="354" y="720" width="291" height="72" as="geometry"/>
+        </mxCell>
+        <mxCell id="stop-end-logic" value="&lt;div style=&quot;font-family:Arial;font-size:15px;color:#162638;font-weight:bold;line-height:20px;white-space:nowrap;&quot;&gt;Xác định bit stop cuối&lt;/div&gt;&lt;div style=&quot;font-family:Consolas;font-size:14px;color:#34495D;font-weight:normal;line-height:19px;white-space:nowrap;&quot;&gt;!two_stop_bits || first_stop_done&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:13px;color:#486077;font-weight:normal;line-height:17px;white-space:nowrap;&quot;&gt;two_stop_bits lấy từ cfg[2]&lt;/div&gt;" style="shape=rectangle;html=1;whiteSpace=wrap;overflow=visible;verticalAlign=middle;spacing=0;align=center;spacingLeft=0;spacingRight=0;rounded=1;absoluteArcSize=1;arcSize=18;fillColor=#FFFFFF;strokeColor=#B0C3D3;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="697" y="720" width="391" height="72" as="geometry"/>
+        </mxCell>
+        <mxCell id="last-stop" value="&lt;div style=&quot;font-family:Consolas;font-size:15px;color:#162638;font-weight:bold;line-height:20px;white-space:nowrap;&quot;&gt;last_stop&lt;/div&gt;" style="shape=rectangle;html=1;whiteSpace=wrap;overflow=visible;verticalAlign=middle;spacing=0;align=center;spacingLeft=0;spacingRight=0;rounded=1;absoluteArcSize=1;arcSize=16;fillColor=#E7F6F3;strokeColor=#7EBBB0;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="1142" y="738" width="232" height="36" as="geometry"/>
+        </mxCell>
+        <mxCell id="next-tx" value="&lt;div style=&quot;font-family:Consolas;font-size:15px;color:#162638;font-weight:bold;line-height:20px;white-space:nowrap;&quot;&gt;next_tx&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:13px;color:#486077;font-weight:normal;line-height:17px;white-space:nowrap;&quot;&gt;Từ tx_controller&lt;/div&gt;" style="shape=rectangle;html=1;whiteSpace=wrap;overflow=visible;verticalAlign=middle;spacing=0;align=center;spacingLeft=0;spacingRight=0;rounded=1;absoluteArcSize=1;arcSize=16;fillColor=#FFFFFF;strokeColor=#B0C3D3;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="64" y="851" width="244" height="72" as="geometry"/>
+        </mxCell>
+        <mxCell id="tx-reg" value="&lt;div style=&quot;font-family:Consolas;font-size:15px;color:#162638;font-weight:bold;line-height:20px;white-space:nowrap;&quot;&gt;Thanh ghi tx&lt;/div&gt;&lt;div style=&quot;font-family:Consolas;font-size:14px;color:#34495D;font-weight:normal;line-height:19px;white-space:nowrap;&quot;&gt;tx &amp;lt;= next_tx tại cạnh lên pclk&lt;/div&gt;" style="shape=rectangle;html=1;whiteSpace=wrap;overflow=visible;verticalAlign=middle;spacing=0;align=center;spacingLeft=0;spacingRight=0;rounded=1;absoluteArcSize=1;arcSize=18;fillColor=#E7F1FC;strokeColor=#7FA8CC;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="354" y="851" width="291" height="72" as="geometry"/>
+        </mxCell>
+        <mxCell id="tx-out" value="&lt;div style=&quot;font-family:Consolas;font-size:15px;color:#162638;font-weight:bold;line-height:20px;white-space:nowrap;&quot;&gt;tx&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:13px;color:#486077;font-weight:normal;line-height:17px;white-space:nowrap;&quot;&gt;Ngõ ra nối tiếp&lt;/div&gt;" style="shape=rectangle;html=1;whiteSpace=wrap;overflow=visible;verticalAlign=middle;spacing=0;align=center;spacingLeft=0;spacingRight=0;rounded=1;absoluteArcSize=1;arcSize=16;fillColor=#E7F6F3;strokeColor=#7EBBB0;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="1142" y="843" width="232" height="42" as="geometry"/>
+        </mxCell>
+        <mxCell id="tx-current" value="&lt;div style=&quot;font-family:Consolas;font-size:15px;color:#162638;font-weight:bold;line-height:20px;white-space:nowrap;&quot;&gt;tx_current&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:13px;color:#486077;font-weight:normal;line-height:17px;white-space:nowrap;&quot;&gt;Hồi tiếp về tx_controller&lt;/div&gt;" style="shape=rectangle;html=1;whiteSpace=wrap;overflow=visible;verticalAlign=middle;spacing=0;align=center;spacingLeft=0;spacingRight=0;rounded=1;absoluteArcSize=1;arcSize=16;fillColor=#E7F6F3;strokeColor=#7EBBB0;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="1142" y="889" width="232" height="42" as="geometry"/>
+        </mxCell>
+        <mxCell id="tx-split" value="" style="shape=rectangle;html=1;whiteSpace=wrap;overflow=visible;verticalAlign=middle;spacing=0;align=center;spacingLeft=0;spacingRight=0;rounded=1;absoluteArcSize=1;arcSize=6;fillColor=#54728C;strokeColor=#54728C;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="1044" y="884" width="6" height="6" as="geometry"/>
+        </mxCell>
+        <mxCell id="tx-feedback-caption" value="&lt;div style=&quot;font-family:Arial;font-size:13px;color:#486077;font-weight:normal;line-height:17px;white-space:nowrap;&quot;&gt;Giá trị tx đã chốt&lt;/div&gt;" style="shape=rectangle;html=1;whiteSpace=wrap;overflow=visible;verticalAlign=middle;spacing=0;align=center;spacingLeft=0;spacingRight=0;rounded=0;absoluteArcSize=1;arcSize=0;fillColor=none;strokeColor=none;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="718" y="851" width="242" height="22" as="geometry"/>
+        </mxCell>
+        <mxCell id="datapath-reset" value="&lt;div style=&quot;font-family:Arial;font-size:15px;color:#162638;font-weight:bold;line-height:20px;white-space:nowrap;&quot;&gt;Clock và reset&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:14px;color:#34495D;font-weight:normal;line-height:19px;white-space:nowrap;&quot;&gt;Các thanh ghi chốt ở cạnh lên pclk. presetn = 0 reset bất đồng bộ, soft_rst = 1 reset đồng bộ. Khi reset, tx = 1 và các thanh ghi còn lại = 0.&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:13px;color:#486077;font-weight:normal;line-height:17px;white-space:nowrap;&quot;&gt;Thứ tự điều kiện từ trên xuống trong mỗi khối thanh ghi thể hiện mức ưu tiên. Thanh ghi giữ giá trị khi không có cập nhật.&lt;/div&gt;" style="shape=rectangle;html=1;whiteSpace=wrap;overflow=visible;verticalAlign=middle;spacing=0;align=left;spacingLeft=0;spacingRight=0;rounded=0;absoluteArcSize=1;arcSize=0;fillColor=none;strokeColor=none;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="66" y="970" width="1310" height="62" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="uart-tx-controller" name="UART TX - Controller">
+    <mxGraphModel dx="1440" dy="944" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1440" pageHeight="944" math="0" shadow="0" background="#FFFFFF">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="header-rule" value="" style="shape=rectangle;html=1;whiteSpace=wrap;overflow=visible;verticalAlign=middle;spacing=0;align=center;spacingLeft=0;spacingRight=0;rounded=0;absoluteArcSize=1;arcSize=0;fillColor=#CCD9E4;strokeColor=none;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="48" y="121" width="1344" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="fsm-panel" value="" style="shape=rectangle;html=1;whiteSpace=wrap;overflow=visible;verticalAlign=middle;spacing=0;align=center;spacingLeft=0;spacingRight=0;rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#F8FAFC;strokeColor=#CCD9E4;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="48" y="140" width="891" height="705" as="geometry"/>
+        </mxCell>
+        <mxCell id="cts-panel" value="" style="shape=rectangle;html=1;whiteSpace=wrap;overflow=visible;verticalAlign=middle;spacing=0;align=center;spacingLeft=0;spacingRight=0;rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#F8FAFC;strokeColor=#CCD9E4;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="962" y="140" width="430" height="153" as="geometry"/>
+        </mxCell>
+        <mxCell id="outputs-panel" value="" style="shape=rectangle;html=1;whiteSpace=wrap;overflow=visible;verticalAlign=middle;spacing=0;align=center;spacingLeft=0;spacingRight=0;rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#F8FAFC;strokeColor=#CCD9E4;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="962" y="310" width="430" height="210" as="geometry"/>
+        </mxCell>
+        <mxCell id="holds-panel" value="" style="shape=rectangle;html=1;whiteSpace=wrap;overflow=visible;verticalAlign=middle;spacing=0;align=center;spacingLeft=0;spacingRight=0;rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#F8FAFC;strokeColor=#CCD9E4;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="962" y="537" width="430" height="148" as="geometry"/>
+        </mxCell>
+        <mxCell id="state-panel" value="" style="shape=rectangle;html=1;whiteSpace=wrap;overflow=visible;verticalAlign=middle;spacing=0;align=center;spacingLeft=0;spacingRight=0;rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#F8FAFC;strokeColor=#CCD9E4;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="962" y="702" width="430" height="143" as="geometry"/>
+        </mxCell>
+        <mxCell id="ctrl-footer" value="" style="shape=rectangle;html=1;whiteSpace=wrap;overflow=visible;verticalAlign=middle;spacing=0;align=center;spacingLeft=0;spacingRight=0;rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#F8FAFC;strokeColor=#CCD9E4;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="48" y="865" width="1344" height="48" as="geometry"/>
+        </mxCell>
+        <mxCell id="reset-idle" style="noEdgeStyle=1;rounded=0;html=1;strokeColor=#54728C;strokeWidth=1.65;endArrow=block;endFill=1;endSize=7;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;" edge="1" parent="1" source="reset" target="idle">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="idle-wait" style="noEdgeStyle=1;rounded=0;html=1;strokeColor=#54728C;strokeWidth=1.65;endArrow=block;endFill=1;endSize=7;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" edge="1" parent="1" source="idle" target="wait-cts">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="wait-start" style="noEdgeStyle=1;rounded=0;html=1;strokeColor=#54728C;strokeWidth=1.65;endArrow=block;endFill=1;endSize=7;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" edge="1" parent="1" source="wait-cts" target="start">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="start-data" style="noEdgeStyle=1;rounded=0;html=1;strokeColor=#54728C;strokeWidth=1.65;endArrow=block;endFill=1;endSize=7;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;" edge="1" parent="1" source="start" target="data">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="data-parity" style="noEdgeStyle=1;rounded=0;html=1;strokeColor=#54728C;strokeWidth=1.65;endArrow=block;endFill=1;endSize=7;exitX=0;exitY=0.5;exitPerimeter=0;entryX=1;entryY=0.5;entryPerimeter=0;" edge="1" parent="1" source="data" target="parity">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="parity-stop" style="noEdgeStyle=1;rounded=0;html=1;strokeColor=#54728C;strokeWidth=1.65;endArrow=block;endFill=1;endSize=7;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;" edge="1" parent="1" source="parity" target="stop">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="data-stop" style="noEdgeStyle=1;rounded=0;html=1;strokeColor=#54728C;strokeWidth=1.65;endArrow=block;endFill=1;endSize=7;exitX=0.5;exitY=1;exitPerimeter=0;entryX=1;entryY=0.5;entryPerimeter=0;" edge="1" parent="1" source="data" target="stop">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="781" y="731"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="stop-idle" style="noEdgeStyle=1;rounded=0;html=1;strokeColor=#54728C;strokeWidth=1.65;endArrow=block;endFill=1;endSize=7;exitX=0;exitY=0.5;exitPerimeter=0;entryX=0.5;entryY=1;entryPerimeter=0;" edge="1" parent="1" source="stop" target="idle">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="164" y="731"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cts-in-wire" style="noEdgeStyle=1;rounded=0;html=1;strokeColor=#54728C;strokeWidth=1.65;endArrow=block;endFill=1;endSize=7;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" edge="1" parent="1" source="cts-in" target="cts-reg">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="cts-output-wire" style="noEdgeStyle=1;rounded=0;html=1;strokeColor=#54728C;strokeWidth=1.65;endArrow=block;endFill=1;endSize=7;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" edge="1" parent="1" source="cts-reg" target="cts-qualified">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="title" value="&lt;div style=&quot;font-family:Arial;font-size:35px;color:#162638;font-weight:bold;line-height:46px;white-space:nowrap;&quot;&gt;UART TX / Controller&lt;/div&gt;" style="shape=rectangle;html=1;whiteSpace=wrap;overflow=visible;verticalAlign=middle;spacing=0;align=left;spacingLeft=0;spacingRight=0;rounded=0;absoluteArcSize=1;arcSize=0;fillColor=none;strokeColor=none;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="48" y="31" width="1344" height="46" as="geometry"/>
+        </mxCell>
+        <mxCell id="subtitle" value="&lt;div style=&quot;font-family:Arial;font-size:15px;color:#486077;font-weight:normal;line-height:20px;white-space:nowrap;&quot;&gt;tx_controller.v&amp;nbsp;&amp;nbsp;·&amp;nbsp;&amp;nbsp;Máy trạng thái phát, điều kiện chuyển và tín hiệu điều khiển&lt;/div&gt;" style="shape=rectangle;html=1;whiteSpace=wrap;overflow=visible;verticalAlign=middle;spacing=0;align=left;spacingLeft=0;spacingRight=0;rounded=0;absoluteArcSize=1;arcSize=0;fillColor=none;strokeColor=none;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="48" y="83" width="1344" height="25" as="geometry"/>
+        </mxCell>
+        <mxCell id="fsm-heading" value="&lt;div style=&quot;font-family:Arial;font-size:16px;color:#174D75;font-weight:bold;line-height:21px;white-space:nowrap;&quot;&gt;Máy trạng thái phát UART&lt;/div&gt;" style="shape=rectangle;html=1;whiteSpace=wrap;overflow=visible;verticalAlign=middle;spacing=0;align=left;spacingLeft=0;spacingRight=0;rounded=0;absoluteArcSize=1;arcSize=0;fillColor=none;strokeColor=none;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="68" y="151" width="823" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="reset" value="&lt;div style=&quot;font-family:Consolas;font-size:13px;color:#162638;font-weight:bold;line-height:17px;white-space:nowrap;&quot;&gt;!presetn || soft_rst&lt;/div&gt;" style="shape=rectangle;html=1;whiteSpace=wrap;overflow=visible;verticalAlign=middle;spacing=0;align=center;spacingLeft=0;spacingRight=0;rounded=1;absoluteArcSize=1;arcSize=16;fillColor=#F9F1DF;strokeColor=#C9A86C;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="84" y="196" width="160" height="39" as="geometry"/>
+        </mxCell>
+        <mxCell id="idle" value="&lt;div style=&quot;font-family:Consolas;font-size:23px;color:#174D75;font-weight:bold;line-height:30px;white-space:nowrap;&quot;&gt;IDLE&lt;/div&gt;&lt;div style=&quot;font-family:Consolas;font-size:13px;color:#174D75;font-weight:normal;line-height:17px;white-space:nowrap;&quot;&gt;next_tx = 1&lt;/div&gt;" style="shape=rectangle;html=1;whiteSpace=wrap;overflow=visible;verticalAlign=middle;spacing=0;align=center;spacingLeft=0;spacingRight=0;rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#E7F6F3;strokeColor=#7EBBB0;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="84" y="266" width="160" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="wait-cts" value="&lt;div style=&quot;font-family:Consolas;font-size:23px;color:#174D75;font-weight:bold;line-height:30px;white-space:nowrap;&quot;&gt;WAIT_CTS&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:13px;color:#486077;font-weight:normal;line-height:17px;white-space:nowrap;&quot;&gt;Chờ CTS ở mức thấp&lt;/div&gt;" style="shape=rectangle;html=1;whiteSpace=wrap;overflow=visible;verticalAlign=middle;spacing=0;align=center;spacingLeft=0;spacingRight=0;rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#E7F1FC;strokeColor=#7FA8CC;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="382" y="266" width="160" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="start" value="&lt;div style=&quot;font-family:Consolas;font-size:23px;color:#174D75;font-weight:bold;line-height:30px;white-space:nowrap;&quot;&gt;START&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:13px;color:#486077;font-weight:normal;line-height:17px;white-space:nowrap;&quot;&gt;Phát bit start&lt;/div&gt;" style="shape=rectangle;html=1;whiteSpace=wrap;overflow=visible;verticalAlign=middle;spacing=0;align=center;spacingLeft=0;spacingRight=0;rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#E7F1FC;strokeColor=#7FA8CC;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="701" y="266" width="160" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="data" value="&lt;div style=&quot;font-family:Consolas;font-size:23px;color:#174D75;font-weight:bold;line-height:30px;white-space:nowrap;&quot;&gt;DATA&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:13px;color:#486077;font-weight:normal;line-height:17px;white-space:nowrap;&quot;&gt;Phát dữ liệu từ bit thấp&lt;/div&gt;" style="shape=rectangle;html=1;whiteSpace=wrap;overflow=visible;verticalAlign=middle;spacing=0;align=center;spacingLeft=0;spacingRight=0;rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#E7F1FC;strokeColor=#7FA8CC;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="701" y="466" width="160" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="parity" value="&lt;div style=&quot;font-family:Consolas;font-size:23px;color:#174D75;font-weight:bold;line-height:30px;white-space:nowrap;&quot;&gt;PARITY&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:13px;color:#486077;font-weight:normal;line-height:17px;white-space:nowrap;&quot;&gt;Phát bit parity&lt;/div&gt;" style="shape=rectangle;html=1;whiteSpace=wrap;overflow=visible;verticalAlign=middle;spacing=0;align=center;spacingLeft=0;spacingRight=0;rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#E7F1FC;strokeColor=#7FA8CC;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="382" y="466" width="160" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="stop" value="&lt;div style=&quot;font-family:Consolas;font-size:23px;color:#174D75;font-weight:bold;line-height:30px;white-space:nowrap;&quot;&gt;STOP&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:13px;color:#486077;font-weight:normal;line-height:17px;white-space:nowrap;&quot;&gt;Phát 1 hoặc 2 bit stop&lt;/div&gt;" style="shape=rectangle;html=1;whiteSpace=wrap;overflow=visible;verticalAlign=middle;spacing=0;align=center;spacingLeft=0;spacingRight=0;rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#E7F1FC;strokeColor=#7FA8CC;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="382" y="696" width="160" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="idle-wait-label" value="&lt;div style=&quot;font-family:Consolas;font-size:13px;color:#162638;font-weight:bold;line-height:17px;white-space:nowrap;&quot;&gt;load_data&lt;/div&gt;" style="shape=rectangle;html=1;whiteSpace=wrap;overflow=visible;verticalAlign=middle;spacing=0;align=center;spacingLeft=0;spacingRight=0;rounded=0;absoluteArcSize=1;arcSize=0;fillColor=none;strokeColor=none;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="249" y="274" width="128" height="23" as="geometry"/>
+        </mxCell>
+        <mxCell id="wait-start-guard" value="&lt;div style=&quot;font-family:Consolas;font-size:13px;color:#162638;font-weight:bold;line-height:17px;white-space:nowrap;&quot;&gt;tick &amp;amp;&amp;amp;&lt;/div&gt;&lt;div style=&quot;font-family:Consolas;font-size:13px;color:#162638;font-weight:bold;line-height:17px;white-space:nowrap;&quot;&gt;!cts_sync[1]&lt;/div&gt;" style="shape=rectangle;html=1;whiteSpace=wrap;overflow=visible;verticalAlign=middle;spacing=0;align=center;spacingLeft=0;spacingRight=0;rounded=0;absoluteArcSize=1;arcSize=0;fillColor=none;strokeColor=none;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="549" y="259" width="145" height="39" as="geometry"/>
+        </mxCell>
+        <mxCell id="wait-start-action" value="&lt;div style=&quot;font-family:Consolas;font-size:13px;color:#174D75;font-weight:normal;line-height:17px;white-space:nowrap;&quot;&gt;next_tx = 0&lt;/div&gt;" style="shape=rectangle;html=1;whiteSpace=wrap;overflow=visible;verticalAlign=middle;spacing=0;align=center;spacingLeft=0;spacingRight=0;rounded=0;absoluteArcSize=1;arcSize=0;fillColor=none;strokeColor=none;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="549" y="305" width="145" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="start-data-label" value="&lt;div style=&quot;font-family:Consolas;font-size:13px;color:#162638;font-weight:bold;line-height:17px;white-space:nowrap;&quot;&gt;bit_done&lt;/div&gt;&lt;div style=&quot;font-family:Consolas;font-size:13px;color:#174D75;font-weight:normal;line-height:17px;white-space:nowrap;&quot;&gt;next_tx =&lt;/div&gt;&lt;div style=&quot;font-family:Consolas;font-size:13px;color:#174D75;font-weight:normal;line-height:17px;white-space:nowrap;&quot;&gt;first_data_bit&lt;/div&gt;" style="shape=rectangle;html=1;whiteSpace=wrap;overflow=visible;verticalAlign=middle;spacing=0;align=left;spacingLeft=0;spacingRight=0;rounded=0;absoluteArcSize=1;arcSize=0;fillColor=none;strokeColor=none;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="795" y="366" width="130" height="62" as="geometry"/>
+        </mxCell>
+        <mxCell id="data-parity-guard" value="&lt;div style=&quot;font-family:Consolas;font-size:13px;color:#162638;font-weight:bold;line-height:17px;white-space:nowrap;&quot;&gt;bit_done &amp;amp;&amp;amp; last_data&lt;/div&gt;&lt;div style=&quot;font-family:Consolas;font-size:13px;color:#162638;font-weight:bold;line-height:17px;white-space:nowrap;&quot;&gt;&amp;amp;&amp;amp; parity_enable&lt;/div&gt;" style="shape=rectangle;html=1;whiteSpace=wrap;overflow=visible;verticalAlign=middle;spacing=0;align=center;spacingLeft=0;spacingRight=0;rounded=0;absoluteArcSize=1;arcSize=0;fillColor=none;strokeColor=none;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="543" y="453" width="157" height="43" as="geometry"/>
+        </mxCell>
+        <mxCell id="data-parity-action" value="&lt;div style=&quot;font-family:Consolas;font-size:13px;color:#174D75;font-weight:normal;line-height:17px;white-space:nowrap;&quot;&gt;next_tx = parity_bit&lt;/div&gt;" style="shape=rectangle;html=1;whiteSpace=wrap;overflow=visible;verticalAlign=middle;spacing=0;align=center;spacingLeft=0;spacingRight=0;rounded=0;absoluteArcSize=1;arcSize=0;fillColor=none;strokeColor=none;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="543" y="506" width="157" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="parity-stop-label" value="&lt;div style=&quot;font-family:Consolas;font-size:13px;color:#162638;font-weight:bold;line-height:17px;white-space:nowrap;&quot;&gt;bit_done&lt;/div&gt;&lt;div style=&quot;font-family:Consolas;font-size:13px;color:#174D75;font-weight:normal;line-height:17px;white-space:nowrap;&quot;&gt;next_tx = 1&lt;/div&gt;" style="shape=rectangle;html=1;whiteSpace=wrap;overflow=visible;verticalAlign=middle;spacing=0;align=left;spacingLeft=0;spacingRight=0;rounded=0;absoluteArcSize=1;arcSize=0;fillColor=none;strokeColor=none;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="476" y="582" width="145" height="48" as="geometry"/>
+        </mxCell>
+        <mxCell id="data-stop-guard" value="&lt;div style=&quot;font-family:Consolas;font-size:13px;color:#162638;font-weight:bold;line-height:17px;white-space:nowrap;&quot;&gt;bit_done &amp;amp;&amp;amp; last_data&lt;/div&gt;&lt;div style=&quot;font-family:Consolas;font-size:13px;color:#162638;font-weight:bold;line-height:17px;white-space:nowrap;&quot;&gt;&amp;amp;&amp;amp; !parity_enable&lt;/div&gt;" style="shape=rectangle;html=1;whiteSpace=wrap;overflow=visible;verticalAlign=middle;spacing=0;align=center;spacingLeft=0;spacingRight=0;rounded=0;absoluteArcSize=1;arcSize=0;fillColor=none;strokeColor=none;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="567" y="668" width="194" height="49" as="geometry"/>
+        </mxCell>
+        <mxCell id="data-stop-action" value="&lt;div style=&quot;font-family:Consolas;font-size:13px;color:#174D75;font-weight:normal;line-height:17px;white-space:nowrap;&quot;&gt;next_tx = 1&lt;/div&gt;" style="shape=rectangle;html=1;whiteSpace=wrap;overflow=visible;verticalAlign=middle;spacing=0;align=center;spacingLeft=0;spacingRight=0;rounded=0;absoluteArcSize=1;arcSize=0;fillColor=none;strokeColor=none;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="567" y="738" width="194" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="stop-idle-label" value="&lt;div style=&quot;font-family:Consolas;font-size:13px;color:#162638;font-weight:bold;line-height:17px;white-space:nowrap;&quot;&gt;bit_done &amp;amp;&amp;amp; last_stop&lt;/div&gt;" style="shape=rectangle;html=1;whiteSpace=wrap;overflow=visible;verticalAlign=middle;spacing=0;align=left;spacingLeft=0;spacingRight=0;rounded=0;absoluteArcSize=1;arcSize=0;fillColor=none;strokeColor=none;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="178" y="549" width="190" height="42" as="geometry"/>
+        </mxCell>
+        <mxCell id="fsm-defaults" value="&lt;div style=&quot;font-family:Arial;font-size:14px;color:#34495D;font-weight:normal;line-height:19px;white-space:nowrap;&quot;&gt;Mặc định, next_state = state và next_tx = tx_current (giá trị tx đã chốt).&lt;/div&gt;" style="shape=rectangle;html=1;whiteSpace=wrap;overflow=visible;verticalAlign=middle;spacing=0;align=left;spacingLeft=13;spacingRight=13;rounded=1;absoluteArcSize=1;arcSize=18;fillColor=#FFFFFF;strokeColor=#B0C3D3;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="68" y="785" width="853" height="42" as="geometry"/>
+        </mxCell>
+        <mxCell id="cts-heading" value="&lt;div style=&quot;font-family:Arial;font-size:16px;color:#174D75;font-weight:bold;line-height:21px;white-space:nowrap;&quot;&gt;Đồng bộ CTS qua hai tầng&lt;/div&gt;" style="shape=rectangle;html=1;whiteSpace=wrap;overflow=visible;verticalAlign=middle;spacing=0;align=left;spacingLeft=0;spacingRight=0;rounded=0;absoluteArcSize=1;arcSize=0;fillColor=none;strokeColor=none;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="980" y="151" width="390" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="cts-in" value="&lt;div style=&quot;font-family:Consolas;font-size:15px;color:#162638;font-weight:bold;line-height:20px;white-space:nowrap;&quot;&gt;cts_n&lt;/div&gt;" style="shape=rectangle;html=1;whiteSpace=wrap;overflow=visible;verticalAlign=middle;spacing=0;align=center;spacingLeft=0;spacingRight=0;rounded=1;absoluteArcSize=1;arcSize=16;fillColor=#FFFFFF;strokeColor=#B0C3D3;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="981" y="191" width="75" height="33" as="geometry"/>
+        </mxCell>
+        <mxCell id="cts-reg" value="&lt;div style=&quot;font-family:Consolas;font-size:15px;color:#162638;font-weight:bold;line-height:20px;white-space:nowrap;&quot;&gt;cts_sync[1:0]&lt;/div&gt;" style="shape=rectangle;html=1;whiteSpace=wrap;overflow=visible;verticalAlign=middle;spacing=0;align=center;spacingLeft=0;spacingRight=0;rounded=1;absoluteArcSize=1;arcSize=18;fillColor=#E7F1FC;strokeColor=#7FA8CC;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="1074" y="191" width="143" height="33" as="geometry"/>
+        </mxCell>
+        <mxCell id="cts-qualified" value="&lt;div style=&quot;font-family:Consolas;font-size:15px;color:#162638;font-weight:bold;line-height:20px;white-space:nowrap;&quot;&gt;cts_sync[1]&lt;/div&gt;" style="shape=rectangle;html=1;whiteSpace=wrap;overflow=visible;verticalAlign=middle;spacing=0;align=center;spacingLeft=0;spacingRight=0;rounded=1;absoluteArcSize=1;arcSize=16;fillColor=#E7F6F3;strokeColor=#7EBBB0;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="1241" y="191" width="130" height="33" as="geometry"/>
+        </mxCell>
+        <mxCell id="cts-detail" value="&lt;div style=&quot;font-family:Consolas;font-size:14px;color:#34495D;font-weight:normal;line-height:19px;white-space:nowrap;&quot;&gt;cts_sync &amp;lt;= {cts_sync[0], cts_n}&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:13px;color:#486077;font-weight:normal;line-height:17px;white-space:nowrap;&quot;&gt;Chốt ở cạnh lên pclk. presetn = 0 → 2&amp;apos;b11.&lt;/div&gt;" style="shape=rectangle;html=1;whiteSpace=wrap;overflow=visible;verticalAlign=middle;spacing=0;align=left;spacingLeft=0;spacingRight=0;rounded=0;absoluteArcSize=1;arcSize=0;fillColor=none;strokeColor=none;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="980" y="237" width="391" height="43" as="geometry"/>
+        </mxCell>
+        <mxCell id="outputs-heading" value="&lt;div style=&quot;font-family:Arial;font-size:16px;color:#174D75;font-weight:bold;line-height:21px;white-space:nowrap;&quot;&gt;Tín hiệu điều khiển&lt;/div&gt;" style="shape=rectangle;html=1;whiteSpace=wrap;overflow=visible;verticalAlign=middle;spacing=0;align=left;spacingLeft=0;spacingRight=0;rounded=0;absoluteArcSize=1;arcSize=0;fillColor=none;strokeColor=none;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="980" y="321" width="390" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="outputs-detail" value="&lt;div style=&quot;font-family:Consolas;font-size:14px;color:#34495D;font-weight:normal;line-height:19px;white-space:nowrap;&quot;&gt;tx_done = (state == IDLE)&lt;/div&gt;&lt;div style=&quot;font-family:Consolas;font-size:14px;color:#34495D;font-weight:normal;line-height:19px;white-space:nowrap;&quot;&gt;load_data = tx_done &amp;amp;&amp;amp; start_tx &amp;amp;&amp;amp; !tx_disable&lt;/div&gt;&lt;div style=&quot;font-family:Consolas;font-size:14px;color:#34495D;font-weight:normal;line-height:19px;white-space:nowrap;&quot;&gt;clear_ticks = tx_done || (state == WAIT_CTS)&lt;/div&gt;&lt;div style=&quot;font-family:Consolas;font-size:14px;color:#34495D;font-weight:normal;line-height:19px;white-space:nowrap;&quot;&gt;advance_data = (state == DATA)&lt;/div&gt;&lt;div style=&quot;font-family:Consolas;font-size:14px;color:#34495D;font-weight:normal;line-height:19px;white-space:nowrap;&quot;&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;amp;&amp;amp; bit_done &amp;amp;&amp;amp; !last_data&lt;/div&gt;&lt;div style=&quot;font-family:Consolas;font-size:14px;color:#34495D;font-weight:normal;line-height:19px;white-space:nowrap;&quot;&gt;mark_stop = (state == STOP) &amp;amp;&amp;amp; bit_done&lt;/div&gt;" style="shape=rectangle;html=1;whiteSpace=wrap;overflow=visible;verticalAlign=middle;spacing=0;align=left;spacingLeft=0;spacingRight=0;rounded=0;absoluteArcSize=1;arcSize=0;fillColor=none;strokeColor=none;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="980" y="353" width="396" height="149" as="geometry"/>
+        </mxCell>
+        <mxCell id="holds-heading" value="&lt;div style=&quot;font-family:Arial;font-size:16px;color:#174D75;font-weight:bold;line-height:21px;white-space:nowrap;&quot;&gt;Xử lý khi giữ nguyên trạng thái&lt;/div&gt;" style="shape=rectangle;html=1;whiteSpace=wrap;overflow=visible;verticalAlign=middle;spacing=0;align=left;spacingLeft=0;spacingRight=0;rounded=0;absoluteArcSize=1;arcSize=0;fillColor=none;strokeColor=none;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="980" y="548" width="390" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="holds-data" value="&lt;div style=&quot;font-family:Consolas;font-size:13px;color:#162638;font-weight:bold;line-height:17px;white-space:nowrap;&quot;&gt;DATA · bit_done &amp;amp;&amp;amp; !last_data&lt;/div&gt;&lt;div style=&quot;font-family:Consolas;font-size:13px;color:#174D75;font-weight:normal;line-height:17px;white-space:nowrap;&quot;&gt;next_tx = next_data_bit&lt;/div&gt;" style="shape=rectangle;html=1;whiteSpace=wrap;overflow=visible;verticalAlign=middle;spacing=0;align=left;spacingLeft=0;spacingRight=0;rounded=0;absoluteArcSize=1;arcSize=0;fillColor=none;strokeColor=none;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="980" y="587" width="392" height="41" as="geometry"/>
+        </mxCell>
+        <mxCell id="holds-stop" value="&lt;div style=&quot;font-family:Consolas;font-size:13px;color:#162638;font-weight:bold;line-height:17px;white-space:nowrap;&quot;&gt;STOP · bit_done &amp;amp;&amp;amp; !last_stop&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:13px;color:#486077;font-weight:normal;line-height:17px;white-space:nowrap;&quot;&gt;Đánh dấu đã phát bit stop đầu bằng mark_stop.&lt;/div&gt;" style="shape=rectangle;html=1;whiteSpace=wrap;overflow=visible;verticalAlign=middle;spacing=0;align=left;spacingLeft=0;spacingRight=0;rounded=0;absoluteArcSize=1;arcSize=0;fillColor=none;strokeColor=none;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="980" y="634" width="392" height="34" as="geometry"/>
+        </mxCell>
+        <mxCell id="state-heading" value="&lt;div style=&quot;font-family:Arial;font-size:16px;color:#174D75;font-weight:bold;line-height:21px;white-space:nowrap;&quot;&gt;Thanh ghi trạng thái&lt;/div&gt;" style="shape=rectangle;html=1;whiteSpace=wrap;overflow=visible;verticalAlign=middle;spacing=0;align=left;spacingLeft=0;spacingRight=0;rounded=0;absoluteArcSize=1;arcSize=0;fillColor=none;strokeColor=none;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="980" y="713" width="390" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="state-detail" value="&lt;div style=&quot;font-family:Arial;font-size:14px;color:#34495D;font-weight:normal;line-height:19px;white-space:nowrap;&quot;&gt;Chốt next_state ở cạnh lên pclk.&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:14px;color:#34495D;font-weight:normal;line-height:19px;white-space:nowrap;&quot;&gt;presetn = 0 đưa về IDLE bất đồng bộ.&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:14px;color:#34495D;font-weight:normal;line-height:19px;white-space:nowrap;&quot;&gt;soft_rst = 1 đưa về IDLE tại cạnh lên pclk.&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:13px;color:#486077;font-weight:normal;line-height:17px;white-space:nowrap;&quot;&gt;Trạng thái không hợp lệ → IDLE, next_tx = 1.&lt;/div&gt;" style="shape=rectangle;html=1;whiteSpace=wrap;overflow=visible;verticalAlign=middle;spacing=0;align=left;spacingLeft=0;spacingRight=0;rounded=0;absoluteArcSize=1;arcSize=0;fillColor=none;strokeColor=none;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="980" y="748" width="395" height="76" as="geometry"/>
+        </mxCell>
+        <mxCell id="ctrl-footer-label" value="&lt;div style=&quot;font-family:Arial;font-size:14px;color:#34495D;font-weight:normal;line-height:19px;white-space:nowrap;&quot;&gt;Trong uart_tx.v, cfg[5] nối vào tx_disable và cfg[3] nối vào parity_enable. Datapath chốt next_tx vào thanh ghi tx.&lt;/div&gt;" style="shape=rectangle;html=1;whiteSpace=wrap;overflow=visible;verticalAlign=middle;spacing=0;align=left;spacingLeft=0;spacingRight=0;rounded=0;absoluteArcSize=1;arcSize=0;fillColor=none;strokeColor=none;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="66" y="871" width="1308" height="36" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

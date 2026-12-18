@@ -1,0 +1,40 @@
+Reading pref.tcl
+
+# 2025.2
+
+# ** Note: (vsim-220) '/home/tuan-kiet/altera_lite/25.1std/questa_fse/linux_x86_64/../modelsim.ini' is used as the ini file.
+# vsim -c -quiet -lib /home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/tmp/work_unit tb_uart_rx -do "onfinish stop; run -all; quit -f" 
+# Start time: 20:08:44 on Dec 13,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Note: (vopt-220) '/home/tuan-kiet/altera_lite/25.1std/questa_fse/linux_x86_64/../modelsim.ini' is used as the ini file.
+# //  Questa Altera Starter FPGA Edition-64
+# //  Version 2025.2 linux_x86_64 May 31 2025
+# //
+# // Unpublished work. Copyright 2025 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# onfinish stop
+#  run -all
+# TEST: TC-RX-01 start detection and validation
+# TEST: TC-RX-02 all 24 formats, including zero extension
+# TEST: TC-RX-03 parity and stop-bit errors
+# TEST: TC-RX-04 baud mismatch +/-2 percent
+# TEST: TC-RX-05 back-to-back frames
+# TEST: TC-RX-06 reject a pulse shorter than 0.4 bit
+# TEST: TC-RX-07 receiver disabled
+# PASS: tb_uart_rx (45 frames)
+# ** Note: $finish    : /home/tuan-kiet/Downloads/hust-apb-uart-asic-main/sim/tb/tb_uart_rx.v(220)
+#    Time: 1380147 ns  Iteration: 0  Instance: /tb_uart_rx
+# Break at /home/tuan-kiet/Downloads/hust-apb-uart-asic-main/sim/tb/tb_uart_rx.v line 220
+# Stopped at /home/tuan-kiet/Downloads/hust-apb-uart-asic-main/sim/tb/tb_uart_rx.v line 220
+#  quit -f
+# End time: 20:08:44 on Dec 13,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0

@@ -1,0 +1,49 @@
+Warning 198: /home/tuan-kiet/Downloads/tks_final/G7 Result/GDS_3/runs/wokwi/final/nl/tt_um_hust_apb_uart.nl.v line 1112, module sky130_fd_sc_hd__fill_1 not found. Creating black box for FILLER_0_134.
+Warning 198: /home/tuan-kiet/Downloads/tks_final/G7 Result/GDS_3/runs/wokwi/final/nl/tt_um_hust_apb_uart.nl.v line 1121, module sky130_fd_sc_hd__fill_2 not found. Creating black box for FILLER_0_187.
+Warning 198: /home/tuan-kiet/Downloads/tks_final/G7 Result/GDS_3/runs/wokwi/final/nl/tt_um_hust_apb_uart.nl.v line 1896, module sky130_fd_sc_hd__tapvpwrvgnd_1 not found. Creating black box for TAP_TAPCELL_ROW_0_78.
+WS_ALL 19.631122172386778
+Startpoint: _1314_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _1388_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock clk (rise edge)
+   1.0972    1.0972   clock network delay (propagated)
+   0.0000    1.0972 ^ _1314_/CLK (sky130_fd_sc_hd__dfrtp_2)
+   1.0541    2.1513 v _1314_/Q (sky130_fd_sc_hd__dfrtp_2)
+   0.4593    2.6105 ^ _0622_/Y (sky130_fd_sc_hd__o21ai_2)
+   1.1327    3.7432 ^ fanout36/X (sky130_fd_sc_hd__clkdlybuf4s25_1)
+   0.9943    4.7375 v _0633_/X (sky130_fd_sc_hd__mux2_1)
+   1.7155    6.4530 v _0637_/X (sky130_fd_sc_hd__or4_2)
+   1.4743    7.9273 v _0638_/X (sky130_fd_sc_hd__or4_2)
+   0.5150    8.4423 v _0652_/X (sky130_fd_sc_hd__o21a_2)
+   0.6169    9.0592 v _0653_/X (sky130_fd_sc_hd__and3_2)
+   0.2292    9.2884 ^ _0655_/Y (sky130_fd_sc_hd__nand3_2)
+   0.9701   10.2585 ^ fanout21/X (sky130_fd_sc_hd__clkdlybuf4s25_1)
+   1.2002   11.4587 ^ fanout20/X (sky130_fd_sc_hd__clkdlybuf4s25_1)
+   0.3708   11.8295 v _0656_/Y (sky130_fd_sc_hd__inv_2)
+   1.3318   13.1613 v fanout12/X (sky130_fd_sc_hd__clkdlybuf4s25_1)
+   0.7921   13.9534 ^ _0825_/Y (sky130_fd_sc_hd__nor2_2)
+   1.0791   15.0325 ^ fanout10/X (sky130_fd_sc_hd__clkdlybuf4s25_1)
+   0.5641   15.5966 ^ _0836_/X (sky130_fd_sc_hd__and2_2)
+   0.8439   16.4405 ^ fanout8/X (sky130_fd_sc_hd__clkdlybuf4s25_1)
+   0.5641   17.0046 ^ _0840_/X (sky130_fd_sc_hd__and3_2)
+   0.0003   17.0048 ^ _1388_/D (sky130_fd_sc_hd__dfrtp_2)
+            17.0048   data arrival time
+
+  40.0000   40.0000   clock clk (rise edge)
+   0.9805   40.9805   clock network delay (propagated)
+  -0.2500   40.7305   clock uncertainty
+   0.0430   40.7735   clock reconvergence pessimism
+            40.7735 ^ _1388_/CLK (sky130_fd_sc_hd__dfrtp_2)
+  -0.1367   40.6368   library setup time
+            40.6368   data required time
+-------------------------------------------------------------
+            40.6368   data required time
+           -17.0048   data arrival time
+-------------------------------------------------------------
+            23.6319   slack (MET)
+
+

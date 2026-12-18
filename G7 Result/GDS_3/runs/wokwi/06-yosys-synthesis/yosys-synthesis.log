@@ -1,0 +1,2437 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.62 (git sha1 7326bb7d6641500ecb285c291a54a662cb1e76cf, clang++ 21.1.2 -fPIC -O3)
+
+1. Executing Liberty frontend: /home/runner/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+Imported 428 cell types from liberty file.
+[INFO] Using SDC file '/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/runs/wokwi/06-yosys-synthesis/synthesis.abc.sdc' for ABC…
+
+2. Executing Verilog-2005 frontend: /home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/tt_um_hust_apb_uart.v
+Parsing SystemVerilog input from `/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/tt_um_hust_apb_uart.v' to AST representation.
+Storing AST representation for module `$abstract\tt_um_hust_apb_uart'.
+Successfully finished Verilog frontend.
+
+3. Executing Verilog-2005 frontend: /home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/spi2apb.v
+Parsing SystemVerilog input from `/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/spi2apb.v' to AST representation.
+Storing AST representation for module `$abstract\spi2apb'.
+Successfully finished Verilog frontend.
+
+4. Executing Verilog-2005 frontend: /home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/apb_uart.v
+Parsing SystemVerilog input from `/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/apb_uart.v' to AST representation.
+Storing AST representation for module `$abstract\apb_uart'.
+Successfully finished Verilog frontend.
+
+5. Executing Verilog-2005 frontend: /home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/apb_slave.v
+Parsing SystemVerilog input from `/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/apb_slave.v' to AST representation.
+Storing AST representation for module `$abstract\apb_slave'.
+Successfully finished Verilog frontend.
+
+6. Executing Verilog-2005 frontend: /home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/apb_regs.v
+Parsing SystemVerilog input from `/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/apb_regs.v' to AST representation.
+Storing AST representation for module `$abstract\apb_regs'.
+Successfully finished Verilog frontend.
+
+7. Executing Verilog-2005 frontend: /home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/baud_gen.v
+Parsing SystemVerilog input from `/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/baud_gen.v' to AST representation.
+Storing AST representation for module `$abstract\baud_gen'.
+Successfully finished Verilog frontend.
+
+8. Executing Verilog-2005 frontend: /home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/uart_tx.v
+Parsing SystemVerilog input from `/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/uart_tx.v' to AST representation.
+Storing AST representation for module `$abstract\uart_tx'.
+Successfully finished Verilog frontend.
+
+9. Executing Verilog-2005 frontend: /home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/tx_controller.v
+Parsing SystemVerilog input from `/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/tx_controller.v' to AST representation.
+Storing AST representation for module `$abstract\tx_controller'.
+Successfully finished Verilog frontend.
+
+10. Executing Verilog-2005 frontend: /home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/tx_datapath.v
+Parsing SystemVerilog input from `/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/tx_datapath.v' to AST representation.
+Storing AST representation for module `$abstract\tx_datapath'.
+Successfully finished Verilog frontend.
+
+11. Executing Verilog-2005 frontend: /home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/uart_rx.v
+Parsing SystemVerilog input from `/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/uart_rx.v' to AST representation.
+Storing AST representation for module `$abstract\uart_rx'.
+Successfully finished Verilog frontend.
+
+12. Executing Verilog-2005 frontend: /home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/rx_controller.v
+Parsing SystemVerilog input from `/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/rx_controller.v' to AST representation.
+Storing AST representation for module `$abstract\rx_controller'.
+Successfully finished Verilog frontend.
+
+13. Executing Verilog-2005 frontend: /home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/rx_datapath.v
+Parsing SystemVerilog input from `/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/rx_datapath.v' to AST representation.
+Storing AST representation for module `$abstract\rx_datapath'.
+Successfully finished Verilog frontend.
+
+14. Executing HIERARCHY pass (managing design hierarchy).
+
+15. Executing AST frontend in derive mode using pre-parsed AST for module `\tt_um_hust_apb_uart'.
+Generating RTLIL representation for module `\tt_um_hust_apb_uart'.
+
+15.1. Analyzing design hierarchy..
+Top module:  \tt_um_hust_apb_uart
+
+15.2. Executing AST frontend in derive mode using pre-parsed AST for module `\apb_uart'.
+Generating RTLIL representation for module `\apb_uart'.
+
+15.3. Executing AST frontend in derive mode using pre-parsed AST for module `\spi2apb'.
+Generating RTLIL representation for module `\spi2apb'.
+
+15.4. Analyzing design hierarchy..
+Top module:  \tt_um_hust_apb_uart
+Used module:     \apb_uart
+Used module:     \spi2apb
+
+15.5. Executing AST frontend in derive mode using pre-parsed AST for module `\uart_rx'.
+Generating RTLIL representation for module `\uart_rx'.
+
+15.6. Executing AST frontend in derive mode using pre-parsed AST for module `\uart_tx'.
+Generating RTLIL representation for module `\uart_tx'.
+
+15.7. Executing AST frontend in derive mode using pre-parsed AST for module `\baud_gen'.
+Generating RTLIL representation for module `\baud_gen'.
+
+15.8. Executing AST frontend in derive mode using pre-parsed AST for module `\apb_regs'.
+Generating RTLIL representation for module `\apb_regs'.
+
+15.9. Executing AST frontend in derive mode using pre-parsed AST for module `\apb_slave'.
+Generating RTLIL representation for module `\apb_slave'.
+
+15.10. Analyzing design hierarchy..
+Top module:  \tt_um_hust_apb_uart
+Used module:     \apb_uart
+Used module:         \uart_rx
+Used module:         \uart_tx
+Used module:         \baud_gen
+Used module:         \apb_regs
+Used module:         \apb_slave
+Used module:     \spi2apb
+
+15.11. Executing AST frontend in derive mode using pre-parsed AST for module `\tx_datapath'.
+Generating RTLIL representation for module `\tx_datapath'.
+
+15.12. Executing AST frontend in derive mode using pre-parsed AST for module `\tx_controller'.
+Generating RTLIL representation for module `\tx_controller'.
+
+15.13. Executing AST frontend in derive mode using pre-parsed AST for module `\rx_datapath'.
+Generating RTLIL representation for module `\rx_datapath'.
+
+15.14. Executing AST frontend in derive mode using pre-parsed AST for module `\rx_controller'.
+Generating RTLIL representation for module `\rx_controller'.
+
+15.15. Analyzing design hierarchy..
+Top module:  \tt_um_hust_apb_uart
+Used module:     \apb_uart
+Used module:         \uart_rx
+Used module:             \rx_datapath
+Used module:             \rx_controller
+Used module:         \uart_tx
+Used module:             \tx_datapath
+Used module:             \tx_controller
+Used module:         \baud_gen
+Used module:         \apb_regs
+Used module:         \apb_slave
+Used module:     \spi2apb
+
+15.16. Analyzing design hierarchy..
+Top module:  \tt_um_hust_apb_uart
+Used module:     \apb_uart
+Used module:         \uart_rx
+Used module:             \rx_datapath
+Used module:             \rx_controller
+Used module:         \uart_tx
+Used module:             \tx_datapath
+Used module:             \tx_controller
+Used module:         \baud_gen
+Used module:         \apb_regs
+Used module:         \apb_slave
+Used module:     \spi2apb
+Removing unused module `$abstract\rx_datapath'.
+Removing unused module `$abstract\rx_controller'.
+Removing unused module `$abstract\uart_rx'.
+Removing unused module `$abstract\tx_datapath'.
+Removing unused module `$abstract\tx_controller'.
+Removing unused module `$abstract\uart_tx'.
+Removing unused module `$abstract\baud_gen'.
+Removing unused module `$abstract\apb_regs'.
+Removing unused module `$abstract\apb_slave'.
+Removing unused module `$abstract\apb_uart'.
+Removing unused module `$abstract\spi2apb'.
+Removing unused module `$abstract\tt_um_hust_apb_uart'.
+Removed 12 unused modules.
+Renaming module tt_um_hust_apb_uart to tt_um_hust_apb_uart.
+
+16. Executing ATTRMAP pass (move or copy attributes).
+
+17. Executing TRIBUF pass.
+
+18. Executing HIERARCHY pass (managing design hierarchy).
+
+18.1. Analyzing design hierarchy..
+Top module:  \tt_um_hust_apb_uart
+Used module:     \apb_uart
+Used module:         \uart_rx
+Used module:             \rx_datapath
+Used module:             \rx_controller
+Used module:         \uart_tx
+Used module:             \tx_datapath
+Used module:             \tx_controller
+Used module:         \baud_gen
+Used module:         \apb_regs
+Used module:         \apb_slave
+Used module:     \spi2apb
+
+18.2. Analyzing design hierarchy..
+Top module:  \tt_um_hust_apb_uart
+Used module:     \apb_uart
+Used module:         \uart_rx
+Used module:             \rx_datapath
+Used module:             \rx_controller
+Used module:         \uart_tx
+Used module:             \tx_datapath
+Used module:             \tx_controller
+Used module:         \baud_gen
+Used module:         \apb_regs
+Used module:         \apb_slave
+Used module:     \spi2apb
+Removed 0 unused modules.
+
+19. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+20. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 6 switch rules as full_case in process $proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/rx_datapath.v:57$210 in module rx_datapath.
+Marked 1 switch rules as full_case in process $proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/rx_datapath.v:49$207 in module rx_datapath.
+Marked 7 switch rules as full_case in process $proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/tx_controller.v:101$192 in module tx_controller.
+Marked 9 switch rules as full_case in process $proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/tx_controller.v:55$175 in module tx_controller.
+Marked 2 switch rules as full_case in process $proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/tx_controller.v:40$173 in module tx_controller.
+Marked 4 switch rules as full_case in process $proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/tx_datapath.v:44$165 in module tx_datapath.
+Marked 1 switch rules as full_case in process $proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/apb_slave.v:39$105 in module apb_slave.
+Marked 2 switch rules as full_case in process $proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/apb_regs.v:142$96 in module apb_regs.
+Marked 3 switch rules as full_case in process $proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/apb_regs.v:107$92 in module apb_regs.
+Marked 2 switch rules as full_case in process $proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/apb_regs.v:76$90 in module apb_regs.
+Marked 1 switch rules as full_case in process $proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/apb_regs.v:62$89 in module apb_regs.
+Marked 3 switch rules as full_case in process $proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/baud_gen.v:21$66 in module baud_gen.
+Marked 5 switch rules as full_case in process $proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/spi2apb.v:144$48 in module spi2apb.
+Marked 2 switch rules as full_case in process $proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/spi2apb.v:109$42 in module spi2apb.
+Marked 2 switch rules as full_case in process $proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/spi2apb.v:79$30 in module spi2apb.
+Marked 1 switch rules as full_case in process $proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/spi2apb.v:47$1 in module spi2apb.
+Marked 7 switch rules as full_case in process $proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/rx_controller.v:45$236 in module rx_controller.
+Marked 2 switch rules as full_case in process $proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/rx_controller.v:35$234 in module rx_controller.
+Removed a total of 0 dead cases.
+
+21. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 14 redundant assignments.
+Promoted 8 assignments to connections.
+
+22. Executing PROC_INIT pass (extract init attributes).
+
+23. Executing PROC_ARST pass (detect async resets in processes).
+Found async reset \presetn in `\rx_datapath.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/rx_datapath.v:57$210'.
+Found async reset \presetn in `\rx_datapath.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/rx_datapath.v:49$207'.
+Found async reset \presetn in `\tx_controller.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/tx_controller.v:40$173'.
+Found async reset \presetn in `\tx_datapath.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/tx_datapath.v:44$165'.
+Found async reset \presetn in `\apb_regs.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/apb_regs.v:142$96'.
+Found async reset \presetn in `\apb_regs.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/apb_regs.v:107$92'.
+Found async reset \presetn in `\apb_regs.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/apb_regs.v:76$90'.
+Found async reset \presetn in `\baud_gen.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/baud_gen.v:21$66'.
+Found async reset \presetn in `\spi2apb.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/spi2apb.v:144$48'.
+Found async reset \presetn in `\spi2apb.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/spi2apb.v:109$42'.
+Found async reset \presetn in `\spi2apb.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/spi2apb.v:79$30'.
+Found async reset \presetn in `\spi2apb.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/spi2apb.v:47$1'.
+Found async reset \presetn in `\rx_controller.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/rx_controller.v:35$234'.
+
+24. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~70 debug messages>
+
+25. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\rx_datapath.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/rx_datapath.v:57$210'.
+     1/14: $4$lookahead\rx_data$209[7:0]$221
+     2/14: $3$bitselwrite$pos$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/rx_datapath.v:97$196[2:0]$220
+     3/14: $3$lookahead\rx_data$209[7:0]$219
+     4/14: $0\rx_valid[0:0]
+     5/14: $2$lookahead\rx_data$209[7:0]$217
+     6/14: $2$bitselwrite$pos$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/rx_datapath.v:97$196[2:0]$216
+     7/14: $1$lookahead\rx_data$209[7:0]$215
+     8/14: $1$bitselwrite$pos$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/rx_datapath.v:97$196[2:0]$214
+     9/14: $0\rx_previous_tick[0:0]
+    10/14: $0\first_stop_done[0:0]
+    11/14: $0\bit_idx[2:0]
+    12/14: $0\tick_cnt[3:0]
+    13/14: $0\rx_frame_err[0:0]
+    14/14: $0\rx_parity_err[0:0]
+Creating decoders for process `\rx_datapath.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/rx_datapath.v:49$207'.
+     1/1: $0\rx_sync[1:0]
+Creating decoders for process `\tx_controller.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/tx_controller.v:101$192'.
+     1/7: $7\next_tx[0:0]
+     2/7: $6\next_tx[0:0]
+     3/7: $5\next_tx[0:0]
+     4/7: $4\next_tx[0:0]
+     5/7: $3\next_tx[0:0]
+     6/7: $2\next_tx[0:0]
+     7/7: $1\next_tx[0:0]
+Creating decoders for process `\tx_controller.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/tx_controller.v:55$175'.
+     1/9: $9\next_state[2:0]
+     2/9: $8\next_state[2:0]
+     3/9: $7\next_state[2:0]
+     4/9: $6\next_state[2:0]
+     5/9: $5\next_state[2:0]
+     6/9: $4\next_state[2:0]
+     7/9: $3\next_state[2:0]
+     8/9: $2\next_state[2:0]
+     9/9: $1\next_state[2:0]
+Creating decoders for process `\tx_controller.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/tx_controller.v:40$173'.
+     1/2: $0\state[2:0]
+     2/2: $0\cts_sync[1:0]
+Creating decoders for process `\tx_datapath.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/tx_datapath.v:44$165'.
+     1/6: $0\tx[0:0]
+     2/6: $0\first_stop_done[0:0]
+     3/6: $0\data_latched[7:0]
+     4/6: $0\bit_idx[2:0]
+     5/6: $0\tick_cnt[3:0]
+     6/6: $0\parity_bit[0:0]
+Creating decoders for process `\apb_slave.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/apb_slave.v:39$105'.
+     1/1: $1\reg_sel[2:0]
+Creating decoders for process `\apb_regs.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/apb_regs.v:142$96'.
+     1/2: $0\irq[0:0]
+     2/2: $0\rts_reset_hold[0:0]
+Creating decoders for process `\apb_regs.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/apb_regs.v:107$92'.
+     1/5: $0\overrun[0:0]
+     2/5: $0\frame_err[0:0]
+     3/5: $0\rxdata_reg[7:0]
+     4/5: $0\parity_err[0:0]
+     5/5: $0\rx_done[0:0]
+Creating decoders for process `\apb_regs.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/apb_regs.v:76$90'.
+     1/6: $0\div_int[11:0] [11:8]
+     2/6: $0\div_int[11:0] [7:0]
+     3/6: $0\div_frac[3:0]
+     4/6: $0\ier[2:0]
+     5/6: $0\cfg[6:0]
+     6/6: $0\tx_data[7:0]
+Creating decoders for process `\apb_regs.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/apb_regs.v:62$89'.
+     1/1: $1\reg_rdata[31:0]
+Creating decoders for process `\baud_gen.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/baud_gen.v:21$66'.
+     1/3: $0\tick[0:0]
+     2/3: $0\cnt[11:0]
+     3/3: $0\acc[3:0]
+Creating decoders for process `\spi2apb.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/spi2apb.v:144$48'.
+     1/1: $0\miso_bit[0:0]
+Creating decoders for process `\spi2apb.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/spi2apb.v:109$42'.
+     1/6: $0\apb_error[0:0]
+     2/6: $0\read_data[31:0]
+     3/6: $0\apb_state[1:0]
+     4/6: $0\pwdata[31:0]
+     5/6: $0\paddr[11:0]
+     6/6: $0\pwrite[0:0]
+Creating decoders for process `\spi2apb.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/spi2apb.v:79$30'.
+     1/6: $0\frame_addr[3:0]
+     2/6: $0\cmd_err[0:0]
+     3/6: $0\frame_write[0:0]
+     4/6: $0\write_prefix[30:0]
+     5/6: $0\cmd_prefix[6:0]
+     6/6: $0\bit_count[5:0]
+Creating decoders for process `\spi2apb.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/spi2apb.v:47$1'.
+     1/4: $0\sclk_prev[0:0]
+     2/4: $0\mosi_sync[1:0]
+     3/4: $0\sclk_sync[1:0]
+     4/4: $0\cs_n_sync[1:0]
+Creating decoders for process `\rx_controller.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/rx_controller.v:45$236'.
+     1/7: $7\next_state[2:0]
+     2/7: $6\next_state[2:0]
+     3/7: $5\next_state[2:0]
+     4/7: $4\next_state[2:0]
+     5/7: $3\next_state[2:0]
+     6/7: $2\next_state[2:0]
+     7/7: $1\next_state[2:0]
+Creating decoders for process `\rx_controller.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/rx_controller.v:35$234'.
+     1/1: $0\state[2:0]
+
+26. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `\tx_controller.\next_tx' from process `\tx_controller.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/tx_controller.v:101$192'.
+No latch inferred for signal `\tx_controller.\next_state' from process `\tx_controller.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/tx_controller.v:55$175'.
+No latch inferred for signal `\apb_slave.\reg_sel' from process `\apb_slave.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/apb_slave.v:39$105'.
+No latch inferred for signal `\apb_regs.\reg_rdata' from process `\apb_regs.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/apb_regs.v:62$89'.
+No latch inferred for signal `\rx_controller.\next_state' from process `\rx_controller.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/rx_controller.v:45$236'.
+
+27. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\rx_datapath.\rx_data' using process `\rx_datapath.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/rx_datapath.v:57$210'.
+  created $adff cell `$procdff$866' with positive edge clock and positive level reset.
+Creating register for signal `\rx_datapath.\rx_valid' using process `\rx_datapath.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/rx_datapath.v:57$210'.
+  created $adff cell `$procdff$871' with positive edge clock and positive level reset.
+Creating register for signal `\rx_datapath.\rx_parity_err' using process `\rx_datapath.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/rx_datapath.v:57$210'.
+  created $adff cell `$procdff$876' with positive edge clock and positive level reset.
+Creating register for signal `\rx_datapath.\rx_frame_err' using process `\rx_datapath.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/rx_datapath.v:57$210'.
+  created $adff cell `$procdff$881' with positive edge clock and positive level reset.
+Creating register for signal `\rx_datapath.\tick_cnt' using process `\rx_datapath.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/rx_datapath.v:57$210'.
+  created $adff cell `$procdff$886' with positive edge clock and positive level reset.
+Creating register for signal `\rx_datapath.\bit_idx' using process `\rx_datapath.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/rx_datapath.v:57$210'.
+  created $adff cell `$procdff$891' with positive edge clock and positive level reset.
+Creating register for signal `\rx_datapath.\first_stop_done' using process `\rx_datapath.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/rx_datapath.v:57$210'.
+  created $adff cell `$procdff$896' with positive edge clock and positive level reset.
+Creating register for signal `\rx_datapath.\rx_previous_tick' using process `\rx_datapath.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/rx_datapath.v:57$210'.
+  created $adff cell `$procdff$901' with positive edge clock and positive level reset.
+Creating register for signal `\rx_datapath.$bitselwrite$pos$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/rx_datapath.v:97$196' using process `\rx_datapath.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/rx_datapath.v:57$210'.
+  created $adff cell `$procdff$906' with positive edge clock and positive level reset.
+Creating register for signal `\rx_datapath.$lookahead\rx_data$209' using process `\rx_datapath.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/rx_datapath.v:57$210'.
+  created $adff cell `$procdff$911' with positive edge clock and positive level reset.
+Creating register for signal `\rx_datapath.\rx_sync' using process `\rx_datapath.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/rx_datapath.v:49$207'.
+  created $adff cell `$procdff$916' with positive edge clock and positive level reset.
+Creating register for signal `\tx_controller.\state' using process `\tx_controller.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/tx_controller.v:40$173'.
+  created $adff cell `$procdff$921' with positive edge clock and positive level reset.
+Creating register for signal `\tx_controller.\cts_sync' using process `\tx_controller.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/tx_controller.v:40$173'.
+  created $adff cell `$procdff$926' with positive edge clock and positive level reset.
+Creating register for signal `\tx_datapath.\tx' using process `\tx_datapath.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/tx_datapath.v:44$165'.
+  created $adff cell `$procdff$931' with positive edge clock and positive level reset.
+Creating register for signal `\tx_datapath.\parity_bit' using process `\tx_datapath.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/tx_datapath.v:44$165'.
+  created $adff cell `$procdff$936' with positive edge clock and positive level reset.
+Creating register for signal `\tx_datapath.\tick_cnt' using process `\tx_datapath.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/tx_datapath.v:44$165'.
+  created $adff cell `$procdff$941' with positive edge clock and positive level reset.
+Creating register for signal `\tx_datapath.\bit_idx' using process `\tx_datapath.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/tx_datapath.v:44$165'.
+  created $adff cell `$procdff$946' with positive edge clock and positive level reset.
+Creating register for signal `\tx_datapath.\data_latched' using process `\tx_datapath.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/tx_datapath.v:44$165'.
+  created $adff cell `$procdff$951' with positive edge clock and positive level reset.
+Creating register for signal `\tx_datapath.\first_stop_done' using process `\tx_datapath.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/tx_datapath.v:44$165'.
+  created $adff cell `$procdff$956' with positive edge clock and positive level reset.
+Creating register for signal `\apb_regs.\irq' using process `\apb_regs.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/apb_regs.v:142$96'.
+  created $adff cell `$procdff$961' with positive edge clock and positive level reset.
+Creating register for signal `\apb_regs.\rts_reset_hold' using process `\apb_regs.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/apb_regs.v:142$96'.
+  created $adff cell `$procdff$966' with positive edge clock and positive level reset.
+Creating register for signal `\apb_regs.\rx_done' using process `\apb_regs.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/apb_regs.v:107$92'.
+  created $adff cell `$procdff$971' with positive edge clock and positive level reset.
+Creating register for signal `\apb_regs.\parity_err' using process `\apb_regs.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/apb_regs.v:107$92'.
+  created $adff cell `$procdff$976' with positive edge clock and positive level reset.
+Creating register for signal `\apb_regs.\rxdata_reg' using process `\apb_regs.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/apb_regs.v:107$92'.
+  created $adff cell `$procdff$981' with positive edge clock and positive level reset.
+Creating register for signal `\apb_regs.\frame_err' using process `\apb_regs.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/apb_regs.v:107$92'.
+  created $adff cell `$procdff$986' with positive edge clock and positive level reset.
+Creating register for signal `\apb_regs.\overrun' using process `\apb_regs.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/apb_regs.v:107$92'.
+  created $adff cell `$procdff$991' with positive edge clock and positive level reset.
+Creating register for signal `\apb_regs.\tx_data' using process `\apb_regs.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/apb_regs.v:76$90'.
+  created $adff cell `$procdff$996' with positive edge clock and positive level reset.
+Creating register for signal `\apb_regs.\cfg' using process `\apb_regs.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/apb_regs.v:76$90'.
+  created $adff cell `$procdff$1001' with positive edge clock and positive level reset.
+Creating register for signal `\apb_regs.\div_int' using process `\apb_regs.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/apb_regs.v:76$90'.
+  created $adff cell `$procdff$1006' with positive edge clock and positive level reset.
+Creating register for signal `\apb_regs.\div_frac' using process `\apb_regs.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/apb_regs.v:76$90'.
+  created $adff cell `$procdff$1011' with positive edge clock and positive level reset.
+Creating register for signal `\apb_regs.\ier' using process `\apb_regs.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/apb_regs.v:76$90'.
+  created $adff cell `$procdff$1016' with positive edge clock and positive level reset.
+Creating register for signal `\baud_gen.\tick' using process `\baud_gen.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/baud_gen.v:21$66'.
+  created $adff cell `$procdff$1021' with positive edge clock and positive level reset.
+Creating register for signal `\baud_gen.\cnt' using process `\baud_gen.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/baud_gen.v:21$66'.
+  created $adff cell `$procdff$1026' with positive edge clock and positive level reset.
+Creating register for signal `\baud_gen.\acc' using process `\baud_gen.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/baud_gen.v:21$66'.
+  created $adff cell `$procdff$1031' with positive edge clock and positive level reset.
+Creating register for signal `\spi2apb.\miso_bit' using process `\spi2apb.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/spi2apb.v:144$48'.
+  created $adff cell `$procdff$1036' with positive edge clock and positive level reset.
+Creating register for signal `\spi2apb.\pwrite' using process `\spi2apb.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/spi2apb.v:109$42'.
+  created $adff cell `$procdff$1041' with positive edge clock and positive level reset.
+Creating register for signal `\spi2apb.\paddr' using process `\spi2apb.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/spi2apb.v:109$42'.
+  created $adff cell `$procdff$1046' with positive edge clock and positive level reset.
+Creating register for signal `\spi2apb.\pwdata' using process `\spi2apb.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/spi2apb.v:109$42'.
+  created $adff cell `$procdff$1051' with positive edge clock and positive level reset.
+Creating register for signal `\spi2apb.\apb_state' using process `\spi2apb.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/spi2apb.v:109$42'.
+  created $adff cell `$procdff$1056' with positive edge clock and positive level reset.
+Creating register for signal `\spi2apb.\read_data' using process `\spi2apb.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/spi2apb.v:109$42'.
+  created $adff cell `$procdff$1061' with positive edge clock and positive level reset.
+Creating register for signal `\spi2apb.\apb_error' using process `\spi2apb.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/spi2apb.v:109$42'.
+  created $adff cell `$procdff$1066' with positive edge clock and positive level reset.
+Creating register for signal `\spi2apb.\bit_count' using process `\spi2apb.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/spi2apb.v:79$30'.
+  created $adff cell `$procdff$1071' with positive edge clock and positive level reset.
+Creating register for signal `\spi2apb.\cmd_prefix' using process `\spi2apb.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/spi2apb.v:79$30'.
+  created $adff cell `$procdff$1076' with positive edge clock and positive level reset.
+Creating register for signal `\spi2apb.\write_prefix' using process `\spi2apb.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/spi2apb.v:79$30'.
+  created $adff cell `$procdff$1081' with positive edge clock and positive level reset.
+Creating register for signal `\spi2apb.\frame_write' using process `\spi2apb.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/spi2apb.v:79$30'.
+  created $adff cell `$procdff$1086' with positive edge clock and positive level reset.
+Creating register for signal `\spi2apb.\cmd_err' using process `\spi2apb.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/spi2apb.v:79$30'.
+  created $adff cell `$procdff$1091' with positive edge clock and positive level reset.
+Creating register for signal `\spi2apb.\frame_addr' using process `\spi2apb.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/spi2apb.v:79$30'.
+  created $adff cell `$procdff$1096' with positive edge clock and positive level reset.
+Creating register for signal `\spi2apb.\cs_n_sync' using process `\spi2apb.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/spi2apb.v:47$1'.
+  created $adff cell `$procdff$1101' with positive edge clock and positive level reset.
+Creating register for signal `\spi2apb.\sclk_sync' using process `\spi2apb.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/spi2apb.v:47$1'.
+  created $adff cell `$procdff$1106' with positive edge clock and positive level reset.
+Creating register for signal `\spi2apb.\mosi_sync' using process `\spi2apb.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/spi2apb.v:47$1'.
+  created $adff cell `$procdff$1111' with positive edge clock and positive level reset.
+Creating register for signal `\spi2apb.\sclk_prev' using process `\spi2apb.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/spi2apb.v:47$1'.
+  created $adff cell `$procdff$1116' with positive edge clock and positive level reset.
+Creating register for signal `\rx_controller.\state' using process `\rx_controller.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/rx_controller.v:35$234'.
+  created $adff cell `$procdff$1121' with positive edge clock and positive level reset.
+
+28. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+29. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 8 empty switches in `\rx_datapath.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/rx_datapath.v:57$210'.
+Removing empty process `rx_datapath.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/rx_datapath.v:57$210'.
+Removing empty process `rx_datapath.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/rx_datapath.v:49$207'.
+Found and cleaned up 7 empty switches in `\tx_controller.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/tx_controller.v:101$192'.
+Removing empty process `tx_controller.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/tx_controller.v:101$192'.
+Found and cleaned up 9 empty switches in `\tx_controller.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/tx_controller.v:55$175'.
+Removing empty process `tx_controller.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/tx_controller.v:55$175'.
+Found and cleaned up 1 empty switch in `\tx_controller.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/tx_controller.v:40$173'.
+Removing empty process `tx_controller.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/tx_controller.v:40$173'.
+Found and cleaned up 6 empty switches in `\tx_datapath.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/tx_datapath.v:44$165'.
+Removing empty process `tx_datapath.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/tx_datapath.v:44$165'.
+Found and cleaned up 1 empty switch in `\apb_slave.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/apb_slave.v:39$105'.
+Removing empty process `apb_slave.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/apb_slave.v:39$105'.
+Found and cleaned up 1 empty switch in `\apb_regs.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/apb_regs.v:142$96'.
+Removing empty process `apb_regs.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/apb_regs.v:142$96'.
+Found and cleaned up 4 empty switches in `\apb_regs.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/apb_regs.v:107$92'.
+Removing empty process `apb_regs.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/apb_regs.v:107$92'.
+Found and cleaned up 8 empty switches in `\apb_regs.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/apb_regs.v:76$90'.
+Removing empty process `apb_regs.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/apb_regs.v:76$90'.
+Found and cleaned up 1 empty switch in `\apb_regs.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/apb_regs.v:62$89'.
+Removing empty process `apb_regs.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/apb_regs.v:62$89'.
+Found and cleaned up 2 empty switches in `\baud_gen.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/baud_gen.v:21$66'.
+Removing empty process `baud_gen.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/baud_gen.v:21$66'.
+Found and cleaned up 5 empty switches in `\spi2apb.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/spi2apb.v:144$48'.
+Removing empty process `spi2apb.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/spi2apb.v:144$48'.
+Found and cleaned up 4 empty switches in `\spi2apb.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/spi2apb.v:109$42'.
+Removing empty process `spi2apb.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/spi2apb.v:109$42'.
+Found and cleaned up 5 empty switches in `\spi2apb.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/spi2apb.v:79$30'.
+Removing empty process `spi2apb.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/spi2apb.v:79$30'.
+Removing empty process `spi2apb.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/spi2apb.v:47$1'.
+Found and cleaned up 7 empty switches in `\rx_controller.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/rx_controller.v:45$236'.
+Removing empty process `rx_controller.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/rx_controller.v:45$236'.
+Found and cleaned up 1 empty switch in `\rx_controller.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/rx_controller.v:35$234'.
+Removing empty process `rx_controller.$proc$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/rx_controller.v:35$234'.
+Cleaned up 70 empty switches.
+
+30. Executing CHECK pass (checking for obvious problems).
+Checking module tt_um_hust_apb_uart...
+Checking module rx_datapath...
+Checking module tx_controller...
+Checking module tx_datapath...
+Checking module apb_slave...
+Checking module apb_regs...
+Checking module baud_gen...
+Checking module uart_tx...
+Checking module uart_rx...
+Checking module spi2apb...
+Checking module apb_uart...
+Checking module rx_controller...
+Found and reported 0 problems.
+
+31. Executing OPT_EXPR pass (perform const folding).
+Optimizing module tt_um_hust_apb_uart.
+Optimizing module rx_datapath.
+<suppressed ~22 debug messages>
+Optimizing module tx_controller.
+<suppressed ~11 debug messages>
+Optimizing module tx_datapath.
+<suppressed ~12 debug messages>
+Optimizing module apb_slave.
+<suppressed ~4 debug messages>
+Optimizing module apb_regs.
+<suppressed ~26 debug messages>
+Optimizing module baud_gen.
+<suppressed ~6 debug messages>
+Optimizing module uart_tx.
+Optimizing module uart_rx.
+Optimizing module spi2apb.
+<suppressed ~44 debug messages>
+Optimizing module apb_uart.
+Optimizing module rx_controller.
+<suppressed ~5 debug messages>
+
+32. Executing FLATTEN pass (flatten design).
+Deleting now unused module rx_datapath.
+Deleting now unused module tx_controller.
+Deleting now unused module tx_datapath.
+Deleting now unused module apb_slave.
+Deleting now unused module apb_regs.
+Deleting now unused module baud_gen.
+Deleting now unused module uart_tx.
+Deleting now unused module uart_rx.
+Deleting now unused module spi2apb.
+Deleting now unused module apb_uart.
+Deleting now unused module rx_controller.
+<suppressed ~11 debug messages>
+
+33. Executing OPT_EXPR pass (perform const folding).
+Optimizing module tt_um_hust_apb_uart.
+<suppressed ~4 debug messages>
+
+34. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \tt_um_hust_apb_uart..
+Removed 74 unused cells and 433 unused wires.
+<suppressed ~76 debug messages>
+
+35. Executing OPT_EXPR pass (perform const folding).
+Optimizing module tt_um_hust_apb_uart.
+
+36. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\tt_um_hust_apb_uart'.
+Computing hashes of 523 cells of `\tt_um_hust_apb_uart'.
+Finding duplicate cells in `\tt_um_hust_apb_uart'.
+Computing hashes of 447 cells of `\tt_um_hust_apb_uart'.
+Finding duplicate cells in `\tt_um_hust_apb_uart'.
+Computing hashes of 445 cells of `\tt_um_hust_apb_uart'.
+Finding duplicate cells in `\tt_um_hust_apb_uart'.
+<suppressed ~234 debug messages>
+Removed a total of 78 cells.
+
+37. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \tt_um_hust_apb_uart..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+    dead port 2/2 on $mux $flatten\u_apb_uart.\u_uart_rx.\u_controller.$procmux$804.
+    dead port 2/2 on $mux $flatten\u_apb_uart.\u_uart_rx.\u_controller.$procmux$811.
+    dead port 2/2 on $mux $flatten\u_apb_uart.\u_uart_rx.\u_controller.$procmux$819.
+    dead port 1/2 on $mux $flatten\u_apb_uart.\u_uart_rx.\u_controller.$procmux$829.
+    dead port 2/2 on $mux $flatten\u_apb_uart.\u_uart_rx.\u_controller.$procmux$831.
+    dead port 2/2 on $mux $flatten\u_apb_uart.\u_uart_rx.\u_controller.$procmux$840.
+    dead port 2/2 on $mux $flatten\u_apb_uart.\u_uart_rx.\u_controller.$procmux$850.
+    dead port 1/2 on $mux $flatten\u_apb_uart.\u_uart_rx.\u_datapath.$procmux$265.
+    dead port 2/2 on $mux $flatten\u_apb_uart.\u_uart_tx.\u_controller.$procmux$363.
+    dead port 2/2 on $mux $flatten\u_apb_uart.\u_uart_tx.\u_controller.$procmux$373.
+    dead port 2/2 on $mux $flatten\u_apb_uart.\u_uart_tx.\u_controller.$procmux$375.
+    dead port 2/2 on $mux $flatten\u_apb_uart.\u_uart_tx.\u_controller.$procmux$377.
+    dead port 2/2 on $mux $flatten\u_apb_uart.\u_uart_tx.\u_controller.$procmux$386.
+    dead port 2/2 on $mux $flatten\u_apb_uart.\u_uart_tx.\u_controller.$procmux$388.
+    dead port 2/2 on $mux $flatten\u_apb_uart.\u_uart_tx.\u_controller.$procmux$396.
+    dead port 2/2 on $mux $flatten\u_apb_uart.\u_uart_tx.\u_controller.$procmux$405.
+    dead port 2/2 on $mux $flatten\u_apb_uart.\u_uart_tx.\u_controller.$procmux$415.
+    dead port 2/2 on $mux $flatten\u_apb_uart.\u_uart_tx.\u_controller.$procmux$428.
+    dead port 2/2 on $mux $flatten\u_apb_uart.\u_uart_tx.\u_controller.$procmux$435.
+    dead port 2/2 on $mux $flatten\u_apb_uart.\u_uart_tx.\u_controller.$procmux$445.
+    dead port 2/2 on $mux $flatten\u_apb_uart.\u_uart_tx.\u_controller.$procmux$447.
+    dead port 2/2 on $mux $flatten\u_apb_uart.\u_uart_tx.\u_controller.$procmux$449.
+    dead port 2/2 on $mux $flatten\u_apb_uart.\u_uart_tx.\u_controller.$procmux$458.
+    dead port 2/2 on $mux $flatten\u_apb_uart.\u_uart_tx.\u_controller.$procmux$460.
+    dead port 2/2 on $mux $flatten\u_apb_uart.\u_uart_tx.\u_controller.$procmux$468.
+    dead port 2/2 on $mux $flatten\u_apb_uart.\u_uart_tx.\u_controller.$procmux$477.
+    dead port 2/2 on $mux $flatten\u_apb_uart.\u_uart_tx.\u_controller.$procmux$487.
+    dead port 2/2 on $mux $flatten\u_apb_uart.\u_uart_tx.\u_controller.$procmux$498.
+Removed 28 multiplexer ports.
+<suppressed ~265 debug messages>
+
+38. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \tt_um_hust_apb_uart.
+    New ctrl vector for $pmux cell $flatten\u_spi2apb.$procmux$733: { $flatten\u_spi2apb.$procmux$719_CMP $flatten\u_spi2apb.$procmux$735_CMP }
+  Optimizing cells in module \tt_um_hust_apb_uart.
+Performed a total of 1 changes.
+
+39. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\tt_um_hust_apb_uart'.
+Computing hashes of 417 cells of `\tt_um_hust_apb_uart'.
+Finding duplicate cells in `\tt_um_hust_apb_uart'.
+Computing hashes of 415 cells of `\tt_um_hust_apb_uart'.
+Finding duplicate cells in `\tt_um_hust_apb_uart'.
+<suppressed ~6 debug messages>
+Removed a total of 2 cells.
+
+40. Executing OPT_DFF pass (perform DFF optimizations).
+
+41. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \tt_um_hust_apb_uart..
+Removed 0 unused cells and 108 unused wires.
+<suppressed ~1 debug messages>
+
+42. Executing OPT_EXPR pass (perform const folding).
+Optimizing module tt_um_hust_apb_uart.
+
+43. Rerunning OPT passes. (Maybe there is more to do…)
+
+44. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \tt_um_hust_apb_uart..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~235 debug messages>
+
+45. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \tt_um_hust_apb_uart.
+Performed a total of 0 changes.
+
+46. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\tt_um_hust_apb_uart'.
+Computing hashes of 415 cells of `\tt_um_hust_apb_uart'.
+Finding duplicate cells in `\tt_um_hust_apb_uart'.
+Removed a total of 0 cells.
+
+47. Executing OPT_DFF pass (perform DFF optimizations).
+
+48. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \tt_um_hust_apb_uart..
+
+49. Executing OPT_EXPR pass (perform const folding).
+Optimizing module tt_um_hust_apb_uart.
+
+50. Executing FSM pass (extract and optimize FSM).
+
+50.1. Executing FSM_DETECT pass (finding FSMs in design).
+Found FSM state register tt_um_hust_apb_uart.u_apb_uart.u_uart_rx.u_controller.state.
+Found FSM state register tt_um_hust_apb_uart.u_apb_uart.u_uart_tx.u_controller.state.
+Not marking tt_um_hust_apb_uart.u_spi2apb.apb_state as FSM state register:
+    Users of register don't seem to benefit from recoding.
+
+50.2. Executing FSM_EXTRACT pass (extracting FSM from design).
+Extracting FSM `\u_apb_uart.u_uart_rx.u_controller.state' from module `\tt_um_hust_apb_uart'.
+  found $adff cell for state register: $flatten\u_apb_uart.\u_uart_rx.\u_controller.$procdff$1121
+  root of input selection tree: $flatten\u_apb_uart.\u_uart_rx.\u_controller.$0\state[2:0]
+  found reset state: 3'000 (from async reset)
+  found ctrl input: \u_apb_uart.u_apb_regs.soft_rst
+  found ctrl input: $flatten\u_apb_uart.\u_uart_rx.\u_controller.$eq$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/rx_controller.v:85$254_Y
+  found ctrl input: $flatten\u_apb_uart.\u_uart_rx.\u_controller.$eq$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/rx_controller.v:84$252_Y
+  found ctrl input: $flatten\u_apb_uart.\u_uart_rx.\u_controller.$eq$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/rx_controller.v:83$250_Y
+  found ctrl input: $flatten\u_apb_uart.\u_uart_rx.\u_controller.$eq$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/rx_controller.v:81$244_Y
+  found ctrl input: $flatten\u_apb_uart.\u_uart_rx.\u_controller.$eq$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/rx_controller.v:81$243_Y
+  found ctrl input: $flatten\u_apb_uart.\u_uart_rx.\u_controller.$logic_and$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/rx_controller.v:72$242_Y
+  found ctrl input: \u_apb_uart.u_uart_rx.sample_parity
+  found state code: 3'100
+  found ctrl input: $flatten\u_apb_uart.\u_uart_rx.\u_controller.$logic_and$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/rx_controller.v:62$240_Y
+  found ctrl input: \u_apb_uart.u_apb_regs.cfg [3]
+  found state code: 3'011
+  found ctrl input: \u_apb_uart.u_apb_regs.cfg [6]
+  found ctrl input: \u_apb_uart.u_uart_rx.u_controller.start_sample
+  found ctrl input: \u_apb_uart.u_uart_rx.u_datapath.rx_sync [1]
+  found state code: 3'010
+  found ctrl input: $flatten\u_apb_uart.\u_uart_rx.\u_controller.$logic_and$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/rx_controller.v:50$238_Y
+  found state code: 3'001
+  found ctrl output: $flatten\u_apb_uart.\u_uart_rx.\u_controller.$eq$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/rx_controller.v:85$254_Y
+  found ctrl output: $flatten\u_apb_uart.\u_uart_rx.\u_controller.$eq$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/rx_controller.v:84$252_Y
+  found ctrl output: $flatten\u_apb_uart.\u_uart_rx.\u_controller.$eq$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/rx_controller.v:83$250_Y
+  found ctrl output: $flatten\u_apb_uart.\u_uart_rx.\u_controller.$eq$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/rx_controller.v:81$244_Y
+  found ctrl output: $flatten\u_apb_uart.\u_uart_rx.\u_controller.$eq$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/rx_controller.v:81$243_Y
+  ctrl inputs: { \u_apb_uart.u_apb_regs.soft_rst \u_apb_uart.u_apb_regs.cfg [6] \u_apb_uart.u_apb_regs.cfg [3] \u_apb_uart.u_uart_rx.u_datapath.rx_sync [1] \u_apb_uart.u_uart_rx.u_controller.start_sample $flatten\u_apb_uart.\u_uart_rx.\u_controller.$logic_and$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/rx_controller.v:50$238_Y $flatten\u_apb_uart.\u_uart_rx.\u_controller.$logic_and$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/rx_controller.v:62$240_Y $flatten\u_apb_uart.\u_uart_rx.\u_controller.$logic_and$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/rx_controller.v:72$242_Y \u_apb_uart.u_uart_rx.sample_parity }
+  ctrl outputs: { $flatten\u_apb_uart.\u_uart_rx.\u_controller.$0\state[2:0] $flatten\u_apb_uart.\u_uart_rx.\u_controller.$eq$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/rx_controller.v:81$243_Y $flatten\u_apb_uart.\u_uart_rx.\u_controller.$eq$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/rx_controller.v:81$244_Y $flatten\u_apb_uart.\u_uart_rx.\u_controller.$eq$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/rx_controller.v:83$250_Y $flatten\u_apb_uart.\u_uart_rx.\u_controller.$eq$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/rx_controller.v:84$252_Y $flatten\u_apb_uart.\u_uart_rx.\u_controller.$eq$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/rx_controller.v:85$254_Y }
+  transition:      3'000 9'0----0--- ->      3'000 8'00010000
+  transition:      3'000 9'0----1--- ->      3'001 8'00110000
+  transition:      3'000 9'1-------- ->      3'000 8'00010000
+  transition:      3'100 9'0------0- ->      3'100 8'10000001
+  transition:      3'100 9'0------1- ->      3'000 8'00000001
+  transition:      3'100 9'1-------- ->      3'000 8'00000001
+  transition:      3'010 9'0-----0-- ->      3'010 8'01000100
+  transition:      3'010 9'0-0---1-- ->      3'100 8'10000100
+  transition:      3'010 9'0-1---1-- ->      3'011 8'01100100
+  transition:      3'010 9'1-------- ->      3'000 8'00000100
+  transition:      3'001 9'00--0---- ->      3'001 8'00101000
+  transition:      3'001 9'00-01---- ->      3'010 8'01001000
+  transition:      3'001 9'00-11---- ->      3'000 8'00001000
+  transition:      3'001 9'01------- ->      3'000 8'00001000
+  transition:      3'001 9'1-------- ->      3'000 8'00001000
+  transition:      3'011 9'0-------0 ->      3'011 8'01100010
+  transition:      3'011 9'0-------1 ->      3'100 8'10000010
+  transition:      3'011 9'1-------- ->      3'000 8'00000010
+Extracting FSM `\u_apb_uart.u_uart_tx.u_controller.state' from module `\tt_um_hust_apb_uart'.
+  found $adff cell for state register: $flatten\u_apb_uart.\u_uart_tx.\u_controller.$procdff$921
+  root of input selection tree: $flatten\u_apb_uart.\u_uart_tx.\u_controller.$0\state[2:0]
+  found reset state: 3'000 (from async reset)
+  found ctrl input: \u_apb_uart.u_apb_regs.soft_rst
+  found ctrl input: $flatten\u_apb_uart.\u_uart_tx.\u_controller.$eq$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/tx_controller.v:99$190_Y
+  found ctrl input: $flatten\u_apb_uart.\u_uart_tx.\u_controller.$procmux$364_CMP
+  found ctrl input: $flatten\u_apb_uart.\u_uart_tx.\u_controller.$eq$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/tx_controller.v:98$186_Y
+  found ctrl input: $flatten\u_apb_uart.\u_uart_tx.\u_controller.$procmux$406_CMP
+  found ctrl input: $flatten\u_apb_uart.\u_uart_tx.\u_controller.$eq$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/tx_controller.v:97$184_Y
+  found ctrl input: \u_apb_uart.u_apb_regs.tx_done
+  found ctrl input: $flatten\u_apb_uart.\u_uart_tx.\u_controller.$logic_and$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/tx_controller.v:86$179_Y
+  found ctrl input: \u_apb_uart.u_uart_tx.u_controller.bit_done
+  found state code: 3'101
+  found ctrl input: \u_apb_uart.u_uart_tx.u_controller.last_data
+  found state code: 3'011
+  found ctrl input: \u_apb_uart.u_apb_regs.cfg [3]
+  found state code: 3'100
+  found ctrl input: $flatten\u_apb_uart.\u_uart_tx.\u_controller.$logic_and$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/tx_controller.v:109$194_Y
+  found state code: 3'010
+  found ctrl input: \u_apb_uart.u_uart_tx.load_data
+  found state code: 3'001
+  found ctrl output: $flatten\u_apb_uart.\u_uart_tx.\u_controller.$procmux$406_CMP
+  found ctrl output: $flatten\u_apb_uart.\u_uart_tx.\u_controller.$procmux$364_CMP
+  found ctrl output: $flatten\u_apb_uart.\u_uart_tx.\u_controller.$eq$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/tx_controller.v:99$190_Y
+  found ctrl output: $flatten\u_apb_uart.\u_uart_tx.\u_controller.$eq$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/tx_controller.v:98$186_Y
+  found ctrl output: $flatten\u_apb_uart.\u_uart_tx.\u_controller.$eq$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/tx_controller.v:97$184_Y
+  found ctrl output: \u_apb_uart.u_apb_regs.tx_done
+  ctrl inputs: { \u_apb_uart.u_apb_regs.soft_rst \u_apb_uart.u_apb_regs.cfg [3] \u_apb_uart.u_uart_tx.u_controller.bit_done \u_apb_uart.u_uart_tx.u_controller.last_data $flatten\u_apb_uart.\u_uart_tx.\u_controller.$logic_and$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/tx_controller.v:86$179_Y $flatten\u_apb_uart.\u_uart_tx.\u_controller.$logic_and$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/tx_controller.v:109$194_Y \u_apb_uart.u_uart_tx.load_data }
+  ctrl outputs: { \u_apb_uart.u_apb_regs.tx_done $flatten\u_apb_uart.\u_uart_tx.\u_controller.$0\state[2:0] $flatten\u_apb_uart.\u_uart_tx.\u_controller.$eq$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/tx_controller.v:97$184_Y $flatten\u_apb_uart.\u_uart_tx.\u_controller.$eq$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/tx_controller.v:98$186_Y $flatten\u_apb_uart.\u_uart_tx.\u_controller.$eq$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/tx_controller.v:99$190_Y $flatten\u_apb_uart.\u_uart_tx.\u_controller.$procmux$364_CMP $flatten\u_apb_uart.\u_uart_tx.\u_controller.$procmux$406_CMP }
+  transition:      3'000 7'0-----0 ->      3'000 9'100000000
+  transition:      3'000 7'0-----1 ->      3'001 9'100100000
+  transition:      3'000 7'1------ ->      3'000 9'100000000
+  transition:      3'100 7'0-0---- ->      3'100 9'010000010
+  transition:      3'100 7'0-1---- ->      3'101 9'010100010
+  transition:      3'100 7'1------ ->      3'000 9'000000010
+  transition:      3'010 7'0-0---- ->      3'010 9'001000001
+  transition:      3'010 7'0-1---- ->      3'011 9'001100001
+  transition:      3'010 7'1------ ->      3'000 9'000000001
+  transition:      3'001 7'0----0- ->      3'001 9'000110000
+  transition:      3'001 7'0----1- ->      3'010 9'001010000
+  transition:      3'001 7'1------ ->      3'000 9'000010000
+  transition:      3'101 7'0---0-- ->      3'101 9'010100100
+  transition:      3'101 7'0---1-- ->      3'000 9'000000100
+  transition:      3'101 7'1------ ->      3'000 9'000000100
+  transition:      3'011 7'0-0---- ->      3'011 9'001101000
+  transition:      3'011 7'0-10--- ->      3'011 9'001101000
+  transition:      3'011 7'0011--- ->      3'101 9'010101000
+  transition:      3'011 7'0111--- ->      3'100 9'010001000
+  transition:      3'011 7'1------ ->      3'000 9'000001000
+
+50.3. Executing FSM_OPT pass (simple optimizations of FSMs).
+Optimizing FSM `$fsm$\u_apb_uart.u_uart_tx.u_controller.state$1140' from module `\tt_um_hust_apb_uart'.
+Optimizing FSM `$fsm$\u_apb_uart.u_uart_rx.u_controller.state$1133' from module `\tt_um_hust_apb_uart'.
+
+50.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \tt_um_hust_apb_uart..
+Removed 23 unused cells and 23 unused wires.
+<suppressed ~25 debug messages>
+
+50.5. Executing FSM_OPT pass (simple optimizations of FSMs).
+Optimizing FSM `$fsm$\u_apb_uart.u_uart_rx.u_controller.state$1133' from module `\tt_um_hust_apb_uart'.
+Optimizing FSM `$fsm$\u_apb_uart.u_uart_tx.u_controller.state$1140' from module `\tt_um_hust_apb_uart'.
+  Removing unused output signal $flatten\u_apb_uart.\u_uart_tx.\u_controller.$0\state[2:0] [0].
+  Removing unused output signal $flatten\u_apb_uart.\u_uart_tx.\u_controller.$0\state[2:0] [1].
+  Removing unused output signal $flatten\u_apb_uart.\u_uart_tx.\u_controller.$0\state[2:0] [2].
+
+50.6. Executing FSM_RECODE pass (re-assigning FSM state encoding).
+Recoding FSM `$fsm$\u_apb_uart.u_uart_rx.u_controller.state$1133' from module `\tt_um_hust_apb_uart' using `auto' encoding:
+  mapping auto encoding to `one-hot` for this FSM.
+  000 -> ----1
+  100 -> ---1-
+  010 -> --1--
+  001 -> -1---
+  011 -> 1----
+Recoding FSM `$fsm$\u_apb_uart.u_uart_tx.u_controller.state$1140' from module `\tt_um_hust_apb_uart' using `auto' encoding:
+  mapping auto encoding to `one-hot` for this FSM.
+  000 -> -----1
+  100 -> ----1-
+  010 -> ---1--
+  001 -> --1---
+  101 -> -1----
+  011 -> 1-----
+
+50.7. Executing FSM_INFO pass (dumping all available information on FSM cells).
+
+FSM `$fsm$\u_apb_uart.u_uart_rx.u_controller.state$1133' from module `tt_um_hust_apb_uart':
+-------------------------------------
+
+  Information on FSM $fsm$\u_apb_uart.u_uart_rx.u_controller.state$1133 (\u_apb_uart.u_uart_rx.u_controller.state):
+
+  Number of input signals:    9
+  Number of output signals:   8
+  Number of state bits:       5
+
+  Input signals:
+    0: \u_apb_uart.u_uart_rx.sample_parity
+    1: $flatten\u_apb_uart.\u_uart_rx.\u_controller.$logic_and$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/rx_controller.v:72$242_Y
+    2: $flatten\u_apb_uart.\u_uart_rx.\u_controller.$logic_and$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/rx_controller.v:62$240_Y
+    3: $flatten\u_apb_uart.\u_uart_rx.\u_controller.$logic_and$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/rx_controller.v:50$238_Y
+    4: \u_apb_uart.u_uart_rx.u_controller.start_sample
+    5: \u_apb_uart.u_uart_rx.u_datapath.rx_sync [1]
+    6: \u_apb_uart.u_apb_regs.cfg [3]
+    7: \u_apb_uart.u_apb_regs.cfg [6]
+    8: \u_apb_uart.u_apb_regs.soft_rst
+
+  Output signals:
+    0: $flatten\u_apb_uart.\u_uart_rx.\u_controller.$eq$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/rx_controller.v:85$254_Y
+    1: $flatten\u_apb_uart.\u_uart_rx.\u_controller.$eq$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/rx_controller.v:84$252_Y
+    2: $flatten\u_apb_uart.\u_uart_rx.\u_controller.$eq$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/rx_controller.v:83$250_Y
+    3: $flatten\u_apb_uart.\u_uart_rx.\u_controller.$eq$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/rx_controller.v:81$244_Y
+    4: $flatten\u_apb_uart.\u_uart_rx.\u_controller.$eq$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/rx_controller.v:81$243_Y
+    5: $flatten\u_apb_uart.\u_uart_rx.\u_controller.$0\state[2:0] [0]
+    6: $flatten\u_apb_uart.\u_uart_rx.\u_controller.$0\state[2:0] [1]
+    7: $flatten\u_apb_uart.\u_uart_rx.\u_controller.$0\state[2:0] [2]
+
+  State encoding:
+    0:    5'----1  <RESET STATE>
+    1:    5'---1-
+    2:    5'--1--
+    3:    5'-1---
+    4:    5'1----
+
+  Transition Table (state_in, ctrl_in, state_out, ctrl_out):
+      0:     0 9'0----0---   ->     0 8'00010000
+      1:     0 9'1--------   ->     0 8'00010000
+      2:     0 9'0----1---   ->     3 8'00110000
+      3:     1 9'0------1-   ->     0 8'00000001
+      4:     1 9'1--------   ->     0 8'00000001
+      5:     1 9'0------0-   ->     1 8'10000001
+      6:     2 9'1--------   ->     0 8'00000100
+      7:     2 9'0-0---1--   ->     1 8'10000100
+      8:     2 9'0-----0--   ->     2 8'01000100
+      9:     2 9'0-1---1--   ->     4 8'01100100
+     10:     3 9'00-11----   ->     0 8'00001000
+     11:     3 9'01-------   ->     0 8'00001000
+     12:     3 9'1--------   ->     0 8'00001000
+     13:     3 9'00-01----   ->     2 8'01001000
+     14:     3 9'00--0----   ->     3 8'00101000
+     15:     4 9'1--------   ->     0 8'00000010
+     16:     4 9'0-------1   ->     1 8'10000010
+     17:     4 9'0-------0   ->     4 8'01100010
+
+-------------------------------------
+
+FSM `$fsm$\u_apb_uart.u_uart_tx.u_controller.state$1140' from module `tt_um_hust_apb_uart':
+-------------------------------------
+
+  Information on FSM $fsm$\u_apb_uart.u_uart_tx.u_controller.state$1140 (\u_apb_uart.u_uart_tx.u_controller.state):
+
+  Number of input signals:    7
+  Number of output signals:   6
+  Number of state bits:       6
+
+  Input signals:
+    0: \u_apb_uart.u_uart_tx.load_data
+    1: $flatten\u_apb_uart.\u_uart_tx.\u_controller.$logic_and$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/tx_controller.v:109$194_Y
+    2: $flatten\u_apb_uart.\u_uart_tx.\u_controller.$logic_and$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/tx_controller.v:86$179_Y
+    3: \u_apb_uart.u_uart_tx.u_controller.last_data
+    4: \u_apb_uart.u_uart_tx.u_controller.bit_done
+    5: \u_apb_uart.u_apb_regs.cfg [3]
+    6: \u_apb_uart.u_apb_regs.soft_rst
+
+  Output signals:
+    0: $flatten\u_apb_uart.\u_uart_tx.\u_controller.$procmux$406_CMP
+    1: $flatten\u_apb_uart.\u_uart_tx.\u_controller.$procmux$364_CMP
+    2: $flatten\u_apb_uart.\u_uart_tx.\u_controller.$eq$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/tx_controller.v:99$190_Y
+    3: $flatten\u_apb_uart.\u_uart_tx.\u_controller.$eq$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/tx_controller.v:98$186_Y
+    4: $flatten\u_apb_uart.\u_uart_tx.\u_controller.$eq$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/tx_controller.v:97$184_Y
+    5: \u_apb_uart.u_apb_regs.tx_done
+
+  State encoding:
+    0:   6'-----1  <RESET STATE>
+    1:   6'----1-
+    2:   6'---1--
+    3:   6'--1---
+    4:   6'-1----
+    5:   6'1-----
+
+  Transition Table (state_in, ctrl_in, state_out, ctrl_out):
+      0:     0 7'0-----0   ->     0 6'100000
+      1:     0 7'1------   ->     0 6'100000
+      2:     0 7'0-----1   ->     3 6'100000
+      3:     1 7'1------   ->     0 6'000010
+      4:     1 7'0-0----   ->     1 6'000010
+      5:     1 7'0-1----   ->     4 6'000010
+      6:     2 7'1------   ->     0 6'000001
+      7:     2 7'0-0----   ->     2 6'000001
+      8:     2 7'0-1----   ->     5 6'000001
+      9:     3 7'1------   ->     0 6'010000
+     10:     3 7'0----1-   ->     2 6'010000
+     11:     3 7'0----0-   ->     3 6'010000
+     12:     4 7'0---1--   ->     0 6'000100
+     13:     4 7'1------   ->     0 6'000100
+     14:     4 7'0---0--   ->     4 6'000100
+     15:     5 7'1------   ->     0 6'001000
+     16:     5 7'0111---   ->     1 6'001000
+     17:     5 7'0011---   ->     4 6'001000
+     18:     5 7'0-10---   ->     5 6'001000
+     19:     5 7'0-0----   ->     5 6'001000
+
+-------------------------------------
+
+50.8. Executing FSM_MAP pass (mapping FSMs to basic logic).
+Mapping FSM `$fsm$\u_apb_uart.u_uart_rx.u_controller.state$1133' from module `\tt_um_hust_apb_uart'.
+Mapping FSM `$fsm$\u_apb_uart.u_uart_tx.u_controller.state$1140' from module `\tt_um_hust_apb_uart'.
+
+51. Executing OPT_EXPR pass (perform const folding).
+Optimizing module tt_um_hust_apb_uart.
+<suppressed ~18 debug messages>
+
+52. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\tt_um_hust_apb_uart'.
+Computing hashes of 484 cells of `\tt_um_hust_apb_uart'.
+Finding duplicate cells in `\tt_um_hust_apb_uart'.
+Computing hashes of 470 cells of `\tt_um_hust_apb_uart'.
+Finding duplicate cells in `\tt_um_hust_apb_uart'.
+Computing hashes of 459 cells of `\tt_um_hust_apb_uart'.
+Finding duplicate cells in `\tt_um_hust_apb_uart'.
+Computing hashes of 458 cells of `\tt_um_hust_apb_uart'.
+Finding duplicate cells in `\tt_um_hust_apb_uart'.
+<suppressed ~78 debug messages>
+Removed a total of 26 cells.
+
+53. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \tt_um_hust_apb_uart..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~222 debug messages>
+
+54. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \tt_um_hust_apb_uart.
+Performed a total of 0 changes.
+
+55. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\tt_um_hust_apb_uart'.
+Computing hashes of 458 cells of `\tt_um_hust_apb_uart'.
+Finding duplicate cells in `\tt_um_hust_apb_uart'.
+Removed a total of 0 cells.
+
+56. Executing OPT_DFF pass (perform DFF optimizations).
+Adding EN signal on $flatten\u_spi2apb.$procdff$1096 ($adff) from module tt_um_hust_apb_uart (D = { \u_spi2apb.cmd_prefix [2:0] \u_spi2apb.mosi_sync [1] }, Q = \u_spi2apb.frame_addr).
+Adding EN signal on $flatten\u_spi2apb.$procdff$1091 ($adff) from module tt_um_hust_apb_uart (D = $flatten\u_spi2apb.$0\cmd_err[0:0], Q = \u_spi2apb.cmd_err).
+Adding EN signal on $flatten\u_spi2apb.$procdff$1086 ($adff) from module tt_um_hust_apb_uart (D = $flatten\u_spi2apb.$0\frame_write[0:0], Q = \u_spi2apb.frame_write).
+Adding EN signal on $flatten\u_spi2apb.$procdff$1081 ($adff) from module tt_um_hust_apb_uart (D = { \u_spi2apb.write_prefix [29:0] \u_spi2apb.mosi_sync [1] }, Q = \u_spi2apb.write_prefix).
+Adding EN signal on $flatten\u_spi2apb.$procdff$1076 ($adff) from module tt_um_hust_apb_uart (D = { \u_spi2apb.cmd_prefix [5:0] \u_spi2apb.mosi_sync [1] }, Q = \u_spi2apb.cmd_prefix).
+Adding EN signal on $flatten\u_spi2apb.$procdff$1071 ($adff) from module tt_um_hust_apb_uart (D = $flatten\u_spi2apb.$0\bit_count[5:0], Q = \u_spi2apb.bit_count).
+Adding EN signal on $flatten\u_spi2apb.$procdff$1066 ($adff) from module tt_um_hust_apb_uart (D = $flatten\u_spi2apb.$0\apb_error[0:0], Q = \u_spi2apb.apb_error).
+Adding EN signal on $flatten\u_spi2apb.$procdff$1061 ($adff) from module tt_um_hust_apb_uart (D = $flatten\u_spi2apb.$0\read_data[31:0], Q = \u_spi2apb.read_data).
+Adding EN signal on $flatten\u_spi2apb.$procdff$1056 ($adff) from module tt_um_hust_apb_uart (D = $flatten\u_spi2apb.$0\apb_state[1:0], Q = \u_spi2apb.apb_state).
+Adding EN signal on $flatten\u_spi2apb.$procdff$1051 ($adff) from module tt_um_hust_apb_uart (D = $flatten\u_spi2apb.$ternary$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/spi2apb.v:124$46_Y, Q = \u_spi2apb.pwdata).
+Adding EN signal on $flatten\u_spi2apb.$procdff$1046 ($adff) from module tt_um_hust_apb_uart (D = { 6'000000 $flatten\u_spi2apb.$ternary$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/spi2apb.v:123$45_Y 2'00 }, Q = \u_spi2apb.paddr).
+Adding EN signal on $flatten\u_spi2apb.$procdff$1041 ($adff) from module tt_um_hust_apb_uart (D = \u_spi2apb.write_request, Q = \u_spi2apb.pwrite).
+Adding EN signal on $flatten\u_spi2apb.$procdff$1036 ($adff) from module tt_um_hust_apb_uart (D = $flatten\u_spi2apb.$0\miso_bit[0:0], Q = \u_spi2apb.miso_bit).
+Adding EN signal on $flatten\u_apb_uart.\u_uart_tx.\u_datapath.$procdff$956 ($adff) from module tt_um_hust_apb_uart (D = $flatten\u_apb_uart.\u_uart_tx.\u_datapath.$0\first_stop_done[0:0], Q = \u_apb_uart.u_uart_tx.u_datapath.first_stop_done).
+Adding EN signal on $flatten\u_apb_uart.\u_uart_tx.\u_datapath.$procdff$951 ($adff) from module tt_um_hust_apb_uart (D = $flatten\u_apb_uart.\u_uart_tx.\u_datapath.$0\data_latched[7:0], Q = \u_apb_uart.u_uart_tx.u_datapath.data_latched).
+Adding EN signal on $flatten\u_apb_uart.\u_uart_tx.\u_datapath.$procdff$946 ($adff) from module tt_um_hust_apb_uart (D = $flatten\u_apb_uart.\u_uart_tx.\u_datapath.$0\bit_idx[2:0], Q = \u_apb_uart.u_uart_tx.u_datapath.bit_idx).
+Adding EN signal on $flatten\u_apb_uart.\u_uart_tx.\u_datapath.$procdff$941 ($adff) from module tt_um_hust_apb_uart (D = $flatten\u_apb_uart.\u_uart_tx.\u_datapath.$0\tick_cnt[3:0], Q = \u_apb_uart.u_uart_tx.u_datapath.tick_cnt).
+Adding EN signal on $flatten\u_apb_uart.\u_uart_tx.\u_datapath.$procdff$936 ($adff) from module tt_um_hust_apb_uart (D = $flatten\u_apb_uart.\u_uart_tx.\u_datapath.$0\parity_bit[0:0], Q = \u_apb_uart.u_uart_tx.u_datapath.parity_bit).
+Adding EN signal on $flatten\u_apb_uart.\u_uart_tx.\u_datapath.$procdff$931 ($adff) from module tt_um_hust_apb_uart (D = $flatten\u_apb_uart.\u_uart_tx.\u_datapath.$0\tx[0:0], Q = \u_apb_uart.u_uart_tx.u_datapath.tx).
+Adding EN signal on $flatten\u_apb_uart.\u_uart_rx.\u_datapath.$procdff$901 ($adff) from module tt_um_hust_apb_uart (D = $flatten\u_apb_uart.\u_uart_rx.\u_datapath.$0\rx_previous_tick[0:0], Q = \u_apb_uart.u_uart_rx.u_datapath.rx_previous_tick).
+Adding EN signal on $flatten\u_apb_uart.\u_uart_rx.\u_datapath.$procdff$891 ($adff) from module tt_um_hust_apb_uart (D = $flatten\u_apb_uart.\u_uart_rx.\u_datapath.$0\bit_idx[2:0], Q = \u_apb_uart.u_uart_rx.u_datapath.bit_idx).
+Adding EN signal on $flatten\u_apb_uart.\u_uart_rx.\u_datapath.$procdff$886 ($adff) from module tt_um_hust_apb_uart (D = $flatten\u_apb_uart.\u_uart_rx.\u_datapath.$0\tick_cnt[3:0], Q = \u_apb_uart.u_uart_rx.u_datapath.tick_cnt).
+Adding EN signal on $flatten\u_apb_uart.\u_baud_gen.$procdff$1031 ($adff) from module tt_um_hust_apb_uart (D = $flatten\u_apb_uart.\u_baud_gen.$0\acc[3:0], Q = \u_apb_uart.u_baud_gen.acc).
+Adding EN signal on $flatten\u_apb_uart.\u_apb_regs.$procdff$996 ($adff) from module tt_um_hust_apb_uart (D = $flatten\u_apb_uart.\u_apb_regs.$0\tx_data[7:0], Q = \u_apb_uart.u_apb_regs.tx_data).
+Adding EN signal on $flatten\u_apb_uart.\u_apb_regs.$procdff$981 ($adff) from module tt_um_hust_apb_uart (D = $flatten\u_apb_uart.\u_apb_regs.$0\rxdata_reg[7:0], Q = \u_apb_uart.u_apb_regs.rxdata_reg).
+Adding EN signal on $flatten\u_apb_uart.\u_apb_regs.$procdff$1016 ($adff) from module tt_um_hust_apb_uart (D = $flatten\u_apb_uart.\u_apb_regs.$0\ier[2:0], Q = \u_apb_uart.u_apb_regs.ier).
+Adding EN signal on $flatten\u_apb_uart.\u_apb_regs.$procdff$1011 ($adff) from module tt_um_hust_apb_uart (D = $flatten\u_apb_uart.\u_apb_regs.$0\div_frac[3:0], Q = \u_apb_uart.u_apb_regs.div_frac).
+Adding EN signal on $flatten\u_apb_uart.\u_apb_regs.$procdff$1006 ($adff) from module tt_um_hust_apb_uart (D = $flatten\u_apb_uart.\u_apb_regs.$0\div_int[11:0], Q = \u_apb_uart.u_apb_regs.div_int).
+Adding EN signal on $flatten\u_apb_uart.\u_apb_regs.$procdff$1001 ($adff) from module tt_um_hust_apb_uart (D = $flatten\u_apb_uart.\u_apb_regs.$0\cfg[6:0], Q = \u_apb_uart.u_apb_regs.cfg).
+Setting constant 0-bit at position 0 on $auto$ff.cc:337:slice$1380 ($adffe) from module tt_um_hust_apb_uart.
+Setting constant 0-bit at position 1 on $auto$ff.cc:337:slice$1380 ($adffe) from module tt_um_hust_apb_uart.
+Setting constant 0-bit at position 6 on $auto$ff.cc:337:slice$1380 ($adffe) from module tt_um_hust_apb_uart.
+Setting constant 0-bit at position 7 on $auto$ff.cc:337:slice$1380 ($adffe) from module tt_um_hust_apb_uart.
+Setting constant 0-bit at position 8 on $auto$ff.cc:337:slice$1380 ($adffe) from module tt_um_hust_apb_uart.
+Setting constant 0-bit at position 9 on $auto$ff.cc:337:slice$1380 ($adffe) from module tt_um_hust_apb_uart.
+Setting constant 0-bit at position 10 on $auto$ff.cc:337:slice$1380 ($adffe) from module tt_um_hust_apb_uart.
+Setting constant 0-bit at position 11 on $auto$ff.cc:337:slice$1380 ($adffe) from module tt_um_hust_apb_uart.
+
+57. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \tt_um_hust_apb_uart..
+Removed 15 unused cells and 57 unused wires.
+<suppressed ~16 debug messages>
+
+58. Executing OPT_EXPR pass (perform const folding).
+Optimizing module tt_um_hust_apb_uart.
+<suppressed ~33 debug messages>
+
+59. Rerunning OPT passes. (Maybe there is more to do…)
+
+60. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \tt_um_hust_apb_uart..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~203 debug messages>
+
+61. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \tt_um_hust_apb_uart.
+Performed a total of 0 changes.
+
+62. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\tt_um_hust_apb_uart'.
+Computing hashes of 505 cells of `\tt_um_hust_apb_uart'.
+Finding duplicate cells in `\tt_um_hust_apb_uart'.
+Computing hashes of 487 cells of `\tt_um_hust_apb_uart'.
+Finding duplicate cells in `\tt_um_hust_apb_uart'.
+Computing hashes of 486 cells of `\tt_um_hust_apb_uart'.
+Finding duplicate cells in `\tt_um_hust_apb_uart'.
+<suppressed ~57 debug messages>
+Removed a total of 19 cells.
+
+63. Executing OPT_DFF pass (perform DFF optimizations).
+
+64. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \tt_um_hust_apb_uart..
+Removed 0 unused cells and 19 unused wires.
+<suppressed ~1 debug messages>
+
+65. Executing OPT_EXPR pass (perform const folding).
+Optimizing module tt_um_hust_apb_uart.
+
+66. Rerunning OPT passes. (Maybe there is more to do…)
+
+67. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \tt_um_hust_apb_uart..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~203 debug messages>
+
+68. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \tt_um_hust_apb_uart.
+Performed a total of 0 changes.
+
+69. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\tt_um_hust_apb_uart'.
+Computing hashes of 486 cells of `\tt_um_hust_apb_uart'.
+Finding duplicate cells in `\tt_um_hust_apb_uart'.
+Removed a total of 0 cells.
+
+70. Executing OPT_DFF pass (perform DFF optimizations).
+
+71. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \tt_um_hust_apb_uart..
+
+72. Executing OPT_EXPR pass (perform const folding).
+Optimizing module tt_um_hust_apb_uart.
+
+73. Executing WREDUCE pass (reducing word size of cells).
+Removed top 2 bits (of 3) from port B of cell tt_um_hust_apb_uart.$auto$opt_dff.cc:235:make_patterns_logic$1414 ($ne).
+Removed top 1 bits (of 2) from port B of cell tt_um_hust_apb_uart.$auto$opt_dff.cc:235:make_patterns_logic$1412 ($ne).
+Removed top 2 bits (of 3) from port B of cell tt_um_hust_apb_uart.$auto$opt_dff.cc:235:make_patterns_logic$1410 ($ne).
+Removed top 2 bits (of 3) from port B of cell tt_um_hust_apb_uart.$auto$opt_dff.cc:235:make_patterns_logic$1408 ($ne).
+Removed top 1 bits (of 3) from port B of cell tt_um_hust_apb_uart.$auto$opt_dff.cc:235:make_patterns_logic$1406 ($ne).
+Removed top 16 bits (of 32) from FF cell tt_um_hust_apb_uart.$auto$ff.cc:337:slice$1377 ($adffe).
+Removed top 1 bits (of 2) from port B of cell tt_um_hust_apb_uart.$auto$opt_dff.cc:235:make_patterns_logic$1362 ($ne).
+Removed top 1 bits (of 3) from port B of cell tt_um_hust_apb_uart.$auto$fsm_map.cc:77:implement_pattern_cache$1314 ($eq).
+Removed top 1 bits (of 2) from port B of cell tt_um_hust_apb_uart.$auto$fsm_map.cc:77:implement_pattern_cache$1309 ($eq).
+Removed top 2 bits (of 4) from port B of cell tt_um_hust_apb_uart.$auto$fsm_map.cc:77:implement_pattern_cache$1305 ($eq).
+Removed top 1 bits (of 2) from port B of cell tt_um_hust_apb_uart.$auto$fsm_map.cc:77:implement_pattern_cache$1292 ($eq).
+Removed top 1 bits (of 2) from port B of cell tt_um_hust_apb_uart.$auto$fsm_map.cc:77:implement_pattern_cache$1283 ($eq).
+Removed top 1 bits (of 4) from port B of cell tt_um_hust_apb_uart.$auto$fsm_map.cc:77:implement_pattern_cache$1274 ($eq).
+Removed top 1 bits (of 2) from port B of cell tt_um_hust_apb_uart.$auto$fsm_map.cc:77:implement_pattern_cache$1267 ($eq).
+Removed top 2 bits (of 3) from port B of cell tt_um_hust_apb_uart.$auto$fsm_map.cc:77:implement_pattern_cache$1254 ($eq).
+Removed top 1 bits (of 2) from port B of cell tt_um_hust_apb_uart.$auto$fsm_map.cc:77:implement_pattern_cache$1246 ($eq).
+Removed top 3 bits (of 4) from port B of cell tt_um_hust_apb_uart.$auto$fsm_map.cc:77:implement_pattern_cache$1241 ($eq).
+Removed top 1 bits (of 3) from port B of cell tt_um_hust_apb_uart.$auto$fsm_map.cc:77:implement_pattern_cache$1237 ($eq).
+Removed top 1 bits (of 2) from port B of cell tt_um_hust_apb_uart.$auto$fsm_map.cc:77:implement_pattern_cache$1220 ($eq).
+Removed top 1 bits (of 2) from port B of cell tt_um_hust_apb_uart.$auto$fsm_map.cc:77:implement_pattern_cache$1165 ($eq).
+Removed top 2 bits (of 4) from port B of cell tt_um_hust_apb_uart.$auto$fsm_map.cc:77:implement_pattern_cache$1161 ($eq).
+Removed top 1 bits (of 2) from port B of cell tt_um_hust_apb_uart.$auto$fsm_map.cc:77:implement_pattern_cache$1153 ($eq).
+Removed top 1 bits (of 2) from port B of cell tt_um_hust_apb_uart.$flatten\u_spi2apb.$procmux$735_CMP0 ($eq).
+Removed top 26 bits (of 32) from port A of cell tt_um_hust_apb_uart.$flatten\u_spi2apb.$sub$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/spi2apb.v:151$57 ($sub).
+Removed top 26 bits (of 32) from port B of cell tt_um_hust_apb_uart.$flatten\u_spi2apb.$sub$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/spi2apb.v:151$57 ($sub).
+Removed top 25 bits (of 32) from port Y of cell tt_um_hust_apb_uart.$flatten\u_spi2apb.$sub$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/spi2apb.v:151$57 ($sub).
+Removed top 16 bits (of 32) from mux cell tt_um_hust_apb_uart.$flatten\u_spi2apb.$ternary$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/spi2apb.v:124$46 ($mux).
+Removed top 1 bits (of 6) from port B of cell tt_um_hust_apb_uart.$flatten\u_spi2apb.$ge$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/spi2apb.v:103$38 ($ge).
+Removed top 3 bits (of 6) from port B of cell tt_um_hust_apb_uart.$flatten\u_spi2apb.$lt$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/spi2apb.v:94$35 ($lt).
+Removed top 5 bits (of 6) from port B of cell tt_um_hust_apb_uart.$flatten\u_spi2apb.$add$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/spi2apb.v:92$34 ($add).
+Removed top 3 bits (of 6) from port B of cell tt_um_hust_apb_uart.$flatten\u_spi2apb.$eq$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/spi2apb.v:66$9 ($eq).
+Removed top 1 bits (of 3) from port B of cell tt_um_hust_apb_uart.$flatten\u_apb_uart.\u_uart_rx.\u_controller.$eq$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/rx_controller.v:82$248 ($eq).
+Removed top 1 bits (of 3) from mux cell tt_um_hust_apb_uart.$flatten\u_apb_uart.\u_uart_rx.\u_controller.$ternary$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/rx_controller.v:58$239 ($mux).
+Converting cell tt_um_hust_apb_uart.$flatten\u_apb_uart.\u_uart_rx.\u_datapath.$neg$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/rx_datapath.v:97$223 ($neg) from signed to unsigned.
+Removed top 1 bits (of 4) from port A of cell tt_um_hust_apb_uart.$flatten\u_apb_uart.\u_uart_rx.\u_datapath.$neg$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/rx_datapath.v:97$223 ($neg).
+Removed top 2 bits (of 3) from port B of cell tt_um_hust_apb_uart.$flatten\u_apb_uart.\u_uart_rx.\u_datapath.$add$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/rx_datapath.v:96$222 ($add).
+Removed top 3 bits (of 4) from port B of cell tt_um_hust_apb_uart.$flatten\u_apb_uart.\u_uart_rx.\u_datapath.$add$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/rx_datapath.v:85$218 ($add).
+Removed top 1 bits (of 4) from port B of cell tt_um_hust_apb_uart.$flatten\u_apb_uart.\u_uart_rx.\u_datapath.$eq$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/rx_datapath.v:43$200 ($eq).
+Removed top 3 bits (of 4) from port B of cell tt_um_hust_apb_uart.$flatten\u_apb_uart.\u_uart_tx.\u_datapath.$add$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/tx_datapath.v:65$167 ($add).
+Removed top 2 bits (of 3) from port B of cell tt_um_hust_apb_uart.$flatten\u_apb_uart.\u_uart_tx.\u_datapath.$add$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/tx_datapath.v:41$163 ($add).
+Removed top 1 bits (of 13) from port A of cell tt_um_hust_apb_uart.$flatten\u_apb_uart.\u_baud_gen.$add$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/baud_gen.v:19$65 ($add).
+Removed top 12 bits (of 13) from port B of cell tt_um_hust_apb_uart.$flatten\u_apb_uart.\u_baud_gen.$add$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/baud_gen.v:19$65 ($add).
+Removed top 12 bits (of 13) from port B of cell tt_um_hust_apb_uart.$flatten\u_apb_uart.\u_baud_gen.$sub$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/baud_gen.v:30$69 ($sub).
+Removed top 1 bits (of 13) from port A of cell tt_um_hust_apb_uart.$flatten\u_apb_uart.\u_baud_gen.$eq$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/baud_gen.v:30$70 ($eq).
+Removed top 11 bits (of 12) from port B of cell tt_um_hust_apb_uart.$flatten\u_apb_uart.\u_baud_gen.$add$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/baud_gen.v:35$71 ($add).
+Removed top 1 bits (of 3) from port B of cell tt_um_hust_apb_uart.$flatten\u_apb_uart.\u_apb_regs.$eq$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/apb_regs.v:50$73 ($eq).
+Removed top 2 bits (of 3) from port B of cell tt_um_hust_apb_uart.$flatten\u_apb_uart.\u_apb_regs.$eq$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/apb_regs.v:52$77 ($eq).
+Removed top 1 bits (of 3) from port B of cell tt_um_hust_apb_uart.$flatten\u_apb_uart.\u_apb_regs.$procmux$654_CMP0 ($eq).
+Removed top 16 bits (of 32) from mux cell tt_um_hust_apb_uart.$flatten\u_apb_uart.\u_apb_regs.$procmux$673 ($pmux).
+Removed top 16 bits (of 32) from mux cell tt_um_hust_apb_uart.$flatten\u_apb_uart.\u_apb_slave.$ternary$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/apb_slave.v:80$155 ($mux).
+Removed top 1 bits (of 4) from port B of cell tt_um_hust_apb_uart.$flatten\u_apb_uart.\u_apb_slave.$procmux$552_CMP0 ($eq).
+Removed top 1 bits (of 4) from port B of cell tt_um_hust_apb_uart.$flatten\u_apb_uart.\u_apb_slave.$procmux$553_CMP0 ($eq).
+Removed top 1 bits (of 4) from port B of cell tt_um_hust_apb_uart.$flatten\u_apb_uart.\u_apb_slave.$procmux$554_CMP0 ($eq).
+Removed top 2 bits (of 4) from port B of cell tt_um_hust_apb_uart.$flatten\u_apb_uart.\u_apb_slave.$procmux$555_CMP0 ($eq).
+Removed top 2 bits (of 4) from port B of cell tt_um_hust_apb_uart.$flatten\u_apb_uart.\u_apb_slave.$procmux$556_CMP0 ($eq).
+Removed top 3 bits (of 4) from port B of cell tt_um_hust_apb_uart.$flatten\u_apb_uart.\u_apb_slave.$procmux$557_CMP0 ($eq).
+Removed top 1 bits (of 5) from port A of cell tt_um_hust_apb_uart.$flatten\u_apb_uart.\u_baud_gen.$add$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/baud_gen.v:18$64 ($add).
+Removed top 1 bits (of 5) from port B of cell tt_um_hust_apb_uart.$flatten\u_apb_uart.\u_baud_gen.$add$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/baud_gen.v:18$64 ($add).
+Removed top 1 bits (of 31) from FF cell tt_um_hust_apb_uart.$auto$ff.cc:337:slice$1345 ($adffe).
+Removed top 1 bits (of 30) from FF cell tt_um_hust_apb_uart.$auto$ff.cc:337:slice$1345 ($adffe).
+Removed top 1 bits (of 29) from FF cell tt_um_hust_apb_uart.$auto$ff.cc:337:slice$1345 ($adffe).
+Removed top 1 bits (of 28) from FF cell tt_um_hust_apb_uart.$auto$ff.cc:337:slice$1345 ($adffe).
+Removed top 1 bits (of 27) from FF cell tt_um_hust_apb_uart.$auto$ff.cc:337:slice$1345 ($adffe).
+Removed top 1 bits (of 26) from FF cell tt_um_hust_apb_uart.$auto$ff.cc:337:slice$1345 ($adffe).
+Removed top 1 bits (of 25) from FF cell tt_um_hust_apb_uart.$auto$ff.cc:337:slice$1345 ($adffe).
+Removed top 1 bits (of 24) from FF cell tt_um_hust_apb_uart.$auto$ff.cc:337:slice$1345 ($adffe).
+Removed top 1 bits (of 23) from FF cell tt_um_hust_apb_uart.$auto$ff.cc:337:slice$1345 ($adffe).
+Removed top 1 bits (of 22) from FF cell tt_um_hust_apb_uart.$auto$ff.cc:337:slice$1345 ($adffe).
+Removed top 1 bits (of 21) from FF cell tt_um_hust_apb_uart.$auto$ff.cc:337:slice$1345 ($adffe).
+Removed top 1 bits (of 20) from FF cell tt_um_hust_apb_uart.$auto$ff.cc:337:slice$1345 ($adffe).
+Removed top 1 bits (of 19) from FF cell tt_um_hust_apb_uart.$auto$ff.cc:337:slice$1345 ($adffe).
+Removed top 1 bits (of 18) from FF cell tt_um_hust_apb_uart.$auto$ff.cc:337:slice$1345 ($adffe).
+Removed top 1 bits (of 17) from FF cell tt_um_hust_apb_uart.$auto$ff.cc:337:slice$1345 ($adffe).
+Removed top 1 bits (of 16) from FF cell tt_um_hust_apb_uart.$auto$ff.cc:337:slice$1345 ($adffe).
+Removed top 1 bits (of 3) from wire tt_um_hust_apb_uart.$flatten\u_apb_uart.\u_uart_rx.\u_controller.$ternary$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/rx_controller.v:58$239_Y.
+Removed top 16 bits (of 32) from wire tt_um_hust_apb_uart.$flatten\u_spi2apb.$ternary$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/spi2apb.v:124$46_Y.
+Removed top 6 bits (of 12) from wire tt_um_hust_apb_uart.paddr.
+Removed top 16 bits (of 32) from wire tt_um_hust_apb_uart.prdata.
+Removed top 16 bits (of 32) from wire tt_um_hust_apb_uart.pwdata.
+
+74. Executing PEEPOPT pass (run peephole optimizers).
+
+75. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \tt_um_hust_apb_uart..
+Removed 0 unused cells and 5 unused wires.
+<suppressed ~1 debug messages>
+
+76. Executing ALUMACC pass (create $alu and $macc cells).
+Extracting $alu and $macc cells in module tt_um_hust_apb_uart:
+  creating $macc model for $flatten\u_apb_uart.\u_baud_gen.$add$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/baud_gen.v:18$64 ($add).
+  creating $macc model for $flatten\u_apb_uart.\u_baud_gen.$add$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/baud_gen.v:19$65 ($add).
+  creating $macc model for $flatten\u_apb_uart.\u_baud_gen.$add$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/baud_gen.v:35$71 ($add).
+  creating $macc model for $flatten\u_apb_uart.\u_baud_gen.$sub$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/baud_gen.v:30$69 ($sub).
+  creating $macc model for $flatten\u_apb_uart.\u_uart_rx.\u_datapath.$add$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/rx_datapath.v:85$218 ($add).
+  creating $macc model for $flatten\u_apb_uart.\u_uart_rx.\u_datapath.$add$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/rx_datapath.v:96$222 ($add).
+  creating $macc model for $flatten\u_apb_uart.\u_uart_rx.\u_datapath.$neg$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/rx_datapath.v:97$223 ($neg).
+  creating $macc model for $flatten\u_apb_uart.\u_uart_tx.\u_datapath.$add$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/tx_datapath.v:41$163 ($add).
+  creating $macc model for $flatten\u_apb_uart.\u_uart_tx.\u_datapath.$add$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/tx_datapath.v:65$167 ($add).
+  creating $macc model for $flatten\u_apb_uart.\u_uart_tx.\u_datapath.$sub$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/tx_datapath.v:35$156 ($sub).
+  creating $macc model for $flatten\u_spi2apb.$add$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/spi2apb.v:92$34 ($add).
+  creating $macc model for $flatten\u_spi2apb.$sub$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/spi2apb.v:151$57 ($sub).
+  merging $macc model for $flatten\u_apb_uart.\u_baud_gen.$add$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/baud_gen.v:19$65 into $flatten\u_apb_uart.\u_baud_gen.$sub$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/baud_gen.v:30$69.
+  creating $alu model for $macc $flatten\u_spi2apb.$add$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/spi2apb.v:92$34.
+  creating $alu model for $macc $flatten\u_apb_uart.\u_uart_tx.\u_datapath.$sub$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/tx_datapath.v:35$156.
+  creating $alu model for $macc $flatten\u_apb_uart.\u_uart_tx.\u_datapath.$add$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/tx_datapath.v:65$167.
+  creating $alu model for $macc $flatten\u_apb_uart.\u_uart_tx.\u_datapath.$add$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/tx_datapath.v:41$163.
+  creating $alu model for $macc $flatten\u_apb_uart.\u_uart_rx.\u_datapath.$neg$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/rx_datapath.v:97$223.
+  creating $alu model for $macc $flatten\u_apb_uart.\u_uart_rx.\u_datapath.$add$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/rx_datapath.v:96$222.
+  creating $alu model for $macc $flatten\u_apb_uart.\u_uart_rx.\u_datapath.$add$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/rx_datapath.v:85$218.
+  creating $alu model for $macc $flatten\u_apb_uart.\u_baud_gen.$add$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/baud_gen.v:35$71.
+  creating $alu model for $macc $flatten\u_spi2apb.$sub$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/spi2apb.v:151$57.
+  creating $alu model for $macc $flatten\u_apb_uart.\u_baud_gen.$add$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/baud_gen.v:18$64.
+  creating $macc cell for $flatten\u_apb_uart.\u_baud_gen.$sub$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/baud_gen.v:30$69: $auto$alumacc.cc:382:replace_macc$1485
+  creating $alu model for $flatten\u_spi2apb.$ge$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/spi2apb.v:103$38 ($ge): new $alu
+  creating $alu model for $flatten\u_spi2apb.$le$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/spi2apb.v:150$55 ($le): merged with $flatten\u_spi2apb.$sub$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/spi2apb.v:151$57.
+  creating $alu model for $flatten\u_spi2apb.$lt$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/spi2apb.v:103$40 ($lt): merged with $flatten\u_spi2apb.$sub$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/spi2apb.v:151$57.
+  creating $alu model for $flatten\u_spi2apb.$lt$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/spi2apb.v:91$32 ($lt): new $alu
+  creating $alu model for $flatten\u_spi2apb.$lt$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/spi2apb.v:94$35 ($lt): new $alu
+  creating $alu model for $flatten\u_spi2apb.$eq$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/spi2apb.v:66$9 ($eq): merged with $flatten\u_spi2apb.$lt$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/spi2apb.v:94$35.
+  creating $alu model for $flatten\u_spi2apb.$eq$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/spi2apb.v:68$17 ($eq): merged with $flatten\u_spi2apb.$sub$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/spi2apb.v:151$57.
+  creating $alu cell for $flatten\u_spi2apb.$lt$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/spi2apb.v:94$35, $flatten\u_spi2apb.$eq$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/spi2apb.v:66$9: $auto$alumacc.cc:512:replace_alu$1489
+  creating $alu cell for $flatten\u_spi2apb.$lt$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/spi2apb.v:91$32: $auto$alumacc.cc:512:replace_alu$1496
+  creating $alu cell for $flatten\u_spi2apb.$ge$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/spi2apb.v:103$38: $auto$alumacc.cc:512:replace_alu$1501
+  creating $alu cell for $flatten\u_apb_uart.\u_baud_gen.$add$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/baud_gen.v:18$64: $auto$alumacc.cc:512:replace_alu$1514
+  creating $alu cell for $flatten\u_spi2apb.$sub$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/spi2apb.v:151$57, $flatten\u_spi2apb.$le$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/spi2apb.v:150$55, $flatten\u_spi2apb.$lt$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/spi2apb.v:103$40, $flatten\u_spi2apb.$eq$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/spi2apb.v:68$17: $auto$alumacc.cc:512:replace_alu$1517
+  creating $alu cell for $flatten\u_apb_uart.\u_baud_gen.$add$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/baud_gen.v:35$71: $auto$alumacc.cc:512:replace_alu$1530
+  creating $alu cell for $flatten\u_apb_uart.\u_uart_rx.\u_datapath.$add$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/rx_datapath.v:85$218: $auto$alumacc.cc:512:replace_alu$1533
+  creating $alu cell for $flatten\u_apb_uart.\u_uart_rx.\u_datapath.$add$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/rx_datapath.v:96$222: $auto$alumacc.cc:512:replace_alu$1536
+  creating $alu cell for $flatten\u_apb_uart.\u_uart_rx.\u_datapath.$neg$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/rx_datapath.v:97$223: $auto$alumacc.cc:512:replace_alu$1539
+  creating $alu cell for $flatten\u_apb_uart.\u_uart_tx.\u_datapath.$add$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/tx_datapath.v:41$163: $auto$alumacc.cc:512:replace_alu$1542
+  creating $alu cell for $flatten\u_apb_uart.\u_uart_tx.\u_datapath.$add$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/tx_datapath.v:65$167: $auto$alumacc.cc:512:replace_alu$1545
+  creating $alu cell for $flatten\u_apb_uart.\u_uart_tx.\u_datapath.$sub$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/tx_datapath.v:35$156: $auto$alumacc.cc:512:replace_alu$1548
+  creating $alu cell for $flatten\u_spi2apb.$add$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/spi2apb.v:92$34: $auto$alumacc.cc:512:replace_alu$1551
+  created 13 $alu and 1 $macc cells.
+
+77. Executing SHARE pass (SAT-based resource sharing).
+
+78. Executing OPT_EXPR pass (perform const folding).
+Optimizing module tt_um_hust_apb_uart.
+
+79. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\tt_um_hust_apb_uart'.
+Computing hashes of 495 cells of `\tt_um_hust_apb_uart'.
+Finding duplicate cells in `\tt_um_hust_apb_uart'.
+Removed a total of 0 cells.
+
+80. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \tt_um_hust_apb_uart..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~203 debug messages>
+
+81. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \tt_um_hust_apb_uart.
+    New input vector for $reduce_and cell $auto$opt_dff.cc:252:make_patterns_logic$1330: { $flatten\u_spi2apb.$logic_and$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/spi2apb.v:91$33_Y $auto$rtlil.cc:3337:Not$1328 $auto$alumacc.cc:528:replace_alu$1490 }
+  Optimizing cells in module \tt_um_hust_apb_uart.
+Performed a total of 1 changes.
+
+82. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\tt_um_hust_apb_uart'.
+Computing hashes of 495 cells of `\tt_um_hust_apb_uart'.
+Finding duplicate cells in `\tt_um_hust_apb_uart'.
+Removed a total of 0 cells.
+
+83. Executing OPT_DFF pass (perform DFF optimizations).
+
+84. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \tt_um_hust_apb_uart..
+Removed 1 unused cells and 8 unused wires.
+<suppressed ~3 debug messages>
+
+85. Executing OPT_EXPR pass (perform const folding).
+Optimizing module tt_um_hust_apb_uart.
+
+86. Rerunning OPT passes. (Maybe there is more to do…)
+
+87. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \tt_um_hust_apb_uart..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~203 debug messages>
+
+88. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \tt_um_hust_apb_uart.
+Performed a total of 0 changes.
+
+89. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\tt_um_hust_apb_uart'.
+Computing hashes of 494 cells of `\tt_um_hust_apb_uart'.
+Finding duplicate cells in `\tt_um_hust_apb_uart'.
+Removed a total of 0 cells.
+
+90. Executing OPT_DFF pass (perform DFF optimizations).
+
+91. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \tt_um_hust_apb_uart..
+
+92. Executing OPT_EXPR pass (perform const folding).
+Optimizing module tt_um_hust_apb_uart.
+
+93. Executing MEMORY pass.
+
+93.1. Executing OPT_MEM pass (optimize memories).
+Performed a total of 0 transformations.
+
+93.2. Executing OPT_MEM_PRIORITY pass (removing unnecessary memory write priority relations).
+Performed a total of 0 transformations.
+
+93.3. Executing OPT_MEM_FEEDBACK pass (finding memory read-to-write feedback paths).
+
+93.4. Executing MEMORY_BMUX2ROM pass (converting muxes to ROMs).
+
+93.5. Executing MEMORY_DFF pass (merging $dff cells to $memrd).
+
+93.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \tt_um_hust_apb_uart..
+
+93.7. Executing MEMORY_SHARE pass (consolidating $memrd/$memwr cells).
+
+93.8. Executing OPT_MEM_WIDEN pass (optimize memories where all ports are wide).
+Performed a total of 0 transformations.
+
+93.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \tt_um_hust_apb_uart..
+
+93.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+94. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \tt_um_hust_apb_uart..
+
+95. Executing OPT_EXPR pass (perform const folding).
+Optimizing module tt_um_hust_apb_uart.
+<suppressed ~90 debug messages>
+
+96. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\tt_um_hust_apb_uart'.
+Computing hashes of 463 cells of `\tt_um_hust_apb_uart'.
+Finding duplicate cells in `\tt_um_hust_apb_uart'.
+Computing hashes of 456 cells of `\tt_um_hust_apb_uart'.
+Finding duplicate cells in `\tt_um_hust_apb_uart'.
+<suppressed ~21 debug messages>
+Removed a total of 7 cells.
+
+97. Executing OPT_DFF pass (perform DFF optimizations).
+
+98. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \tt_um_hust_apb_uart..
+Removed 0 unused cells and 58 unused wires.
+<suppressed ~1 debug messages>
+
+99. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+
+100. Executing OPT_EXPR pass (perform const folding).
+Optimizing module tt_um_hust_apb_uart.
+<suppressed ~2 debug messages>
+
+101. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\tt_um_hust_apb_uart'.
+Computing hashes of 456 cells of `\tt_um_hust_apb_uart'.
+Finding duplicate cells in `\tt_um_hust_apb_uart'.
+Removed a total of 0 cells.
+
+102. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \tt_um_hust_apb_uart..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~147 debug messages>
+
+103. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \tt_um_hust_apb_uart.
+    Consolidated identical input bits for $mux cell $flatten\u_apb_uart.\u_uart_rx.\u_controller.$ternary$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/rx_controller.v:58$239:
+      Old ports: A=2'10, B=2'00, Y=$auto$wreduce.cc:514:run$1480 [1:0]
+      New ports: A=1'1, B=1'0, Y=$auto$wreduce.cc:514:run$1480 [1]
+      New connections: $auto$wreduce.cc:514:run$1480 [0] = 1'0
+    Consolidated identical input bits for $mux cell $flatten\u_apb_uart.\u_uart_rx.\u_controller.$ternary$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/rx_controller.v:63$241:
+      Old ports: A=3'100, B=3'011, Y=$flatten\u_apb_uart.\u_uart_rx.\u_controller.$ternary$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/rx_controller.v:63$241_Y
+      New ports: A=2'10, B=2'01, Y={ $flatten\u_apb_uart.\u_uart_rx.\u_controller.$ternary$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/rx_controller.v:63$241_Y [2] $flatten\u_apb_uart.\u_uart_rx.\u_controller.$ternary$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/rx_controller.v:63$241_Y [0] }
+      New connections: $flatten\u_apb_uart.\u_uart_rx.\u_controller.$ternary$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/rx_controller.v:63$241_Y [1] = $flatten\u_apb_uart.\u_uart_rx.\u_controller.$ternary$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/rx_controller.v:63$241_Y [0]
+    New ctrl vector for $pmux cell $flatten\u_apb_uart.\u_uart_tx.\u_controller.$procmux$418: { \u_apb_uart.u_uart_tx.u_controller.state [3:2] \u_apb_uart.u_uart_tx.u_controller.state [5] }
+    Consolidated identical input bits for $mux cell $flatten\u_spi2apb.$procmux$725:
+      Old ports: A=0, B={ 16'0000000000000000 \prdata }, Y=$flatten\u_spi2apb.$0\read_data[31:0]
+      New ports: A=16'0000000000000000, B=\prdata, Y=$flatten\u_spi2apb.$0\read_data[31:0] [15:0]
+      New connections: $flatten\u_spi2apb.$0\read_data[31:0] [31:16] = 16'0000000000000000
+    Consolidated identical input bits for $mux cell $flatten\u_spi2apb.$ternary$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/spi2apb.v:73$25:
+      Old ports: A=4'0000, B=4'1111, Y={ \u_apb_uart.u_apb_slave.pstrb [3:2] \u_apb_uart.u_apb_regs.reg_wstrb [1:0] }
+      New ports: A=1'0, B=1'1, Y=\u_apb_uart.u_apb_regs.reg_wstrb [0]
+      New connections: { \u_apb_uart.u_apb_slave.pstrb [3:2] \u_apb_uart.u_apb_regs.reg_wstrb [1] } = { \u_apb_uart.u_apb_regs.reg_wstrb [0] \u_apb_uart.u_apb_regs.reg_wstrb [0] \u_apb_uart.u_apb_regs.reg_wstrb [0] }
+  Optimizing cells in module \tt_um_hust_apb_uart.
+    New input vector for $reduce_or cell $flatten\u_apb_uart.\u_apb_slave.$reduce_or$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/apb_slave.v:78$149: \u_apb_uart.u_apb_regs.reg_wstrb [0]
+    New input vector for $reduce_or cell $flatten\u_apb_uart.\u_apb_regs.$reduce_or$/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/apb_regs.v:57$85: \u_apb_uart.u_apb_regs.reg_wstrb [0]
+  Optimizing cells in module \tt_um_hust_apb_uart.
+Performed a total of 7 changes.
+
+104. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\tt_um_hust_apb_uart'.
+Computing hashes of 456 cells of `\tt_um_hust_apb_uart'.
+Finding duplicate cells in `\tt_um_hust_apb_uart'.
+Computing hashes of 452 cells of `\tt_um_hust_apb_uart'.
+Finding duplicate cells in `\tt_um_hust_apb_uart'.
+<suppressed ~12 debug messages>
+Removed a total of 4 cells.
+
+105. Executing OPT_SHARE pass.
+
+106. Executing OPT_DFF pass (perform DFF optimizations).
+
+107. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \tt_um_hust_apb_uart..
+Removed 0 unused cells and 4 unused wires.
+<suppressed ~1 debug messages>
+
+108. Executing OPT_EXPR pass (perform const folding).
+Optimizing module tt_um_hust_apb_uart.
+<suppressed ~3 debug messages>
+
+109. Rerunning OPT passes. (Maybe there is more to do…)
+
+110. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \tt_um_hust_apb_uart..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~144 debug messages>
+
+111. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \tt_um_hust_apb_uart.
+Performed a total of 0 changes.
+
+112. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\tt_um_hust_apb_uart'.
+Computing hashes of 450 cells of `\tt_um_hust_apb_uart'.
+Finding duplicate cells in `\tt_um_hust_apb_uart'.
+Removed a total of 0 cells.
+
+113. Executing OPT_SHARE pass.
+
+114. Executing OPT_DFF pass (perform DFF optimizations).
+Setting constant 0-bit at position 16 on $auto$ff.cc:337:slice$1365 ($adffe) from module tt_um_hust_apb_uart.
+Setting constant 0-bit at position 17 on $auto$ff.cc:337:slice$1365 ($adffe) from module tt_um_hust_apb_uart.
+Setting constant 0-bit at position 18 on $auto$ff.cc:337:slice$1365 ($adffe) from module tt_um_hust_apb_uart.
+Setting constant 0-bit at position 19 on $auto$ff.cc:337:slice$1365 ($adffe) from module tt_um_hust_apb_uart.
+Setting constant 0-bit at position 20 on $auto$ff.cc:337:slice$1365 ($adffe) from module tt_um_hust_apb_uart.
+Setting constant 0-bit at position 21 on $auto$ff.cc:337:slice$1365 ($adffe) from module tt_um_hust_apb_uart.
+Setting constant 0-bit at position 22 on $auto$ff.cc:337:slice$1365 ($adffe) from module tt_um_hust_apb_uart.
+Setting constant 0-bit at position 23 on $auto$ff.cc:337:slice$1365 ($adffe) from module tt_um_hust_apb_uart.
+Setting constant 0-bit at position 24 on $auto$ff.cc:337:slice$1365 ($adffe) from module tt_um_hust_apb_uart.
+Setting constant 0-bit at position 25 on $auto$ff.cc:337:slice$1365 ($adffe) from module tt_um_hust_apb_uart.
+Setting constant 0-bit at position 26 on $auto$ff.cc:337:slice$1365 ($adffe) from module tt_um_hust_apb_uart.
+Setting constant 0-bit at position 27 on $auto$ff.cc:337:slice$1365 ($adffe) from module tt_um_hust_apb_uart.
+Setting constant 0-bit at position 28 on $auto$ff.cc:337:slice$1365 ($adffe) from module tt_um_hust_apb_uart.
+Setting constant 0-bit at position 29 on $auto$ff.cc:337:slice$1365 ($adffe) from module tt_um_hust_apb_uart.
+Setting constant 0-bit at position 30 on $auto$ff.cc:337:slice$1365 ($adffe) from module tt_um_hust_apb_uart.
+Setting constant 0-bit at position 31 on $auto$ff.cc:337:slice$1365 ($adffe) from module tt_um_hust_apb_uart.
+
+115. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \tt_um_hust_apb_uart..
+Removed 0 unused cells and 2 unused wires.
+<suppressed ~1 debug messages>
+
+116. Executing OPT_EXPR pass (perform const folding).
+Optimizing module tt_um_hust_apb_uart.
+
+117. Rerunning OPT passes. (Maybe there is more to do…)
+
+118. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \tt_um_hust_apb_uart..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~144 debug messages>
+
+119. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \tt_um_hust_apb_uart.
+Performed a total of 0 changes.
+
+120. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\tt_um_hust_apb_uart'.
+Computing hashes of 450 cells of `\tt_um_hust_apb_uart'.
+Finding duplicate cells in `\tt_um_hust_apb_uart'.
+Removed a total of 0 cells.
+
+121. Executing OPT_SHARE pass.
+
+122. Executing OPT_DFF pass (perform DFF optimizations).
+
+123. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \tt_um_hust_apb_uart..
+
+124. Executing OPT_EXPR pass (perform const folding).
+Optimizing module tt_um_hust_apb_uart.
+
+125. Executing TECHMAP pass (map to technology primitives).
+
+125.1. Executing Verilog-2005 frontend: /nix/store/f1q0w7rd0a4ny4hqvfxlhs4cmariidcy-yosys-0.62/bin/../share/yosys/techmap.v
+Parsing Verilog input from `/nix/store/f1q0w7rd0a4ny4hqvfxlhs4cmariidcy-yosys-0.62/bin/../share/yosys/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu_brent_kung'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `$__div_mod_u'.
+Generating RTLIL representation for module `$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_pmux'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Generating RTLIL representation for module `$connect'.
+Generating RTLIL representation for module `$input_port'.
+Successfully finished Verilog frontend.
+
+125.2. Continuing TECHMAP pass.
+Using extmapper simplemap for cells of type $adffe.
+Using extmapper simplemap for cells of type $not.
+Using template $paramod$32efbfac1c4dc57230cf86180788fdfd12e3b511\_90_alu for cells of type $alu.
+Using template $paramod$32a7b7b86c07519b7537abc18e96f0331f97914d\_90_alu for cells of type $alu.
+Using template $paramod$3ef7d3dd227da7627a99c5e5a6a4deb817573e39\_90_alu for cells of type $alu.
+Using template $paramod$025d767fc934a3e7d59a671de523743ebaa07759\_90_alu for cells of type $alu.
+Using template $paramod$8f780356cb6cdb52f6a744190131b65634639c4e\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $reduce_or.
+Using extmapper simplemap for cells of type $or.
+Using extmapper simplemap for cells of type $reduce_and.
+Using template $paramod$649fc39eef2451024566705288528c8671211199\_90_alu for cells of type $alu.
+Using template $paramod$b85fbb3374a1d9ba7ee4f4d6323c30f939df3ada\_90_alu for cells of type $alu.
+Using template $paramod$ba698a254f9a5947e85cbe7beae6b161eefc5386\_90_alu for cells of type $alu.
+Using template $paramod$78e969f2586efcf3a5b0b0440bcca0db83d5cca2\_90_alu for cells of type $alu.
+Using template $paramod$68eb2ee261b49d479fb9d9ec0659e1d20891082b\_90_alu for cells of type $alu.
+Using extmapper maccmap for cells of type $macc_v2.
+  add \u_apb_uart.u_apb_regs.div_int (12 bits, unsigned)
+  add \u_apb_uart.u_baud_gen.frac_sum [4] (1 bits, unsigned)
+  add 13'1111111111111 (13 bits, unsigned)
+  packed 1 (1) bits / 1 words into adder tree
+Using extmapper simplemap for cells of type $reduce_bool.
+Using extmapper simplemap for cells of type $ne.
+Using extmapper simplemap for cells of type $and.
+Using extmapper simplemap for cells of type $logic_not.
+Using extmapper simplemap for cells of type $eq.
+Using extmapper simplemap for cells of type $adff.
+Using extmapper simplemap for cells of type $mux.
+Using template $paramod$521ce43182eecb9f60c72393a788160d2c356bf5\_90_pmux for cells of type $pmux.
+Using extmapper simplemap for cells of type $logic_and.
+Using template $paramod$constmap:c8dceeffab8fca79e8655d89d0804329d62ec4a3$paramod$91635ec743055fba51fafa061dfe48d7768a01e2\_90_shift_shiftx for cells of type $shiftx.
+Using extmapper simplemap for cells of type $logic_or.
+Using template $paramod$56f7ce6d87f8add68ca646dc02d7695a3189f8e5\_90_pmux for cells of type $pmux.
+Using extmapper simplemap for cells of type $reduce_xor.
+Using template $paramod$constmap:9d7c541a436e2c9bb59914d3a53cc61c099f37b0$paramod$40ccfd5a7f1418017a9af25543d0c43a198b5946\_90_shift_shiftx for cells of type $shift.
+Analyzing pattern of constant bits for this cell:
+  Constant input on bit 0 of port A: 1'1
+Creating constmapped module `$paramod$constmap:82d13b1faa4b21cb1487e5b4ddefba1164cb15a1$paramod$40ccfd5a7f1418017a9af25543d0c43a198b5946\_90_shift_shiftx'.
+
+125.37. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module $paramod$constmap:82d13b1faa4b21cb1487e5b4ddefba1164cb15a1$paramod$40ccfd5a7f1418017a9af25543d0c43a198b5946\_90_shift_shiftx..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+    dead port 2/2 on $mux $procmux$2821.
+    dead port 2/2 on $mux $procmux$2815.
+    dead port 2/2 on $mux $procmux$2809.
+Removed 3 multiplexer ports.
+<suppressed ~1246 debug messages>
+
+125.38. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod$constmap:82d13b1faa4b21cb1487e5b4ddefba1164cb15a1$paramod$40ccfd5a7f1418017a9af25543d0c43a198b5946\_90_shift_shiftx.
+<suppressed ~2 debug messages>
+Removed 0 unused cells and 9 unused wires.
+Using template $paramod$constmap:82d13b1faa4b21cb1487e5b4ddefba1164cb15a1$paramod$40ccfd5a7f1418017a9af25543d0c43a198b5946\_90_shift_shiftx for cells of type $shift.
+Using template $paramod$d629d85c8826a74239b9178d1930215a43b0ceb0\_90_pmux for cells of type $pmux.
+Using extmapper simplemap for cells of type $xor.
+Using template $paramod$constmap:ee5af906ae0d3d414c6a0471604c553ef70c8e09$paramod$92adee9538f2381d8e5006822c900eb986d754e8\_90_shift_shiftx for cells of type $shiftx.
+Using template $paramod$constmap:41e002fbde7be7d146652154802bc2e6110d6be4$paramod$983e787cfb618316b2ac54b3bce993f1d2bed0cf\_90_shift_ops_shr_shl_sshl_sshr for cells of type $shr.
+Using template $paramod$fb2ccc7567b9f572f99303d62bd705e69acf8cd5\_90_pmux for cells of type $pmux.
+Using template $paramod$a285b5a57fe61eabc57c91b8c412748ee1151a85\_90_pmux for cells of type $pmux.
+Using template $paramod$2780480d52179e2db572a6e5133edf36e733d32e\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $pos.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000100 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000100 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000011 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000011 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000110 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000110 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000010 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000010 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000101 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000101 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000001100 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000001100 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000001101 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000001101 for cells of type $lcu.
+No more expansions possible.
+<suppressed ~1857 debug messages>
+
+126. Executing OPT_EXPR pass (perform const folding).
+Optimizing module tt_um_hust_apb_uart.
+<suppressed ~1542 debug messages>
+
+127. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\tt_um_hust_apb_uart'.
+Computing hashes of 2072 cells of `\tt_um_hust_apb_uart'.
+Finding duplicate cells in `\tt_um_hust_apb_uart'.
+Computing hashes of 1921 cells of `\tt_um_hust_apb_uart'.
+Finding duplicate cells in `\tt_um_hust_apb_uart'.
+Computing hashes of 1877 cells of `\tt_um_hust_apb_uart'.
+Finding duplicate cells in `\tt_um_hust_apb_uart'.
+Computing hashes of 1852 cells of `\tt_um_hust_apb_uart'.
+Finding duplicate cells in `\tt_um_hust_apb_uart'.
+Computing hashes of 1836 cells of `\tt_um_hust_apb_uart'.
+Finding duplicate cells in `\tt_um_hust_apb_uart'.
+<suppressed ~708 debug messages>
+Removed a total of 236 cells.
+
+128. Executing OPT_DFF pass (perform DFF optimizations).
+
+129. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \tt_um_hust_apb_uart..
+Removed 458 unused cells and 1044 unused wires.
+<suppressed ~459 debug messages>
+
+130. Executing OPT_EXPR pass (perform const folding).
+Optimizing module tt_um_hust_apb_uart.
+<suppressed ~4 debug messages>
+
+131. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\tt_um_hust_apb_uart'.
+Computing hashes of 1374 cells of `\tt_um_hust_apb_uart'.
+Finding duplicate cells in `\tt_um_hust_apb_uart'.
+Removed a total of 0 cells.
+
+132. Executing OPT_DFF pass (perform DFF optimizations).
+
+133. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \tt_um_hust_apb_uart..
+
+134. Executing ABC pass (technology mapping using ABC).
+
+134.1. Extracting gate netlist of module `\tt_um_hust_apb_uart' to `<abc-temp-dir>/input.blif'..
+Replacing 18 occurrences of constant undef bits with constant zero bits
+
+134.1.1. Executed ABC.
+Extracted 1161 gates and 1361 wires to a netlist network with 197 inputs and 182 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library /tmp/yosys-abc-Vkq5LW/stdcells.genlib 
+ABC: + strash 
+ABC: + dretime 
+ABC: + map 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+134.1.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:       38
+ABC RESULTS:            ANDNOT cells:      329
+ABC RESULTS:               MUX cells:       67
+ABC RESULTS:              NAND cells:       41
+ABC RESULTS:               NOR cells:       70
+ABC RESULTS:               NOT cells:       48
+ABC RESULTS:                OR cells:      285
+ABC RESULTS:             ORNOT cells:       69
+ABC RESULTS:              XNOR cells:       18
+ABC RESULTS:               XOR cells:       61
+ABC RESULTS:        internal signals:      982
+ABC RESULTS:           input signals:      197
+ABC RESULTS:          output signals:      182
+Removing temp directory.
+Removing global temp directory.
+
+135. Executing OPT pass (performing simple optimizations).
+
+135.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module tt_um_hust_apb_uart.
+<suppressed ~40 debug messages>
+
+135.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\tt_um_hust_apb_uart'.
+Computing hashes of 1239 cells of `\tt_um_hust_apb_uart'.
+Finding duplicate cells in `\tt_um_hust_apb_uart'.
+Computing hashes of 1233 cells of `\tt_um_hust_apb_uart'.
+Finding duplicate cells in `\tt_um_hust_apb_uart'.
+<suppressed ~18 debug messages>
+Removed a total of 6 cells.
+
+135.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+135.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \tt_um_hust_apb_uart..
+Removed 3 unused cells and 892 unused wires.
+<suppressed ~116 debug messages>
+
+135.5. Finished fast OPT passes.
+
+136. Executing HIERARCHY pass (managing design hierarchy).
+
+136.1. Analyzing design hierarchy..
+Top module:  \tt_um_hust_apb_uart
+
+136.2. Analyzing design hierarchy..
+Top module:  \tt_um_hust_apb_uart
+Removed 0 unused modules.
+
+137. Executing CHECK pass (checking for obvious problems).
+Checking module tt_um_hust_apb_uart...
+Found and reported 0 problems.
+
+138. Printing statistics.
+
+=== tt_um_hust_apb_uart ===
+
+        +----------Local Count, excluding submodules.
+        | 
+     1205 wires
+     1970 wire bits
+      191 public wires
+      955 public wire bits
+        8 ports
+       43 port bits
+     1230 cells
+      329   $_ANDNOT_
+       37   $_AND_
+        9   $_DFFE_PN0N_
+      131   $_DFFE_PN0P_
+        3   $_DFFE_PN1N_
+        4   $_DFFE_PN1P_
+       46   $_DFF_PN0_
+        9   $_DFF_PN1_
+       67   $_MUX_
+       41   $_NAND_
+       68   $_NOR_
+       45   $_NOT_
+       69   $_ORNOT_
+      282   $_OR_
+       18   $_XNOR_
+       61   $_XOR_
+       11   $scopeinfo
+
+139. Executing OPT pass (performing simple optimizations).
+
+139.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module tt_um_hust_apb_uart.
+
+139.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\tt_um_hust_apb_uart'.
+Computing hashes of 1230 cells of `\tt_um_hust_apb_uart'.
+Finding duplicate cells in `\tt_um_hust_apb_uart'.
+Removed a total of 0 cells.
+
+139.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \tt_um_hust_apb_uart..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+139.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \tt_um_hust_apb_uart.
+Performed a total of 0 changes.
+
+139.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\tt_um_hust_apb_uart'.
+Computing hashes of 1230 cells of `\tt_um_hust_apb_uart'.
+Finding duplicate cells in `\tt_um_hust_apb_uart'.
+Removed a total of 0 cells.
+
+139.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+139.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \tt_um_hust_apb_uart..
+
+139.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module tt_um_hust_apb_uart.
+
+139.9. Finished fast OPT passes. (There is nothing left to do.)
+
+140. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \tt_um_hust_apb_uart..
+Removed 11 unused cells and 122 unused wires.
+<suppressed ~133 debug messages>
+{
+   "creator": "Yosys 0.62 (git sha1 7326bb7d6641500ecb285c291a54a662cb1e76cf, clang++ 21.1.2 -fPIC -O3)",
+   "invocation": "stat -json -liberty /home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/runs/wokwi/tmp/3588174cdcee49669eff1ca61508d2d0.lib ",
+   "modules": {
+      "\\tt_um_hust_apb_uart": {
+         "num_wires":         1083,
+         "num_wire_bits":     1304,
+         "num_pub_wires":     69,
+         "num_pub_wire_bits": 289,
+         "num_ports":         8,
+         "num_port_bits":     43,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         1219,
+         "num_submodules":       0,
+         "num_cells_by_type": {
+            "$_ANDNOT_": 329,
+            "$_AND_": 37,
+            "$_DFFE_PN0N_": 9,
+            "$_DFFE_PN0P_": 131,
+            "$_DFFE_PN1N_": 3,
+            "$_DFFE_PN1P_": 4,
+            "$_DFF_PN0_": 46,
+            "$_DFF_PN1_": 9,
+            "$_MUX_": 67,
+            "$_NAND_": 41,
+            "$_NOR_": 68,
+            "$_NOT_": 45,
+            "$_ORNOT_": 69,
+            "$_OR_": 282,
+            "$_XNOR_": 18,
+            "$_XOR_": 61
+         }
+      }
+   },
+      "design": {
+         "num_wires":         1083,
+         "num_wire_bits":     1304,
+         "num_pub_wires":     69,
+         "num_pub_wire_bits": 289,
+         "num_ports":         8,
+         "num_port_bits":     43,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         1219,
+         "num_submodules":       0,
+         "num_cells_by_type": {
+            "$_ANDNOT_": 329,
+            "$_AND_": 37,
+            "$_DFFE_PN0N_": 9,
+            "$_DFFE_PN0P_": 131,
+            "$_DFFE_PN1N_": 3,
+            "$_DFFE_PN1P_": 4,
+            "$_DFF_PN0_": 46,
+            "$_DFF_PN1_": 9,
+            "$_MUX_": 67,
+            "$_NAND_": 41,
+            "$_NOR_": 68,
+            "$_NOT_": 45,
+            "$_ORNOT_": 69,
+            "$_OR_": 282,
+            "$_XNOR_": 18,
+            "$_XOR_": 61
+         }
+      }
+}
+
+141. Printing statistics.
+
+=== tt_um_hust_apb_uart ===
+
+        +----------Local Count, excluding submodules.
+        | 
+     1083 wires
+     1304 wire bits
+       69 public wires
+      289 public wire bits
+        8 ports
+       43 port bits
+     1219 cells
+      329   $_ANDNOT_
+       37   $_AND_
+        9   $_DFFE_PN0N_
+      131   $_DFFE_PN0P_
+        3   $_DFFE_PN1N_
+        4   $_DFFE_PN1P_
+       46   $_DFF_PN0_
+        9   $_DFF_PN1_
+       67   $_MUX_
+       41   $_NAND_
+       68   $_NOR_
+       45   $_NOT_
+       69   $_ORNOT_
+      282   $_OR_
+       18   $_XNOR_
+       61   $_XOR_
+
+   Area for cell type $_ANDNOT_ is unknown!
+   Area for cell type $_AND_ is unknown!
+   Area for cell type $_DFFE_PN0N_ is unknown!
+   Area for cell type $_DFFE_PN0P_ is unknown!
+   Area for cell type $_DFFE_PN1N_ is unknown!
+   Area for cell type $_DFFE_PN1P_ is unknown!
+   Area for cell type $_DFF_PN0_ is unknown!
+   Area for cell type $_DFF_PN1_ is unknown!
+   Area for cell type $_MUX_ is unknown!
+   Area for cell type $_NAND_ is unknown!
+   Area for cell type $_NOR_ is unknown!
+   Area for cell type $_NOT_ is unknown!
+   Area for cell type $_ORNOT_ is unknown!
+   Area for cell type $_OR_ is unknown!
+   Area for cell type $_XNOR_ is unknown!
+   Area for cell type $_XOR_ is unknown!
+
+[INFO] Applying tri-state buffer mapping from '/home/runner/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.tech/openlane/sky130_fd_sc_hd/tribuff_map.v'…
+
+142. Executing TECHMAP pass (map to technology primitives).
+
+142.1. Executing Verilog-2005 frontend: /home/runner/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.tech/openlane/sky130_fd_sc_hd/tribuff_map.v
+Parsing Verilog input from `/home/runner/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.tech/openlane/sky130_fd_sc_hd/tribuff_map.v' to AST representation.
+Generating RTLIL representation for module `$_TBUF_'.
+Successfully finished Verilog frontend.
+
+142.2. Continuing TECHMAP pass.
+No more expansions possible.
+<suppressed ~3 debug messages>
+
+143. Executing SIMPLEMAP pass (map simple cells to gate primitives).
+[INFO] Applying latch mapping from '/home/runner/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.tech/openlane/sky130_fd_sc_hd/latch_map.v'…
+
+144. Executing TECHMAP pass (map to technology primitives).
+
+144.1. Executing Verilog-2005 frontend: /home/runner/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.tech/openlane/sky130_fd_sc_hd/latch_map.v
+Parsing Verilog input from `/home/runner/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.tech/openlane/sky130_fd_sc_hd/latch_map.v' to AST representation.
+Generating RTLIL representation for module `$_DLATCH_P_'.
+Generating RTLIL representation for module `$_DLATCH_N_'.
+Successfully finished Verilog frontend.
+
+144.2. Continuing TECHMAP pass.
+No more expansions possible.
+<suppressed ~4 debug messages>
+
+145. Executing SIMPLEMAP pass (map simple cells to gate primitives).
+
+146. Executing DFFLIBMAP pass (mapping DFF cells to sequential cells from liberty file).
+  cell sky130_fd_sc_hd__dfxtp_2 (noninv, pins=3, area=21.27) is a direct match for cell type $_DFF_P_.
+  cell sky130_fd_sc_hd__dfrtp_2 (noninv, pins=4, area=26.28) is a direct match for cell type $_DFF_PN0_.
+  cell sky130_fd_sc_hd__dfstp_2 (noninv, pins=4, area=26.28) is a direct match for cell type $_DFF_PN1_.
+  cell sky130_fd_sc_hd__dfbbn_2 (noninv, pins=6, area=35.03) is a direct match for cell type $_DFFSR_NNN_.
+  final dff cell mappings:
+    unmapped dff cell: $_DFF_N_
+    \sky130_fd_sc_hd__dfxtp_2 _DFF_P_ (.CLK( C), .D( D), .Q( Q));
+    unmapped dff cell: $_DFF_NN0_
+    unmapped dff cell: $_DFF_NN1_
+    unmapped dff cell: $_DFF_NP0_
+    unmapped dff cell: $_DFF_NP1_
+    \sky130_fd_sc_hd__dfrtp_2 _DFF_PN0_ (.CLK( C), .D( D), .Q( Q), .RESET_B( R));
+    \sky130_fd_sc_hd__dfstp_2 _DFF_PN1_ (.CLK( C), .D( D), .Q( Q), .SET_B( R));
+    unmapped dff cell: $_DFF_PP0_
+    unmapped dff cell: $_DFF_PP1_
+    unmapped dff cell: $_DFFE_NN_
+    unmapped dff cell: $_DFFE_NP_
+    unmapped dff cell: $_DFFE_PN_
+    unmapped dff cell: $_DFFE_PP_
+    \sky130_fd_sc_hd__dfbbn_2 _DFFSR_NNN_ (.CLK_N( C), .D( D), .Q( Q), .Q_N(~Q), .RESET_B( R), .SET_B( S));
+    unmapped dff cell: $_DFFSR_NNP_
+    unmapped dff cell: $_DFFSR_NPN_
+    unmapped dff cell: $_DFFSR_NPP_
+    unmapped dff cell: $_DFFSR_PNN_
+    unmapped dff cell: $_DFFSR_PNP_
+    unmapped dff cell: $_DFFSR_PPN_
+    unmapped dff cell: $_DFFSR_PPP_
+
+146.1. Executing DFFLEGALIZE pass (convert FFs to types supported by the target).
+Mapping DFF cells in module `\tt_um_hust_apb_uart':
+  mapped 186 $_DFF_PN0_ cells to \sky130_fd_sc_hd__dfrtp_2 cells.
+  mapped 16 $_DFF_PN1_ cells to \sky130_fd_sc_hd__dfstp_2 cells.
+{
+   "creator": "Yosys 0.62 (git sha1 7326bb7d6641500ecb285c291a54a662cb1e76cf, clang++ 21.1.2 -fPIC -O3)",
+   "invocation": "stat -json -liberty /home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/runs/wokwi/tmp/3588174cdcee49669eff1ca61508d2d0.lib ",
+   "modules": {
+      "\\tt_um_hust_apb_uart": {
+         "num_wires":         1230,
+         "num_wire_bits":     1451,
+         "num_pub_wires":     69,
+         "num_pub_wire_bits": 289,
+         "num_ports":         8,
+         "num_port_bits":     43,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         1366,
+         "num_submodules":       0,
+         "area":              5307.590400,
+         "sequential_area":    5307.590400,
+         "num_cells_by_type": {
+            "$_ANDNOT_": 329,
+            "$_AND_": 37,
+            "$_MUX_": 214,
+            "$_NAND_": 41,
+            "$_NOR_": 68,
+            "$_NOT_": 45,
+            "$_ORNOT_": 69,
+            "$_OR_": 282,
+            "$_XNOR_": 18,
+            "$_XOR_": 61,
+            "sky130_fd_sc_hd__dfrtp_2": 186,
+            "sky130_fd_sc_hd__dfstp_2": 16
+         }
+      }
+   },
+      "design": {
+         "num_wires":         1230,
+         "num_wire_bits":     1451,
+         "num_pub_wires":     69,
+         "num_pub_wire_bits": 289,
+         "num_ports":         8,
+         "num_port_bits":     43,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         1366,
+         "num_submodules":       0,
+         "area":              5307.590400,
+         "sequential_area":    5307.590400,
+         "num_cells_by_type": {
+            "$_ANDNOT_": 329,
+            "$_AND_": 37,
+            "$_MUX_": 214,
+            "$_NAND_": 41,
+            "$_NOR_": 68,
+            "$_NOT_": 45,
+            "$_ORNOT_": 69,
+            "$_OR_": 282,
+            "$_XNOR_": 18,
+            "$_XOR_": 61,
+            "sky130_fd_sc_hd__dfrtp_2": 186,
+            "sky130_fd_sc_hd__dfstp_2": 16
+         }
+      }
+}
+
+147. Printing statistics.
+
+=== tt_um_hust_apb_uart ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+     1230        - wires
+     1451        - wire bits
+       69        - public wires
+      289        - public wire bits
+        8        - ports
+       43        - port bits
+     1366  5307.59 cells
+      329        -   $_ANDNOT_
+       37        -   $_AND_
+      214        -   $_MUX_
+       41        -   $_NAND_
+       68        -   $_NOR_
+       45        -   $_NOT_
+       69        -   $_ORNOT_
+      282        -   $_OR_
+       18        -   $_XNOR_
+       61        -   $_XOR_
+      186 4.89E+03   sky130_fd_sc_hd__dfrtp_2
+       16  420.403   sky130_fd_sc_hd__dfstp_2
+
+   Area for cell type $_ANDNOT_ is unknown!
+   Area for cell type $_AND_ is unknown!
+   Area for cell type $_MUX_ is unknown!
+   Area for cell type $_NAND_ is unknown!
+   Area for cell type $_NOR_ is unknown!
+   Area for cell type $_NOT_ is unknown!
+   Area for cell type $_ORNOT_ is unknown!
+   Area for cell type $_OR_ is unknown!
+   Area for cell type $_XNOR_ is unknown!
+   Area for cell type $_XOR_ is unknown!
+
+   Chip area for module '\tt_um_hust_apb_uart': 5307.590400
+     of which used for sequential elements: 5307.590400 (100.00%)
+
+[INFO] Using generated ABC script '/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/runs/wokwi/06-yosys-synthesis/AREA_0.abc'…
+
+148. Executing ABC pass (technology mapping using ABC).
+
+148.1. Extracting gate netlist of module `\tt_um_hust_apb_uart' to `/tmp/yosys-abc-uy0Zs4/input.blif'..
+
+148.1.1. Executed ABC.
+Extracted 1164 gates and 1362 wires to a netlist network with 198 inputs and 193 outputs.
+Running ABC script: /tmp/yosys-abc-uy0Zs4/abc.script
+ABC: ======== ABC command line "source /tmp/yosys-abc-uy0Zs4/abc.script"
+ABC: + read_blif /tmp/yosys-abc-uy0Zs4/input.blif 
+ABC: + read_lib -w /home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/runs/wokwi/tmp/3588174cdcee49669eff1ca61508d2d0.lib 
+ABC: Parsing finished successfully.  Parsing time =     0.03 sec
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfbbn_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfrbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfrtp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfrtp_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfsbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfstp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfstp_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfxbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfxtp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfxtp_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxtn_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxtn_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxtn_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxtp_1".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__ebufn_2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__ebufn_4".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__ebufn_8".
+ABC: Library "sky130_fd_sc_hd__tt_025C_1v80" from "/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/runs/wokwi/tmp/3588174cdcee49669eff1ca61508d2d0.lib" has 175 cells (17 skipped: 14 seq; 3 tri-state; 0 no func; 0 dont_use; 0 with 2 outputs; 0 with 3+ outputs).  Time =     0.05 sec
+ABC: Memory =    9.54 MB. Time =     0.05 sec
+ABC: Warning: Detected 2 multi-output cells (for example, "sky130_fd_sc_hd__fa_1").
+ABC: + read_constr -v /home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/runs/wokwi/06-yosys-synthesis/synthesis.abc.sdc 
+ABC: Setting driving cell to be "sky130_fd_sc_hd__inv_2/Y".
+ABC: Setting output load to be 33.442001.
+ABC: + source /home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/runs/wokwi/06-yosys-synthesis/AREA_0.abc 
+ABC: Error: The network is combinational.
+ABC: Cannot find the default PI driving cell (sky130_fd_sc_hd__inv_2/Y) in the library.
+ABC: WireLoad = "none"  Gates =    602 (  4.3 %)   Cap = 14.2 ff (  3.4 %)   Area =     5631.65 ( 84.9 %)   Delay =  4209.38 ps  (  8.5 %)               
+ABC: Path  0 --      61 : 0    4 pi                        A =   0.00  Df =   0.0   -0.0 ps  S =   0.0 ps  Cin =  0.0 ff  Cout =  10.0 ff  Cmax =   0.0 ff  G =    0  
+ABC: Path  1 --     562 : 2    3 sky130_fd_sc_hd__or2_2    A =   6.26  Df = 295.5 -193.9 ps  S =  70.5 ps  Cin =  1.5 ff  Cout =   8.7 ff  Cmax = 299.4 ff  G =  563  
+ABC: Path  2 --     564 : 4    2 sky130_fd_sc_hd__a31o_2   A =   8.76  Df = 570.6 -285.2 ps  S =  80.5 ps  Cin =  2.4 ff  Cout =  10.9 ff  Cmax = 271.9 ff  G =  451  
+ABC: Path  3 --     565 : 3    4 sky130_fd_sc_hd__a21bo_2  A =  10.01  Df = 825.7 -350.0 ps  S = 113.3 ps  Cin =  2.0 ff  Cout =  19.0 ff  Cmax = 288.4 ff  G =  896  
+ABC: Path  4 --     570 : 5    5 sky130_fd_sc_hd__a2111o_2 A =  12.51  Df =1300.7 -626.8 ps  S = 102.5 ps  Cin =  2.4 ff  Cout =  17.9 ff  Cmax = 324.1 ff  G =  703  
+ABC: Path  5 --     573 : 4    2 sky130_fd_sc_hd__or4_2    A =   8.76  Df =1981.4-1146.3 ps  S = 141.8 ps  Cin =  1.5 ff  Cout =  13.2 ff  Cmax = 310.4 ff  G =  840  
+ABC: Path  6 --     600 : 2    1 sky130_fd_sc_hd__nor2_2   A =   6.26  Df =2135.6-1251.0 ps  S = 128.9 ps  Cin =  4.4 ff  Cout =   9.0 ff  Cmax = 141.9 ff  G =  196  
+ABC: Path  7 --     604 : 2    2 sky130_fd_sc_hd__xnor2_2  A =  16.27  Df =2298.8-1274.9 ps  S = 115.0 ps  Cin =  8.5 ff  Cout =   4.1 ff  Cmax = 121.8 ff  G =   44  
+ABC: Path  8 --     623 : 4    1 sky130_fd_sc_hd__or4_2    A =   8.76  Df =2937.0 -496.6 ps  S =  90.9 ps  Cin =  1.5 ff  Cout =   1.6 ff  Cmax = 310.4 ff  G =  100  
+ABC: Path  9 --     626 : 4    3 sky130_fd_sc_hd__or4_2    A =   8.76  Df =3581.1 -485.3 ps  S = 119.0 ps  Cin =  1.5 ff  Cout =   7.8 ff  Cmax = 310.4 ff  G =  494  
+ABC: Path 10 --     627 : 2   15 sky130_fd_sc_hd__and2_2   A =   7.51  Df =3856.4 -413.7 ps  S = 152.8 ps  Cin =  1.5 ff  Cout =  27.0 ff  Cmax = 303.0 ff  G = 1773  
+ABC: Path 11 --     810 : 4    1 sky130_fd_sc_hd__a22o_2   A =  10.01  Df =4209.4 -213.5 ps  S = 179.8 ps  Cin =  2.3 ff  Cout =  33.4 ff  Cmax = 301.2 ff  G = 1424  
+ABC: Start-point = pi60 (\u_apb_uart.u_baud_gen.acc [1]).  End-point = po108 ($auto$rtlil.cc:3583:MuxGate$7110).
+ABC: netlist                       : i/o =  198/  193  lat =    0  nd =   602  edge =   1805  area =5632.40  delay =11.00  lev = 11
+ABC: + write_blif /tmp/yosys-abc-uy0Zs4/output.blif 
+
+148.1.2. Re-integrating ABC results.
+ABC RESULTS:   sky130_fd_sc_hd__a2111o_2 cells:        3
+ABC RESULTS:   sky130_fd_sc_hd__a2111oi_2 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__a211o_2 cells:        8
+ABC RESULTS:   sky130_fd_sc_hd__a21bo_2 cells:        4
+ABC RESULTS:   sky130_fd_sc_hd__a21boi_2 cells:        3
+ABC RESULTS:   sky130_fd_sc_hd__a21o_2 cells:       31
+ABC RESULTS:   sky130_fd_sc_hd__a21oi_2 cells:        9
+ABC RESULTS:   sky130_fd_sc_hd__a221o_2 cells:        8
+ABC RESULTS:   sky130_fd_sc_hd__a22o_2 cells:       83
+ABC RESULTS:   sky130_fd_sc_hd__a22oi_2 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__a2bb2o_2 cells:        7
+ABC RESULTS:   sky130_fd_sc_hd__a311o_2 cells:        3
+ABC RESULTS:   sky130_fd_sc_hd__a311oi_2 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__a31o_2 cells:       10
+ABC RESULTS:   sky130_fd_sc_hd__a31oi_2 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__a32o_2 cells:        7
+ABC RESULTS:   sky130_fd_sc_hd__a41o_2 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__and2_2 cells:       50
+ABC RESULTS:   sky130_fd_sc_hd__and2b_2 cells:        6
+ABC RESULTS:   sky130_fd_sc_hd__and3_2 cells:       26
+ABC RESULTS:   sky130_fd_sc_hd__and3b_2 cells:       12
+ABC RESULTS:   sky130_fd_sc_hd__and4_2 cells:        4
+ABC RESULTS:   sky130_fd_sc_hd__and4b_2 cells:        2
+ABC RESULTS:   sky130_fd_sc_hd__and4bb_2 cells:        4
+ABC RESULTS:   sky130_fd_sc_hd__inv_2 cells:       26
+ABC RESULTS:   sky130_fd_sc_hd__mux2_1 cells:       62
+ABC RESULTS:   sky130_fd_sc_hd__mux4_2 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__nand2_2 cells:       33
+ABC RESULTS:   sky130_fd_sc_hd__nand2b_2 cells:        2
+ABC RESULTS:   sky130_fd_sc_hd__nand3_2 cells:        4
+ABC RESULTS:   sky130_fd_sc_hd__nand3b_2 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__nor2_2 cells:       28
+ABC RESULTS:   sky130_fd_sc_hd__nor3_2 cells:        5
+ABC RESULTS:   sky130_fd_sc_hd__nor3b_2 cells:        2
+ABC RESULTS:   sky130_fd_sc_hd__nor4_2 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__nor4b_2 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__o2111a_2 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__o211a_2 cells:        6
+ABC RESULTS:   sky130_fd_sc_hd__o21a_2 cells:        7
+ABC RESULTS:   sky130_fd_sc_hd__o21ai_2 cells:       12
+ABC RESULTS:   sky130_fd_sc_hd__o21bai_2 cells:        2
+ABC RESULTS:   sky130_fd_sc_hd__o221ai_2 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__o22a_2 cells:        8
+ABC RESULTS:   sky130_fd_sc_hd__o311a_2 cells:        8
+ABC RESULTS:   sky130_fd_sc_hd__o31a_2 cells:        3
+ABC RESULTS:   sky130_fd_sc_hd__o31ai_2 cells:        2
+ABC RESULTS:   sky130_fd_sc_hd__o32a_2 cells:        2
+ABC RESULTS:   sky130_fd_sc_hd__or2_2 cells:       27
+ABC RESULTS:   sky130_fd_sc_hd__or3_2 cells:       12
+ABC RESULTS:   sky130_fd_sc_hd__or3b_2 cells:        3
+ABC RESULTS:   sky130_fd_sc_hd__or4_2 cells:       17
+ABC RESULTS:   sky130_fd_sc_hd__or4b_2 cells:        2
+ABC RESULTS:   sky130_fd_sc_hd__xnor2_2 cells:       27
+ABC RESULTS:   sky130_fd_sc_hd__xor2_2 cells:       11
+ABC RESULTS:        internal signals:      971
+ABC RESULTS:           input signals:      198
+ABC RESULTS:          output signals:      193
+Removing temp directory.
+Removing global temp directory.
+
+149. Executing SETUNDEF pass (replace undef values with defined constants).
+
+150. Executing HILOMAP pass (mapping to constant drivers).
+
+151. Executing SPLITNETS pass (splitting up multi-bit signals).
+
+152. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \tt_um_hust_apb_uart..
+Removed 34 unused cells and 1455 unused wires.
+<suppressed ~78 debug messages>
+
+153. Executing INSBUF pass (insert buffer cells for connected wires).
+Add tt_um_hust_apb_uart/$auto$insbuf.cc:97:execute$7984: \u_apb_uart.tx -> \uo_out [0]
+Add tt_um_hust_apb_uart/$auto$insbuf.cc:97:execute$7985: \u_apb_uart.rts_n -> \uo_out [1]
+Add tt_um_hust_apb_uart/$auto$insbuf.cc:97:execute$7986: \u_spi2apb.spi_miso -> \uo_out [2]
+Add tt_um_hust_apb_uart/$auto$insbuf.cc:97:execute$7987: \u_apb_uart.tx_done -> \uo_out [3]
+Add tt_um_hust_apb_uart/$auto$insbuf.cc:97:execute$7988: \u_apb_uart.rx_done -> \uo_out [4]
+Add tt_um_hust_apb_uart/$auto$insbuf.cc:97:execute$7989: \u_apb_uart.parity_err -> \uo_out [5]
+Add tt_um_hust_apb_uart/$auto$insbuf.cc:97:execute$7990: \u_apb_uart.irq -> \uo_out [6]
+
+154. Executing CHECK pass (checking for obvious problems).
+Checking module tt_um_hust_apb_uart...
+Found and reported 0 problems.
+{
+   "creator": "Yosys 0.62 (git sha1 7326bb7d6641500ecb285c291a54a662cb1e76cf, clang++ 21.1.2 -fPIC -O3)",
+   "invocation": "stat -json -liberty /home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/runs/wokwi/tmp/3588174cdcee49669eff1ca61508d2d0.lib ",
+   "modules": {
+      "\\tt_um_hust_apb_uart": {
+         "num_wires":         812,
+         "num_wire_bits":     847,
+         "num_pub_wires":     211,
+         "num_pub_wire_bits": 246,
+         "num_ports":         8,
+         "num_port_bits":     43,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         828,
+         "num_submodules":       0,
+         "area":              11038.086400,
+         "sequential_area":    5307.590400,
+         "num_cells_by_type": {
+            "sky130_fd_sc_hd__a2111o_2": 3,
+            "sky130_fd_sc_hd__a2111oi_2": 1,
+            "sky130_fd_sc_hd__a211o_2": 8,
+            "sky130_fd_sc_hd__a21bo_2": 4,
+            "sky130_fd_sc_hd__a21boi_2": 3,
+            "sky130_fd_sc_hd__a21o_2": 31,
+            "sky130_fd_sc_hd__a21oi_2": 9,
+            "sky130_fd_sc_hd__a221o_2": 8,
+            "sky130_fd_sc_hd__a22o_2": 83,
+            "sky130_fd_sc_hd__a22oi_2": 1,
+            "sky130_fd_sc_hd__a2bb2o_2": 7,
+            "sky130_fd_sc_hd__a311o_2": 3,
+            "sky130_fd_sc_hd__a311oi_2": 1,
+            "sky130_fd_sc_hd__a31o_2": 10,
+            "sky130_fd_sc_hd__a31oi_2": 1,
+            "sky130_fd_sc_hd__a32o_2": 7,
+            "sky130_fd_sc_hd__a41o_2": 1,
+            "sky130_fd_sc_hd__and2_2": 50,
+            "sky130_fd_sc_hd__and2b_2": 6,
+            "sky130_fd_sc_hd__and3_2": 26,
+            "sky130_fd_sc_hd__and3b_2": 12,
+            "sky130_fd_sc_hd__and4_2": 4,
+            "sky130_fd_sc_hd__and4b_2": 2,
+            "sky130_fd_sc_hd__and4bb_2": 4,
+            "sky130_fd_sc_hd__buf_2": 7,
+            "sky130_fd_sc_hd__conb_1": 17,
+            "sky130_fd_sc_hd__dfrtp_2": 186,
+            "sky130_fd_sc_hd__dfstp_2": 16,
+            "sky130_fd_sc_hd__inv_2": 26,
+            "sky130_fd_sc_hd__mux2_1": 62,
+            "sky130_fd_sc_hd__mux4_2": 1,
+            "sky130_fd_sc_hd__nand2_2": 33,
+            "sky130_fd_sc_hd__nand2b_2": 2,
+            "sky130_fd_sc_hd__nand3_2": 4,
+            "sky130_fd_sc_hd__nand3b_2": 1,
+            "sky130_fd_sc_hd__nor2_2": 28,
+            "sky130_fd_sc_hd__nor3_2": 5,
+            "sky130_fd_sc_hd__nor3b_2": 2,
+            "sky130_fd_sc_hd__nor4_2": 1,
+            "sky130_fd_sc_hd__nor4b_2": 1,
+            "sky130_fd_sc_hd__o2111a_2": 1,
+            "sky130_fd_sc_hd__o211a_2": 6,
+            "sky130_fd_sc_hd__o21a_2": 7,
+            "sky130_fd_sc_hd__o21ai_2": 12,
+            "sky130_fd_sc_hd__o21bai_2": 2,
+            "sky130_fd_sc_hd__o221ai_2": 1,
+            "sky130_fd_sc_hd__o22a_2": 8,
+            "sky130_fd_sc_hd__o311a_2": 8,
+            "sky130_fd_sc_hd__o31a_2": 3,
+            "sky130_fd_sc_hd__o31ai_2": 2,
+            "sky130_fd_sc_hd__o32a_2": 2,
+            "sky130_fd_sc_hd__or2_2": 27,
+            "sky130_fd_sc_hd__or3_2": 12,
+            "sky130_fd_sc_hd__or3b_2": 3,
+            "sky130_fd_sc_hd__or4_2": 17,
+            "sky130_fd_sc_hd__or4b_2": 2,
+            "sky130_fd_sc_hd__xnor2_2": 27,
+            "sky130_fd_sc_hd__xor2_2": 11
+         }
+      }
+   },
+      "design": {
+         "num_wires":         812,
+         "num_wire_bits":     847,
+         "num_pub_wires":     211,
+         "num_pub_wire_bits": 246,
+         "num_ports":         8,
+         "num_port_bits":     43,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         828,
+         "num_submodules":       0,
+         "area":              11038.086400,
+         "sequential_area":    5307.590400,
+         "num_cells_by_type": {
+            "sky130_fd_sc_hd__a2111o_2": 3,
+            "sky130_fd_sc_hd__a2111oi_2": 1,
+            "sky130_fd_sc_hd__a211o_2": 8,
+            "sky130_fd_sc_hd__a21bo_2": 4,
+            "sky130_fd_sc_hd__a21boi_2": 3,
+            "sky130_fd_sc_hd__a21o_2": 31,
+            "sky130_fd_sc_hd__a21oi_2": 9,
+            "sky130_fd_sc_hd__a221o_2": 8,
+            "sky130_fd_sc_hd__a22o_2": 83,
+            "sky130_fd_sc_hd__a22oi_2": 1,
+            "sky130_fd_sc_hd__a2bb2o_2": 7,
+            "sky130_fd_sc_hd__a311o_2": 3,
+            "sky130_fd_sc_hd__a311oi_2": 1,
+            "sky130_fd_sc_hd__a31o_2": 10,
+            "sky130_fd_sc_hd__a31oi_2": 1,
+            "sky130_fd_sc_hd__a32o_2": 7,
+            "sky130_fd_sc_hd__a41o_2": 1,
+            "sky130_fd_sc_hd__and2_2": 50,
+            "sky130_fd_sc_hd__and2b_2": 6,
+            "sky130_fd_sc_hd__and3_2": 26,
+            "sky130_fd_sc_hd__and3b_2": 12,
+            "sky130_fd_sc_hd__and4_2": 4,
+            "sky130_fd_sc_hd__and4b_2": 2,
+            "sky130_fd_sc_hd__and4bb_2": 4,
+            "sky130_fd_sc_hd__buf_2": 7,
+            "sky130_fd_sc_hd__conb_1": 17,
+            "sky130_fd_sc_hd__dfrtp_2": 186,
+            "sky130_fd_sc_hd__dfstp_2": 16,
+            "sky130_fd_sc_hd__inv_2": 26,
+            "sky130_fd_sc_hd__mux2_1": 62,
+            "sky130_fd_sc_hd__mux4_2": 1,
+            "sky130_fd_sc_hd__nand2_2": 33,
+            "sky130_fd_sc_hd__nand2b_2": 2,
+            "sky130_fd_sc_hd__nand3_2": 4,
+            "sky130_fd_sc_hd__nand3b_2": 1,
+            "sky130_fd_sc_hd__nor2_2": 28,
+            "sky130_fd_sc_hd__nor3_2": 5,
+            "sky130_fd_sc_hd__nor3b_2": 2,
+            "sky130_fd_sc_hd__nor4_2": 1,
+            "sky130_fd_sc_hd__nor4b_2": 1,
+            "sky130_fd_sc_hd__o2111a_2": 1,
+            "sky130_fd_sc_hd__o211a_2": 6,
+            "sky130_fd_sc_hd__o21a_2": 7,
+            "sky130_fd_sc_hd__o21ai_2": 12,
+            "sky130_fd_sc_hd__o21bai_2": 2,
+            "sky130_fd_sc_hd__o221ai_2": 1,
+            "sky130_fd_sc_hd__o22a_2": 8,
+            "sky130_fd_sc_hd__o311a_2": 8,
+            "sky130_fd_sc_hd__o31a_2": 3,
+            "sky130_fd_sc_hd__o31ai_2": 2,
+            "sky130_fd_sc_hd__o32a_2": 2,
+            "sky130_fd_sc_hd__or2_2": 27,
+            "sky130_fd_sc_hd__or3_2": 12,
+            "sky130_fd_sc_hd__or3b_2": 3,
+            "sky130_fd_sc_hd__or4_2": 17,
+            "sky130_fd_sc_hd__or4b_2": 2,
+            "sky130_fd_sc_hd__xnor2_2": 27,
+            "sky130_fd_sc_hd__xor2_2": 11
+         }
+      }
+}
+
+155. Printing statistics.
+
+=== tt_um_hust_apb_uart ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+      812        - wires
+      847        - wire bits
+      211        - public wires
+      246        - public wire bits
+        8        - ports
+       43        - port bits
+      828  1.1E+04 cells
+        3   37.536   sky130_fd_sc_hd__a2111o_2
+        1   15.014   sky130_fd_sc_hd__a2111oi_2
+        8   80.077   sky130_fd_sc_hd__a211o_2
+        4   40.038   sky130_fd_sc_hd__a21bo_2
+        3   33.782   sky130_fd_sc_hd__a21boi_2
+       31   271.51   sky130_fd_sc_hd__a21o_2
+        9   78.826   sky130_fd_sc_hd__a21oi_2
+        8   90.086   sky130_fd_sc_hd__a221o_2
+       83  830.797   sky130_fd_sc_hd__a22o_2
+        1   12.512   sky130_fd_sc_hd__a22oi_2
+        7   78.826   sky130_fd_sc_hd__a2bb2o_2
+        3   33.782   sky130_fd_sc_hd__a311o_2
+        1   15.014   sky130_fd_sc_hd__a311oi_2
+       10   87.584   sky130_fd_sc_hd__a31o_2
+        1   12.512   sky130_fd_sc_hd__a31oi_2
+        7   78.826   sky130_fd_sc_hd__a32o_2
+        1   11.261   sky130_fd_sc_hd__a41o_2
+       50   375.36   sky130_fd_sc_hd__and2_2
+        6    52.55   sky130_fd_sc_hd__and2b_2
+       26  195.187   sky130_fd_sc_hd__and3_2
+       12  120.115   sky130_fd_sc_hd__and3b_2
+        4   40.038   sky130_fd_sc_hd__and4_2
+        2   22.522   sky130_fd_sc_hd__and4b_2
+        4   50.048   sky130_fd_sc_hd__and4bb_2
+        7   35.034   sky130_fd_sc_hd__buf_2
+       17   63.811   sky130_fd_sc_hd__conb_1
+      186 4.89E+03   sky130_fd_sc_hd__dfrtp_2
+       16  420.403   sky130_fd_sc_hd__dfstp_2
+       26   97.594   sky130_fd_sc_hd__inv_2
+       62   698.17   sky130_fd_sc_hd__mux2_1
+        1   22.522   sky130_fd_sc_hd__mux4_2
+       33  206.448   sky130_fd_sc_hd__nand2_2
+        2   17.517   sky130_fd_sc_hd__nand2b_2
+        4   40.038   sky130_fd_sc_hd__nand3_2
+        1   11.261   sky130_fd_sc_hd__nand3b_2
+       28  175.168   sky130_fd_sc_hd__nor2_2
+        5   50.048   sky130_fd_sc_hd__nor3_2
+        2   25.024   sky130_fd_sc_hd__nor3b_2
+        1   12.512   sky130_fd_sc_hd__nor4_2
+        1   15.014   sky130_fd_sc_hd__nor4b_2
+        1   12.512   sky130_fd_sc_hd__o2111a_2
+        6   60.058   sky130_fd_sc_hd__o211a_2
+        7   61.309   sky130_fd_sc_hd__o21a_2
+       12  105.101   sky130_fd_sc_hd__o21ai_2
+        2   22.522   sky130_fd_sc_hd__o21bai_2
+        1   15.014   sky130_fd_sc_hd__o221ai_2
+        8   80.077   sky130_fd_sc_hd__o22a_2
+        8   90.086   sky130_fd_sc_hd__o311a_2
+        3   30.029   sky130_fd_sc_hd__o31a_2
+        2   25.024   sky130_fd_sc_hd__o31ai_2
+        2   22.522   sky130_fd_sc_hd__o32a_2
+       27  168.912   sky130_fd_sc_hd__or2_2
+       12   90.086   sky130_fd_sc_hd__or3_2
+        3   26.275   sky130_fd_sc_hd__or3b_2
+       17  148.893   sky130_fd_sc_hd__or4_2
+        2   20.019   sky130_fd_sc_hd__or4b_2
+       27  439.171   sky130_fd_sc_hd__xnor2_2
+       11  178.922   sky130_fd_sc_hd__xor2_2
+
+   Chip area for module '\tt_um_hust_apb_uart': 11038.086400
+     of which used for sequential elements: 5307.590400 (48.08%)
+
+156. Executing Verilog backend.
+Dumping module `\tt_um_hust_apb_uart'.
+
+157. Executing JSON backend.

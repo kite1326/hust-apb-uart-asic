@@ -1,0 +1,17 @@
+Questa Altera Starter FPGA Edition-64 vcover 2025.2 Coverage Utility 2025.05 May 31 2025
+Start time: 09:00:05 on Nov 27,2026
+vcover report -summary -code sbf -codeAll merged_final.ucdb 
+Coverage Report Totals BY INSTANCES: Number of Instances 22
+
+    Enabled Coverage              Bins      Hits    Misses    Weight  Coverage
+    ----------------              ----      ----    ------    ------  --------
+    Branches                       340       259        81         1    76.17%
+    Conditions                      75        25        50         1    33.33%
+    Expressions                     96        84        12         1    87.50%
+    FSM States                      11        11         0         1   100.00%
+    FSM Transitions                 20        16         4         1    80.00%
+    Statements                    1208      1084       124         1    89.73%
+Total coverage (filtered view): 77.79%
+
+End time: 09:00:05 on Nov 27,2026, Elapsed time: 0:00:00
+Errors: 0, Warnings: 0

@@ -1,0 +1,259 @@
+Questa Altera Starter FPGA Edition-64 vopt 2025.2 Compiler 2025.05 May 31 2025
+--------------------------------------GLS--------------------------------------
+Gate level simulation category
+
+--------------------------------------------------------------------------------
++checkALL                       This option may have a moderate negative impact
+                                on performance.
+                                Applies all +check modes.
+                                This option shouldn't be used in regression
+                                flow. Remove this option to avoid performance
+                                penalty unless required for debugging.	
+                                
++checkAWA                       This option may have a moderate negative impact
+                                on performance.
+                                Applies check that prevents modules with always
+                                blocks driving always blocks to optimize.
+                                This option shouldn't be used in regression
+                                flow. Remove this option to avoid performance
+                                penalty unless required for debugging.
+                                
++checkCLUP                      This option may have a moderate negative impact
+                                on performance.
+                                Applies check that prevents modules with
+                                connectivity loops to optimize.
+                                This option shouldn't be used in regression
+                                flow. Remove this option to avoid performance
+                                penalty unless required for debugging.
+                                
++checkDELAY                     This option may have a moderate negative impact
+                                on performance.
+                                Applies check which prevents modules with no
+                                path delays to optimize, so that they will
+                                inline.
+                                This option shouldn't be used in regression
+                                flow. Remove this option to avoid performance
+                                penalty unless required for debugging.
+                                
++checkINBUF                     This option may have a moderate negative impact
+                                on performance.
+                                Applies check which prevents modules with input
+                                buffers to optimize.
+                                This option shouldn't be used in regression
+                                flow. Remove this option to avoid performance
+                                penalty unless required for debugging.
+                                
++checkINTRI                     This option may have a moderate negative impact
+                                on performance.
+                                Applies check which prevents modules with tri0
+                                or tri1 inputs to optimize.
+                                This option shouldn't be used in regression
+                                flow. Remove this option to avoid performance
+                                penalty unless required for debugging.
+                                
++checkIPDOP                     This option may have a moderate negative impact
+                                on performance.
+                                Applies check which prevents modules where an
+                                input directly drives an output via continous
+                                assign to optimize.
+                                This option shouldn't be used in regression
+                                flow. Remove this option to avoid performance
+                                penalty unless required for debugging.
+                                
++checkNWOT                      This option may have a moderate negative impact
+                                on performance.
+                                Applies check which prevents modules with
+                                notifier registers written outside of timing
+                                checks to optimize.
+                                This option shouldn't be used in regression
+                                flow. Remove this option to avoid performance
+                                penalty unless required for debugging.
+                                
++checkOPRD                      This option may have a moderate negative impact
+                                on performance.
+                                Applies check which prevents modules which read
+                                their outputs to be optimized.
+                                This option shouldn't be used in regression
+                                flow. Remove this option to avoid performance
+                                penalty unless required for debugging.
+                                
++checkSUDP                      This option may have a moderate negative impact
+                                on performance.
+                                Applies check which prevents modules with
+                                sequential udps driving sequential udps to
+                                optimize.
+                                This option shouldn't be used in regression
+                                flow. Remove this option to avoid performance
+                                penalty unless required for debugging.
+                                
++delay_mode_distributed         Use structural delays and ignore path delays
+                                
++delay_mode_path                Set structural delays to zero and use path
+                                delays
+                                
++delay_mode_unit                Set non-zero structural delays to one
+                                
++delay_mode_zero                Set structural delays to zero
+                                
++maxdelays                      Use maximum timing from min:typ:max expressions
+                                
++mindelays                      Use minimum timing from min:typ:max expressions
+                                
++nocheckALL                     Disables all +check modes
+                                
++nocheckAWA                     Disables check that prevents modules with
+                                always blocks driving always blocks to
+                                optimize.
+                                
++nocheckCLUP                    Disables check that prevents modules with
+                                connectivity loops to optimize
+                                
++nocheckDELAY                   Disables check which prevents modules with no
+                                path delays to optimize, so that they will
+                                inline.
+                                
++nocheckINBUF                   Disables check which prevents modules with
+                                input buffers to optimize.
+                                
++nocheckINTRI                   Disables check which prevents modules with tri0
+                                or tri1 inputs to optimize.
+                                
++nocheckIPDOP                   Disables check which prevents modules where an
+                                input directly drives an output via continous
+                                assign to optimize.
+                                
++nocheckNWOT                    Disable check which prevents modules with
+                                notifier registers written outside of timing
+                                checks to optimize.
+                                
++nocheckOPRD                    Disables the hiconn reading of outputs inside
+                                the module, uses the loconn
+                                
++nocheckSUDP                    Disables check which prevents modules with
+                                sequential udps driving sequential udps to
+                                optimize
+                                
++nospecify                      Disable specify path delays and timing checks
+                                
++notimingchecks                 Disable timing checks
+                                
++num_opt_cell_conds+<value>     Restricts gate-level optimization capacity for
+                                accepting cells with I/O path and timing check
+                                conditions. <value> integer between 32 and
+                                1023, inclusive. where the default value is
+                                1023.
+                                
++typdelays                      Use typical timing from min:typ:max expressions
+                                
+-add_seq_delay <value>[<unit>]  Specify a constant delay for undelayed
+                                sequential UDPs. For example, -add_seq_delay
+                                2.3ns
+                                
+-autoco                         This option may have a large negative impact on
+                                performance.
+                                This option is used for debug purpose to
+                                forcefully turn on the cell optimization flow
+                                even without specify block.  Remove this option
+                                to avoid performance penalty unless required
+                                for debugging.
+                                
+-cellaccess=<spec>+<selection>[+<recurse_level>|.]
+                                Preserve access to cell internal objects.
+                                <spec> consists of one or more of these
+                                characters: r (read), w (write).
+                                
+-cellaccessfullread             This option may have a moderate negative impact
+                                on performance.
+                                Preserve access to cell internal objects. The
+                                usage -cellaccess=r is the preferable option to
+                                grant read-access visibility for cells to avoid
+                                performance penalty.
+                                
+-cellreport <fileName>          Write a report of optimized/unoptimized cells
+                                into <fileName>.
+                                
+-debugCellOpt[+tcs][+tds][+cd]  Provide analysis info about cell optimization
+                                and +tcs (clock sensitivity), +tds (data
+                                sensitivity), +cd (clock detection)  
+                                
+-debugVA                        Print VITAL cell optimization information
+                                
+-disableCellBindOpt             Disable Bind to Cell targets.
+                                
+-disableCellsOf=<comma_seprated_module_list
+                                Disable Bind to Cell targets for specific
+                                target name provided.
+                                -disableCellsOf<module name> 
+                                
+-glsnoigld                      Disable cell optimization with large
+                                spath/iopath default delays.
+                                
+-glsopt <number_arg>            Enable QDX Optimization flow.
+                                
+-nocellintnethref               Disables the support of optimized cell internal
+                                net being hierarchically referenced
+                                
+-norandmetastable[+<selection>[+<recurse_level>|.]]
+                                Do not inject 0/1 randomly if timing violation
+                                occurs
+                                
+-nosdf                          Disable specify paths with zero delay and hence
+                                speed up simulation,can be used only for
+                                non-sdf simulation.
+                                
+-novital                        Disable all VITAL optimizations
+                                
+-novitalcheck                   Disable VITAL Level 1 compliance checking and
+                                optimizations
+                                
+-printsdfnull                   Print warning message for all the SDF lines in
+                                which NULL delay values are there.
+                                
+-randmetastable[+<selection>[+<recurse_level>|.]]
+                                Inject 0/1 randomly if timing violation occurs
+                                
+-sdf                            This option may have a moderate negative impact
+                                on performance.
+                                Disable zero delay specify path optimizations.
+                                This option is used for debug purpose to
+                                forcefully turn on the cell optimization flow
+                                even for zero delay. Remove this option to
+                                avoid performance penalty unless required for
+                                debugging.
+                                
+-sdfmax [@<delayScale>] [<instance>=]<sdffile>
+                                Annotate VITAL or Verilog <instance> with
+                                maximum timing from <sdffile>, scaled by
+                                <delayScale>
+                                
+-sdfmaxerrors n                 Max number of missing instances reported
+                                (default is 5)
+                                
+-sdfmin [@<delayScale>] [<instance>=]<sdffile>
+                                Annotate VITAL or Verilog <instance> with
+                                minimum timing from <sdffile>, scaled by
+                                <delayScale>
+                                
+-sdftyp [@<delayScale>] [<instance>=]<sdffile>
+                                Annotate VITAL or Verilog <instance> with
+                                typical timing from <sdffile>, scaled by
+                                <delayScale>
+                                
+-seq_udp_delay <value>[<unit>]  Specify a constant delay for sequential UDPs
+                                and set all other structural delays to zero.
+                                For example, -seq_udp_delay 2.3ns
+                                
+-seqcellaccess=<spec>+<selection>[+<recurse_level>|.]
+                                Enable accessibility to the ports and interal
+                                signals of the sequential cells. <spec>
+                                consists of one or more of these characters: r
+                                (read), w (write), p (port), a (all signals).
+                                
+-sgtopt                         Enable cell optimization for special type of
+                                cells.
+                                Status: Non-Default |
+                                Quality: Release Introduced: 2024.3 
+                                
+-vitalmemorycheck               Enable VITAL Level 1 Memory model compliance
+                                checking
+                                

@@ -1,0 +1,11 @@
+Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+Start time: 23:56:25 on Nov 30,2026
+vlog -sv -work work D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/G7 Result/GDS_3/runs/wokwi/final/nl/tt_um_hust_apb_uart.nl.v D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/sim/tb/tb_tt_um_hust_apb_uart.v 
+** Note: (vlog-220) 'modelsim.ini' is used as the ini file.
+-- Compiling module tt_um_hust_apb_uart
+-- Compiling module tb_tt_um_hust_apb_uart
+
+Top level modules:
+	tb_tt_um_hust_apb_uart
+End time: 23:56:26 on Nov 30,2026, Elapsed time: 0:00:01
+Errors: 0, Warnings: 0

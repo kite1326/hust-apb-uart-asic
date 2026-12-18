@@ -1,0 +1,12 @@
+apb_regs.v giống
+apb_slave.v giống
+apb_uart.v khác(chỉ khoảng trắng)
+baud_gen.v giống
+rx_controller.v giống
+rx_datapath.v giống
+spi2apb.v giống
+tt_um_hust_apb_uart.v khác(nội dung)
+tx_controller.v giống
+tx_datapath.v giống
+uart_rx.v giống
+uart_tx.v giống

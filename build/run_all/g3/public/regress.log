@@ -1,0 +1,181 @@
+PASS P1.1 checks=49 errors=0
+PASS P1.1 seed=1 log=/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P1.1.log
+P1.1     seed=1     PASS    2s  /home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P1.1.log
+PASS P1.2 checks=28 errors=0
+PASS P1.2 seed=1 log=/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P1.2.log
+P1.2     seed=1     PASS    1s  /home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P1.2.log
+PASS P1.3 checks=164 errors=0
+PASS P1.3 seed=1 log=/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P1.3.log
+P1.3     seed=1     PASS    1s  /home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P1.3.log
+PASS P2.1 checks=66 errors=0
+PASS P2.1 seed=1 log=/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P2.1.log
+P2.1     seed=1     PASS    2s  /home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P2.1.log
+PASS P2.2 checks=157245 errors=0
+PASS P2.2 seed=1 log=/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P2.2.log
+P2.2     seed=1     PASS    3s  /home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P2.2.log
+PASS P2.3 checks=56 errors=0
+PASS P2.3 seed=1 log=/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P2.3.log
+P2.3     seed=1     PASS    2s  /home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P2.3.log
+PASS P3.1 checks=20661 errors=0
+PASS P3.1 seed=1 log=/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P3.1.log
+P3.1     seed=1     PASS    1s  /home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P3.1.log
+PASS P3.2 checks=6896 errors=0
+PASS P3.2 seed=1 log=/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P3.2.log
+P3.2     seed=1     PASS    2s  /home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P3.2.log
+PASS P3.3 checks=5413 errors=0
+PASS P3.3 seed=1 log=/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P3.3.log
+P3.3     seed=1     PASS    1s  /home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P3.3.log
+PASS P3.4 checks=3307 errors=0
+PASS P3.4 seed=1 log=/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P3.4.log
+P3.4     seed=1     PASS    2s  /home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P3.4.log
+PASS P4.1 checks=160 errors=0
+PASS P4.1 seed=1 log=/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P4.1.log
+P4.1     seed=1     PASS    1s  /home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P4.1.log
+PASS P4.2 checks=36 errors=0
+PASS P4.2 seed=1 log=/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P4.2.log
+P4.2     seed=1     PASS    2s  /home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P4.2.log
+PASS P4.3 checks=72 errors=0
+PASS P4.3 seed=1 log=/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P4.3.log
+P4.3     seed=1     PASS    1s  /home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P4.3.log
+PASS P4.4 checks=104 errors=0
+PASS P4.4 seed=1 log=/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P4.4.log
+P4.4     seed=1     PASS    2s  /home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P4.4.log
+PASS P4.5 checks=46 errors=0
+PASS P4.5 seed=1 log=/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P4.5.log
+P4.5     seed=1     PASS    1s  /home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P4.5.log
+PASS P5.1 checks=34 errors=0
+PASS P5.1 seed=1 log=/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P5.1.log
+P5.1     seed=1     PASS    2s  /home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P5.1.log
+PASS P5.2 checks=15 errors=0
+PASS P5.2 seed=1 log=/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P5.2.log
+P5.2     seed=1     PASS    1s  /home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P5.2.log
+PASS P6.1 checks=39307 errors=0
+PASS P6.1 seed=1 log=/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P6.1.log
+P6.1     seed=1     PASS    2s  /home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P6.1.log
+PASS P6.2 checks=3324 errors=0
+PASS P6.2 seed=1 log=/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P6.2.log
+P6.2     seed=1     PASS    1s  /home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P6.2.log
+PASS P7.1 checks=328720 errors=0
+PASS P7.1 seed=1 log=/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P7.1.log
+P7.1     seed=1     PASS    7s  /home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P7.1.log
+PASS P1.1 checks=49 errors=0
+PASS P1.1 seed=7 log=/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P1.1.7.log
+P1.1     seed=7     PASS    1s  /home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P1.1.7.log
+PASS P1.2 checks=28 errors=0
+PASS P1.2 seed=7 log=/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P1.2.7.log
+P1.2     seed=7     PASS    1s  /home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P1.2.7.log
+PASS P1.3 checks=164 errors=0
+PASS P1.3 seed=7 log=/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P1.3.7.log
+P1.3     seed=7     PASS    2s  /home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P1.3.7.log
+PASS P2.1 checks=66 errors=0
+PASS P2.1 seed=7 log=/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P2.1.7.log
+P2.1     seed=7     PASS    1s  /home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P2.1.7.log
+PASS P2.2 checks=157245 errors=0
+PASS P2.2 seed=7 log=/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P2.2.7.log
+P2.2     seed=7     PASS    4s  /home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P2.2.7.log
+PASS P2.3 checks=56 errors=0
+PASS P2.3 seed=7 log=/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P2.3.7.log
+P2.3     seed=7     PASS    1s  /home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P2.3.7.log
+PASS P3.1 checks=20661 errors=0
+PASS P3.1 seed=7 log=/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P3.1.7.log
+P3.1     seed=7     PASS    2s  /home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P3.1.7.log
+PASS P3.2 checks=6896 errors=0
+PASS P3.2 seed=7 log=/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P3.2.7.log
+P3.2     seed=7     PASS    1s  /home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P3.2.7.log
+PASS P3.3 checks=5413 errors=0
+PASS P3.3 seed=7 log=/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P3.3.7.log
+P3.3     seed=7     PASS    2s  /home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P3.3.7.log
+PASS P3.4 checks=3307 errors=0
+PASS P3.4 seed=7 log=/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P3.4.7.log
+P3.4     seed=7     PASS    1s  /home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P3.4.7.log
+PASS P4.1 checks=160 errors=0
+PASS P4.1 seed=7 log=/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P4.1.7.log
+P4.1     seed=7     PASS    2s  /home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P4.1.7.log
+PASS P4.2 checks=36 errors=0
+PASS P4.2 seed=7 log=/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P4.2.7.log
+P4.2     seed=7     PASS    1s  /home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P4.2.7.log
+PASS P4.3 checks=72 errors=0
+PASS P4.3 seed=7 log=/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P4.3.7.log
+P4.3     seed=7     PASS    1s  /home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P4.3.7.log
+PASS P4.4 checks=104 errors=0
+PASS P4.4 seed=7 log=/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P4.4.7.log
+P4.4     seed=7     PASS    2s  /home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P4.4.7.log
+PASS P4.5 checks=46 errors=0
+PASS P4.5 seed=7 log=/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P4.5.7.log
+P4.5     seed=7     PASS    1s  /home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P4.5.7.log
+PASS P5.1 checks=34 errors=0
+PASS P5.1 seed=7 log=/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P5.1.7.log
+P5.1     seed=7     PASS    2s  /home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P5.1.7.log
+PASS P5.2 checks=15 errors=0
+PASS P5.2 seed=7 log=/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P5.2.7.log
+P5.2     seed=7     PASS    1s  /home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P5.2.7.log
+PASS P6.1 checks=39307 errors=0
+PASS P6.1 seed=7 log=/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P6.1.7.log
+P6.1     seed=7     PASS    2s  /home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P6.1.7.log
+PASS P6.2 checks=3324 errors=0
+PASS P6.2 seed=7 log=/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P6.2.7.log
+P6.2     seed=7     PASS    2s  /home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P6.2.7.log
+PASS P7.1 checks=328720 errors=0
+PASS P7.1 seed=7 log=/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P7.1.7.log
+P7.1     seed=7     PASS    6s  /home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P7.1.7.log
+PASS P1.1 checks=49 errors=0
+PASS P1.1 seed=2026 log=/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P1.1.2026.log
+P1.1     seed=2026  PASS    1s  /home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P1.1.2026.log
+PASS P1.2 checks=28 errors=0
+PASS P1.2 seed=2026 log=/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P1.2.2026.log
+P1.2     seed=2026  PASS    2s  /home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P1.2.2026.log
+PASS P1.3 checks=164 errors=0
+PASS P1.3 seed=2026 log=/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P1.3.2026.log
+P1.3     seed=2026  PASS    1s  /home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P1.3.2026.log
+PASS P2.1 checks=66 errors=0
+PASS P2.1 seed=2026 log=/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P2.1.2026.log
+P2.1     seed=2026  PASS    2s  /home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P2.1.2026.log
+PASS P2.2 checks=157245 errors=0
+PASS P2.2 seed=2026 log=/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P2.2.2026.log
+P2.2     seed=2026  PASS    3s  /home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P2.2.2026.log
+PASS P2.3 checks=56 errors=0
+PASS P2.3 seed=2026 log=/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P2.3.2026.log
+P2.3     seed=2026  PASS    2s  /home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P2.3.2026.log
+PASS P3.1 checks=20661 errors=0
+PASS P3.1 seed=2026 log=/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P3.1.2026.log
+P3.1     seed=2026  PASS    1s  /home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P3.1.2026.log
+PASS P3.2 checks=6896 errors=0
+PASS P3.2 seed=2026 log=/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P3.2.2026.log
+P3.2     seed=2026  PASS    2s  /home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P3.2.2026.log
+PASS P3.3 checks=5413 errors=0
+PASS P3.3 seed=2026 log=/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P3.3.2026.log
+P3.3     seed=2026  PASS    1s  /home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P3.3.2026.log
+PASS P3.4 checks=3307 errors=0
+PASS P3.4 seed=2026 log=/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P3.4.2026.log
+P3.4     seed=2026  PASS    2s  /home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P3.4.2026.log
+PASS P4.1 checks=160 errors=0
+PASS P4.1 seed=2026 log=/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P4.1.2026.log
+P4.1     seed=2026  PASS    1s  /home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P4.1.2026.log
+PASS P4.2 checks=36 errors=0
+PASS P4.2 seed=2026 log=/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P4.2.2026.log
+P4.2     seed=2026  PASS    1s  /home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P4.2.2026.log
+PASS P4.3 checks=72 errors=0
+PASS P4.3 seed=2026 log=/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P4.3.2026.log
+P4.3     seed=2026  PASS    2s  /home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P4.3.2026.log
+PASS P4.4 checks=104 errors=0
+PASS P4.4 seed=2026 log=/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P4.4.2026.log
+P4.4     seed=2026  PASS    1s  /home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P4.4.2026.log
+PASS P4.5 checks=46 errors=0
+PASS P4.5 seed=2026 log=/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P4.5.2026.log
+P4.5     seed=2026  PASS    2s  /home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P4.5.2026.log
+PASS P5.1 checks=34 errors=0
+PASS P5.1 seed=2026 log=/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P5.1.2026.log
+P5.1     seed=2026  PASS    1s  /home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P5.1.2026.log
+PASS P5.2 checks=15 errors=0
+PASS P5.2 seed=2026 log=/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P5.2.2026.log
+P5.2     seed=2026  PASS    2s  /home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P5.2.2026.log
+PASS P6.1 checks=39307 errors=0
+PASS P6.1 seed=2026 log=/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P6.1.2026.log
+P6.1     seed=2026  PASS    2s  /home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P6.1.2026.log
+PASS P6.2 checks=3324 errors=0
+PASS P6.2 seed=2026 log=/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P6.2.2026.log
+P6.2     seed=2026  PASS    1s  /home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P6.2.2026.log
+PASS P7.1 checks=328720 errors=0
+PASS P7.1 seed=2026 log=/home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P7.1.2026.log
+P7.1     seed=2026  PASS    6s  /home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/P7.1.2026.log
+regress SUITE=public SEEDS="1 7 2026": PASS=60 FAIL=0 tổng 109s → /home/tuan-kiet/Downloads/hust-apb-uart-asic-main/build/run_all/g3/public/summary.csv

@@ -1,0 +1,70 @@
+# wrapper_netlist.eqy - phần [script], [match], [strategy] để chứng minh RTL wrapper ≡ netlist Yosys (G6).
+# scripts/run_all.sh (bước g6) tự thêm [gold] = rtl/*.v và [gate] = Liberty tt + netlist vừa tổng hợp.
+# Lấy nguyên từ build/sta/wrapper_final.eqy, cấu hình mà nhóm đã chứng minh PASS cho G6:
+#   gold-match ghép từng thanh ghi RTL với flip-flop tương ứng trong netlist,
+#   strategy sat (độ sâu 4) cho phần lớn partition, sby + abc pdr cho partition chứa div_frac.
+
+[script]
+prep -top tt_um_hust_apb_uart -flatten
+
+[match tt_um_hust_apb_uart]
+nodefault
+gold-match ui_in
+gold-match uo_out
+gold-match uio_in
+gold-match uio_out
+gold-match uio_oe
+gold-match ena
+gold-match clk
+gold-match rst_n
+
+gold-match u_apb_uart.u_apb_regs.cfg
+gold-match u_apb_uart.u_apb_regs.div_int
+gold-match u_apb_uart.u_apb_regs.div_frac
+gold-match u_apb_uart.u_apb_regs.tx_data
+gold-match u_apb_uart.u_apb_regs.ier
+gold-match u_apb_uart.u_apb_regs.rxdata_reg
+gold-match u_apb_uart.u_apb_regs.rx_done
+gold-match u_apb_uart.u_apb_regs.parity_err
+gold-match u_apb_uart.u_apb_regs.frame_err
+gold-match u_apb_uart.u_apb_regs.overrun
+gold-match u_apb_uart.u_apb_regs.rts_reset_hold
+gold-match u_apb_uart.u_baud_gen.cnt
+gold-match u_apb_uart.u_baud_gen.acc
+gold-match u_apb_uart.u_baud_gen.tick
+gold-match u_apb_uart.u_uart_tx.u_controller.cts_sync
+gold-match u_apb_uart.u_uart_tx.u_datapath.tick_cnt
+gold-match u_apb_uart.u_uart_tx.u_datapath.data_latched
+gold-match u_apb_uart.u_uart_tx.u_datapath.bit_idx
+gold-match u_apb_uart.u_uart_tx.u_datapath.parity_bit
+gold-match u_apb_uart.u_uart_tx.u_datapath.first_stop_done
+gold-match u_apb_uart.u_uart_rx.u_datapath.rx_sync
+gold-match u_apb_uart.u_uart_rx.u_datapath.rx_previous_tick
+gold-match u_apb_uart.u_uart_rx.u_datapath.tick_cnt
+gold-match u_apb_uart.u_uart_rx.u_datapath.bit_idx
+gold-match u_apb_uart.u_uart_rx.u_datapath.first_stop_done
+gold-match u_apb_uart.u_uart_rx.u_datapath.rx_data
+gold-match u_apb_uart.u_uart_rx.u_datapath.rx_valid
+gold-match u_apb_uart.u_uart_rx.u_datapath.rx_frame_err
+gold-match u_apb_uart.u_uart_rx.u_datapath.rx_parity_err
+gold-match u_spi2apb.cs_n_sync
+gold-match u_spi2apb.sclk_sync
+gold-match u_spi2apb.mosi_sync
+gold-match u_spi2apb.sclk_prev
+gold-match u_spi2apb.bit_count
+gold-match u_spi2apb.cmd_prefix
+gold-match u_spi2apb.write_prefix
+gold-match u_spi2apb.frame_write
+gold-match u_spi2apb.cmd_err
+gold-match u_spi2apb.frame_addr
+gold-match u_spi2apb.read_data
+gold-match u_spi2apb.apb_error
+gold-match u_spi2apb.miso_bit
+
+[strategy sat]
+use sat
+depth 4
+[strategy pdr]
+use sby
+engine abc pdr
+timeout 300

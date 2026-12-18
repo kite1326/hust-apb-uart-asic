@@ -1,0 +1,82 @@
+===============================================================================
+SDF file:D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/G7 Result/GDS_3/runs/wokwi/final/sdf/min_ff_n40C_1v95/tt_um_hust_apb_uart__min_ff_n40C_1v95.sdf
+Log file: ff-annotation.log
+Backannotation scope: /tb_tt_um_hust_apb_uart/dut
+
+#
+# ******************************* SDF Annotator ********************************
+#
+# Applying SDF file "D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/G7 Result/GDS_3/runs/wokwi/final/sdf/min_ff_n40C_1v95/tt_um_hust_apb_uart__min_ff_n40C_1v95.sdf" to instance "tb_tt_um_hust_apb_uart.dut".
+#
+# ******************************* SDF Annotator ********************************
+#
+# Reading minimum timing from compiled SDF file "D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/G7 Result/GDS_3/runs/wokwi/final/sdf/min_ff_n40C_1v95/tt_um_hust_apb_uart__min_ff_n40C_1v95.sdf".
+#
+# ******************************* SDF Annotator ********************************
+#
+# Applying SDF file "D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/G7 Result/GDS_3/runs/wokwi/final/sdf/min_ff_n40C_1v95/tt_um_hust_apb_uart__min_ff_n40C_1v95.sdf" to instance "tb_tt_um_hust_apb_uart.dut".
+** Warning: (vsim-SDF-16107) D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/G7 Result/GDS_3/runs/wokwi/final/sdf/min_ff_n40C_1v95/tt_um_hust_apb_uart__min_ff_n40C_1v95.sdf(2712): The interconnect '/tb_tt_um_hust_apb_uart/dut/tt_um_hust_apb_uart/LO' is not connected to the destination '/tb_tt_um_hust_apb_uart/dut/uio_oe'.
+The interconnect request will be replaced with a port annotation at the destination.
+** Warning: (vsim-SDF-16107) D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/G7 Result/GDS_3/runs/wokwi/final/sdf/min_ff_n40C_1v95/tt_um_hust_apb_uart__min_ff_n40C_1v95.sdf(2713): The interconnect '/tb_tt_um_hust_apb_uart/dut/tt_um_hust_apb_uart_83/LO' is not connected to the destination '/tb_tt_um_hust_apb_uart/dut/uio_oe'.
+The interconnect request will be replaced with a port annotation at the destination.
+** Warning: (vsim-SDF-16107) D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/G7 Result/GDS_3/runs/wokwi/final/sdf/min_ff_n40C_1v95/tt_um_hust_apb_uart__min_ff_n40C_1v95.sdf(2714): The interconnect '/tb_tt_um_hust_apb_uart/dut/tt_um_hust_apb_uart_84/LO' is not connected to the destination '/tb_tt_um_hust_apb_uart/dut/uio_oe'.
+The interconnect request will be replaced with a port annotation at the destination.
+** Warning: (vsim-SDF-16107) D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/G7 Result/GDS_3/runs/wokwi/final/sdf/min_ff_n40C_1v95/tt_um_hust_apb_uart__min_ff_n40C_1v95.sdf(2715): The interconnect '/tb_tt_um_hust_apb_uart/dut/tt_um_hust_apb_uart_85/LO' is not connected to the destination '/tb_tt_um_hust_apb_uart/dut/uio_oe'.
+The interconnect request will be replaced with a port annotation at the destination.
+** Warning: (vsim-SDF-16107) D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/G7 Result/GDS_3/runs/wokwi/final/sdf/min_ff_n40C_1v95/tt_um_hust_apb_uart__min_ff_n40C_1v95.sdf(2716): The interconnect '/tb_tt_um_hust_apb_uart/dut/tt_um_hust_apb_uart_86/LO' is not connected to the destination '/tb_tt_um_hust_apb_uart/dut/uio_oe'.
+The interconnect request will be replaced with a port annotation at the destination.
+** Warning: (vsim-SDF-16107) D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/G7 Result/GDS_3/runs/wokwi/final/sdf/min_ff_n40C_1v95/tt_um_hust_apb_uart__min_ff_n40C_1v95.sdf(2717): The interconnect '/tb_tt_um_hust_apb_uart/dut/tt_um_hust_apb_uart_87/LO' is not connected to the destination '/tb_tt_um_hust_apb_uart/dut/uio_oe'.
+The interconnect request will be replaced with a port annotation at the destination.
+** Warning: (vsim-SDF-16107) D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/G7 Result/GDS_3/runs/wokwi/final/sdf/min_ff_n40C_1v95/tt_um_hust_apb_uart__min_ff_n40C_1v95.sdf(2718): The interconnect '/tb_tt_um_hust_apb_uart/dut/tt_um_hust_apb_uart_88/LO' is not connected to the destination '/tb_tt_um_hust_apb_uart/dut/uio_oe'.
+The interconnect request will be replaced with a port annotation at the destination.
+** Warning: (vsim-SDF-16107) D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/G7 Result/GDS_3/runs/wokwi/final/sdf/min_ff_n40C_1v95/tt_um_hust_apb_uart__min_ff_n40C_1v95.sdf(2719): The interconnect '/tb_tt_um_hust_apb_uart/dut/tt_um_hust_apb_uart_89/LO' is not connected to the destination '/tb_tt_um_hust_apb_uart/dut/uio_oe'.
+The interconnect request will be replaced with a port annotation at the destination.
+** Warning: (vsim-SDF-16107) D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/G7 Result/GDS_3/runs/wokwi/final/sdf/min_ff_n40C_1v95/tt_um_hust_apb_uart__min_ff_n40C_1v95.sdf(2720): The interconnect '/tb_tt_um_hust_apb_uart/dut/tt_um_hust_apb_uart_90/LO' is not connected to the destination '/tb_tt_um_hust_apb_uart/dut/uio_out'.
+The interconnect request will be replaced with a port annotation at the destination.
+** Warning: (vsim-SDF-16107) D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/G7 Result/GDS_3/runs/wokwi/final/sdf/min_ff_n40C_1v95/tt_um_hust_apb_uart__min_ff_n40C_1v95.sdf(2721): The interconnect '/tb_tt_um_hust_apb_uart/dut/tt_um_hust_apb_uart_91/LO' is not connected to the destination '/tb_tt_um_hust_apb_uart/dut/uio_out'.
+The interconnect request will be replaced with a port annotation at the destination.
+** Warning: (vsim-SDF-16107) D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/G7 Result/GDS_3/runs/wokwi/final/sdf/min_ff_n40C_1v95/tt_um_hust_apb_uart__min_ff_n40C_1v95.sdf(2722): The interconnect '/tb_tt_um_hust_apb_uart/dut/tt_um_hust_apb_uart_92/LO' is not connected to the destination '/tb_tt_um_hust_apb_uart/dut/uio_out'.
+The interconnect request will be replaced with a port annotation at the destination.
+** Warning: (vsim-SDF-16107) D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/G7 Result/GDS_3/runs/wokwi/final/sdf/min_ff_n40C_1v95/tt_um_hust_apb_uart__min_ff_n40C_1v95.sdf(2723): The interconnect '/tb_tt_um_hust_apb_uart/dut/tt_um_hust_apb_uart_93/LO' is not connected to the destination '/tb_tt_um_hust_apb_uart/dut/uio_out'.
+The interconnect request will be replaced with a port annotation at the destination.
+** Warning: (vsim-SDF-16107) D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/G7 Result/GDS_3/runs/wokwi/final/sdf/min_ff_n40C_1v95/tt_um_hust_apb_uart__min_ff_n40C_1v95.sdf(2724): The interconnect '/tb_tt_um_hust_apb_uart/dut/tt_um_hust_apb_uart_94/LO' is not connected to the destination '/tb_tt_um_hust_apb_uart/dut/uio_out'.
+The interconnect request will be replaced with a port annotation at the destination.
+** Warning: (vsim-SDF-16107) D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/G7 Result/GDS_3/runs/wokwi/final/sdf/min_ff_n40C_1v95/tt_um_hust_apb_uart__min_ff_n40C_1v95.sdf(2725): The interconnect '/tb_tt_um_hust_apb_uart/dut/tt_um_hust_apb_uart_95/LO' is not connected to the destination '/tb_tt_um_hust_apb_uart/dut/uio_out'.
+The interconnect request will be replaced with a port annotation at the destination.
+** Warning: (vsim-SDF-16107) D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/G7 Result/GDS_3/runs/wokwi/final/sdf/min_ff_n40C_1v95/tt_um_hust_apb_uart__min_ff_n40C_1v95.sdf(2726): The interconnect '/tb_tt_um_hust_apb_uart/dut/tt_um_hust_apb_uart_96/LO' is not connected to the destination '/tb_tt_um_hust_apb_uart/dut/uio_out'.
+The interconnect request will be replaced with a port annotation at the destination.
+** Warning: (vsim-SDF-16107) D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/G7 Result/GDS_3/runs/wokwi/final/sdf/min_ff_n40C_1v95/tt_um_hust_apb_uart__min_ff_n40C_1v95.sdf(2727): The interconnect '/tb_tt_um_hust_apb_uart/dut/tt_um_hust_apb_uart_97/LO' is not connected to the destination '/tb_tt_um_hust_apb_uart/dut/uio_out'.
+The interconnect request will be replaced with a port annotation at the destination.
+** Warning: (vsim-SDF-16107) D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/G7 Result/GDS_3/runs/wokwi/final/sdf/min_ff_n40C_1v95/tt_um_hust_apb_uart__min_ff_n40C_1v95.sdf(2728): The interconnect '/tb_tt_um_hust_apb_uart/dut/tt_um_hust_apb_uart_98/LO' is not connected to the destination '/tb_tt_um_hust_apb_uart/dut/uo_out'.
+The interconnect request will be replaced with a port annotation at the destination.
+** Warning: (vsim-16066) D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/G7 Result/GDS_3/runs/wokwi/final/sdf/min_ff_n40C_1v95/tt_um_hust_apb_uart__min_ff_n40C_1v95.sdf(3796): Setting negative delay value to zero. 
+** Warning: (vsim-16066) D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/G7 Result/GDS_3/runs/wokwi/final/sdf/min_ff_n40C_1v95/tt_um_hust_apb_uart__min_ff_n40C_1v95.sdf(4249): Setting negative delay value to zero. 
+** Warning: (vsim-16066) D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/G7 Result/GDS_3/runs/wokwi/final/sdf/min_ff_n40C_1v95/tt_um_hust_apb_uart__min_ff_n40C_1v95.sdf(5865): Setting negative delay value to zero. 
+#
+# Summary of Verilog design objects annotated: 
+#
+#     Module path delays =       4691
+#     Pdlys using annotation order =       4161
+#     Timing checks      =       1818
+#     Tchks using annotation order =       1800
+#     Scalar MIPDs       =        736
+#
+# ******************************************************************************
+#
+# Summary of constructs read: 
+#
+#           IOPATH =       2629
+#     INTERCONNECT =       2720
+#            SETUP =        404
+#             HOLD =        404
+#         RECOVERY =        202
+#            WIDTH =        606
+#          REMOVAL =        202
+#
+# ******************************************************************************
+#
+# ******************************* SDF Annotator ********************************
+#
+# Total VITAL generics annotated in the design: 0
+#
+# ******************************************************************************

@@ -1,0 +1,20 @@
+{
+    "time": {
+        "cpu_time_user": "00:00:01.370",
+        "cpu_time_system": "00:00:00.130",
+        "runtime": "00:00:03.051",
+        "cpu_time_iowait": "00:00:00.000"
+    },
+    "peak_resources": {
+        "cpu_percent": 108.7,
+        "memory_rss": "63MiB",
+        "memory_vms": "75MiB",
+        "threads": 1
+    },
+    "avg_resources": {
+        "cpu_percent": 46.309375,
+        "memory_rss": "52MiB",
+        "memory_vms": "63MiB",
+        "threads": 0.96875
+    }
+}

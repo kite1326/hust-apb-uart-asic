@@ -1,0 +1,43 @@
+Reading timing models for corner nom_tt_025C_1v80…
+Reading timing library for the 'nom_tt_025C_1v80' corner at '/home/runner/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…
+Reading OpenROAD database at '/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/runs/wokwi/32-openroad-repairdesignpostgpl/tt_um_hust_apb_uart.odb'…
+Reading design constraints file at '/nix/store/8y4m6wgn5kqlbig1qwnwbxijqqp0jwib-python3-3.13.9-env/lib/python3.13/site-packages/librelane/scripts/base.sdc'…
+[INFO] Using clock clk…
+[INFO] Setting output delay to: 8.0
+[INFO] Setting input delay to: 8.0
+[INFO] Setting load to: 0.033442
+[INFO] Setting clock uncertainty to: 0.25
+[INFO] Setting clock transition to: 0.1499999999999999944488848768742172978818416595458984375
+[INFO] Setting timing derate to: 5.0%
++ detailed_placement -max_displacement  500 100 
+Placement Analysis
+---------------------------------
+total displacement          0.0 u
+average displacement        0.0 u
+max displacement            0.0 u
+original HPWL           19607.0 u
+legalized HPWL          20222.4 u
+delta HPWL                    3 %
+
+[INFO DPL-0020] Mirrored 321 instances
+[INFO DPL-0021] HPWL before           20222.4 u
+[INFO DPL-0022] HPWL after            19607.0 u
+[INFO DPL-0023] HPWL delta               -3.0 %
+Setting global connections for newly added cells…
+[INFO] Setting global connections...
+[INFO ODB-0403] 0 connections made, 0 conflicts skipped.
+Updating metrics…
+Cell type report:                       Count       Area
+  Fill cell                                78     292.78
+  Tap cell                                225     281.52
+  Buffer                                    7      35.03
+  Timing Repair Buffer                     82     736.96
+  Inverter                                 26      97.59
+  Sequential cell                         202    5307.59
+  Multi-Input combinational cell          593    5615.39
+  Total                                  1213   12366.86
+Writing OpenROAD database to '/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/runs/wokwi/34-openroad-detailedplacement/tt_um_hust_apb_uart.odb'…
+Writing netlist to '/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/runs/wokwi/34-openroad-detailedplacement/tt_um_hust_apb_uart.nl.v'…
+Writing powered netlist to '/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/runs/wokwi/34-openroad-detailedplacement/tt_um_hust_apb_uart.pnl.v'…
+Writing layout to '/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/runs/wokwi/34-openroad-detailedplacement/tt_um_hust_apb_uart.def'…
+Writing timing constraints to '/home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/runs/wokwi/34-openroad-detailedplacement/tt_um_hust_apb_uart.sdc'…

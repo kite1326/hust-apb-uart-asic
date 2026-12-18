@@ -1,0 +1,104 @@
+# Local FPGA / Quartus databases
+/db/
+/incremental_db/
+/build/quartus/
+
+# Old, duplicated GDS run
+/G7 Result/GDS_logs/
+
+# Temporary files from the official GDS #3 flow
+/G7 Result/GDS_3/runs/wokwi/tmp/
+
+# Downloaded PDK and EDA tool distributions
+/build/sta/pdk/
+/build/sta/pdk_download/
+/build/sta/tools/
+/build/sim/gls-core/pdk/
+
+# Questa compiled work libraries
+/build/**/work/
+/build/**/work_*/
+/sim/**/work/
+
+# Simulator wave databases
+*.wlf
+*.fst
+*.vpd
+
+# Machine-specific generated files
+/modelsim.ini
+/apb_uart.qws
+
+# Python and editor caches
+__pycache__/
+*.pyc
+.vscode/
+.idea/
+
+# OpenROAD generated databases
+*.odb
+
+# G8 core PnR: exclude intermediate stages
+/build/sim/gls-core/runs/core/[0-9][0-9]-*/
+/build/sim/gls-core/runs/core_min0/[0-9][0-9]-*/
+
+# Preserve post-CTS timing repair logs
+!/build/sim/gls-core/runs/core/37-openroad-resizertimingpostcts/
+!/build/sim/gls-core/runs/core_min0/37-openroad-resizertimingpostcts/
+
+# Preserve post-route STA reports
+!/build/sim/gls-core/runs/core/55-openroad-stapostpnr/
+!/build/sim/gls-core/runs/core_min0/55-openroad-stapostpnr/
+
+# G8 temporary flow files
+/build/sim/gls-core/runs/core/tmp/
+/build/sim/gls-core/runs/core_min0/tmp/
+
+# Restricted laboratory hidden tests
+/sim/public-tests/hidden-enc/
+/sim/public-tests/files_hidden.f
+/sim/public-tests/suites/hidden.txt
+/sim/public-tests/tb/tests/h_lib.sv
+
+# Hidden-test results and debug artifacts
+/build/sim/public-tests/hidden/
+/build/sim/public-tests/debug-h4.28/
+/build/sim/wrapper/hidden/
+
+# Encrypted test packages
+*.svp
+
+# Local executable
+/main.exe
+
+# Laboratory-provided teaching materials
+/taiLieu/
+/build/sim/public-tests/
+/sim/public-tests/**
+
+# Keep student-authored tests
+!/sim/public-tests/tb/
+!/sim/public-tests/tb/tests/
+!/sim/public-tests/tb/tests/t_d*.sv
+
+# Keep student-authored test suite definition
+!/sim/public-tests/suites/
+!/sim/public-tests/suites/doi.txt
+
+# scripts/run_all.sh: thư mục tạm (thư viện Questa, netlist, EQY), UCDB từng test, kết quả test H (giới hạn quyền)
+/build/run_all/tmp/
+/build/run_all/g3/*/[PDH]*.ucdb
+/build/run_all/g3/hidden/
+/build/run_all/g3/stub_P1.1.log
+
+# fpga/de2_115: thư mục và file do Quartus/Questa sinh ra
+/fpga/de2_115/db/
+/fpga/de2_115/incremental_db/
+/fpga/de2_115/output_files/
+/fpga/de2_115/output_files.log
+/fpga/de2_115/sim_work/
+/fpga/de2_115/*.qws
+
+# Slide và báo cáo Word nộp riêng
+*.pptx
+*.docx

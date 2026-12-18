@@ -1,0 +1,379 @@
+Unannotated Specify Objects Report:
+===================================
+(UASP) = Unannotated specify path.
+(UATC) = Unannotated timing check.
+(IATE) = Incompletely annotated specify path transition edges.
+-------------------------------------------------------------
+/tb_tt_um_hust_apb_uart/dut/_1203_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1204_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1205_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1206_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1207_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1208_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1209_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1210_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1211_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1212_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1213_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1214_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1215_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1216_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1217_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1218_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1219_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1220_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1221_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1222_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1223_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1224_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1225_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1226_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1227_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1228_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1229_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1231_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1234_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1235_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1236_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1237_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1238_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1239_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1240_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1241_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1243_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1244_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1246_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1247_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1248_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1249_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1250_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1251_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1252_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1253_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1254_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1255_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1256_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1257_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1258_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1259_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1260_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1261_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1262_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1263_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1264_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1265_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1266_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1267_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1268_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1269_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1270_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1271_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1272_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1273_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1274_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1275_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1278_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1279_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1280_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1281_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1282_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1283_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1284_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1285_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1286_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1287_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1288_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1289_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1290_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1291_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1292_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1293_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1294_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1295_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1296_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1297_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1298_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1299_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1300_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1301_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1302_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1303_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1304_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1305_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1306_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1307_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1308_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1309_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1310_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1311_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1312_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1313_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1314_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1315_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1316_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1317_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1318_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1319_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1320_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1321_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1322_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1323_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1324_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1325_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1326_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1327_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1328_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1329_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1330_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1331_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1332_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1333_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1334_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1335_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1336_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1337_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1338_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1339_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1340_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1341_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1342_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1343_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1344_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1345_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1346_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1347_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1348_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1349_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1351_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1352_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1353_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1354_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1355_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1357_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1358_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1359_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1360_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1361_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1362_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1365_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1366_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1367_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1368_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1369_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1370_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1373_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1374_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1375_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1376_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1377_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1378_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1379_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1380_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1381_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1382_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1383_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1386_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1387_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1388_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1389_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1390_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1391_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1392_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1393_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1394_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1395_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1396_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1397_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1398_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1399_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1401_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1402_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1403_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_tt_um_hust_apb_uart/dut/_1404_: ( [sky130_fd_sc_hd__dfrtp_2(fast):D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47611)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+Found 186 instances with unannotated or incompletely annotated specify block objects.

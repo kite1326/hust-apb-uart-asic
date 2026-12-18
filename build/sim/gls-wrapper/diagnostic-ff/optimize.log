@@ -1,0 +1,520 @@
+Questa Altera Starter FPGA Edition-64 vopt 2025.2 Compiler 2025.05 May 31 2025
+Start time: 23:55:02 on Nov 30,2026
+vopt work.tb_tt_um_hust_apb_uart -o wrapper_ff_opt -work work -sdf -sdfmin "/tb_tt_um_hust_apb_uart/dut=D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/G7 Result/GDS_3/runs/wokwi/final/sdf/min_ff_n40C_1v95/tt_um_hust_apb_uart__min_ff_n40C_1v95.sdf" -msglimit none 
+** Note: (vopt-220) 'modelsim.ini' is used as the ini file.
+
+Top level modules:
+	tb_tt_um_hust_apb_uart
+
+Analyzing design...
+-- Loading module tb_tt_um_hust_apb_uart
+-- Loading module tt_um_hust_apb_uart
+-- Loading module sky130_fd_sc_hd__diode_2
+-- Loading module sky130_fd_sc_hd__decap_3
+-- Loading module sky130_fd_sc_hd__fill_1
+-- Loading module sky130_fd_sc_hd__fill_2
+-- Loading module sky130_fd_sc_hd__tapvpwrvgnd_1
+-- Loading module sky130_fd_sc_hd__inv_2
+-- Loading module sky130_fd_sc_hd__nand2b_2
+-- Loading module sky130_fd_sc_hd__and3b_2
+-- Loading module sky130_fd_sc_hd__and4bb_2
+-- Loading module sky130_fd_sc_hd__o21ai_2
+-- Loading module sky130_fd_sc_hd__mux2_1
+-- Loading UDP sky130_fd_sc_hd__udp_mux_2to1
+-- Loading module sky130_fd_sc_hd__or4_2
+-- Loading module sky130_fd_sc_hd__or3b_2
+-- Loading module sky130_fd_sc_hd__nor2_2
+-- Loading module sky130_fd_sc_hd__nor4_4
+-- Loading module sky130_fd_sc_hd__a31o_2
+-- Loading module sky130_fd_sc_hd__o22a_2
+-- Loading module sky130_fd_sc_hd__a211o_2
+-- Loading module sky130_fd_sc_hd__nor4b_4
+-- Loading module sky130_fd_sc_hd__a2111oi_2
+-- Loading module sky130_fd_sc_hd__o21a_2
+-- Loading module sky130_fd_sc_hd__and3_2
+-- Loading module sky130_fd_sc_hd__nand2_2
+-- Loading module sky130_fd_sc_hd__nand3_2
+-- Loading module sky130_fd_sc_hd__and2_2
+-- Loading module sky130_fd_sc_hd__xor2_2
+-- Loading module sky130_fd_sc_hd__a22o_2
+-- Loading module sky130_fd_sc_hd__a221o_2
+-- Loading module sky130_fd_sc_hd__o211a_2
+-- Loading module sky130_fd_sc_hd__or2_2
+-- Loading module sky130_fd_sc_hd__and4b_2
+-- Loading module sky130_fd_sc_hd__a32o_2
+-- Loading module sky130_fd_sc_hd__o221ai_2
+-- Loading module sky130_fd_sc_hd__and4_2
+-- Loading module sky130_fd_sc_hd__or3_2
+-- Loading module sky130_fd_sc_hd__a2bb2o_2
+-- Loading module sky130_fd_sc_hd__a21oi_2
+-- Loading module sky130_fd_sc_hd__nor3b_2
+-- Loading module sky130_fd_sc_hd__and2b_2
+-- Loading module sky130_fd_sc_hd__o31a_2
+-- Loading module sky130_fd_sc_hd__a21o_2
+-- Loading module sky130_fd_sc_hd__a31oi_2
+-- Loading module sky130_fd_sc_hd__a2111o_2
+-- Loading module sky130_fd_sc_hd__o32a_2
+-- Loading module sky130_fd_sc_hd__a21boi_2
+-- Loading module sky130_fd_sc_hd__a311o_2
+-- Loading module sky130_fd_sc_hd__xnor2_2
+-- Loading module sky130_fd_sc_hd__o311a_2
+-- Loading module sky130_fd_sc_hd__a21bo_2
+-- Loading module sky130_fd_sc_hd__nand3b_2
+-- Loading module sky130_fd_sc_hd__o21bai_2
+-- Loading module sky130_fd_sc_hd__o31ai_2
+-- Loading module sky130_fd_sc_hd__a311oi_2
+-- Loading module sky130_fd_sc_hd__or4b_2
+-- Loading module sky130_fd_sc_hd__nor3_2
+-- Loading module sky130_fd_sc_hd__a22oi_2
+-- Loading module sky130_fd_sc_hd__mux4_2
+-- Loading UDP sky130_fd_sc_hd__udp_mux_4to2
+-- Loading module sky130_fd_sc_hd__o2111a_2
+-- Loading module sky130_fd_sc_hd__a41o_2
+-- Loading module sky130_fd_sc_hd__dfrtp_2
+-- Loading UDP sky130_fd_sc_hd__udp_dff$PR_pp$PG$N
+-- Loading module sky130_fd_sc_hd__dfstp_2
+-- Loading UDP sky130_fd_sc_hd__udp_dff$PS_pp$PG$N
+-- Loading module sky130_fd_sc_hd__buf_2
+-- Loading module sky130_fd_sc_hd__clkbuf_16
+-- Loading module sky130_fd_sc_hd__clkbuf_8
+-- Loading module sky130_fd_sc_hd__clkbuf_4
+-- Loading module sky130_fd_sc_hd__bufinv_16
+-- Loading module sky130_fd_sc_hd__clkdlybuf4s25_1
+-- Loading module sky130_fd_sc_hd__dlygate4sd3_1
+-- Loading module sky130_fd_sc_hd__buf_4
+-- Loading module sky130_fd_sc_hd__clkbuf_2
+-- Loading module sky130_fd_sc_hd__buf_1
+-- Loading module sky130_fd_sc_hd__conb_1
+
+Waiting for 1 SDF compilation to complete...
+-- Compiling min SDF from D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/G7 Result/GDS_3/runs/wokwi/final/sdf/min_ff_n40C_1v95/tt_um_hust_apb_uart__min_ff_n40C_1v95.sdf
+Finished SDF compilation.
+
+Optimizing 79 design-units (inlining 0/2 module instances, 1018/2124 cell instances, 265/265 UDP instances):
+-- Inlining module sky130_fd_sc_hd__decap_3(fast)
+-- Inlining module sky130_fd_sc_hd__fill_1(fast)
+-- Inlining module sky130_fd_sc_hd__fill_2(fast)
+-- Inlining module sky130_fd_sc_hd__tapvpwrvgnd_1(fast)
+-- Optimizing module tt_um_hust_apb_uart(fast)
+** Warning: D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/G7 Result/GDS_3/runs/wokwi/final/nl/tt_um_hust_apb_uart.nl.v(5392): (vopt-2685) [TFMPC] - Too few port connections for 'clkload0'.  Expected 2, found 1.
+** Warning: D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/G7 Result/GDS_3/runs/wokwi/final/nl/tt_um_hust_apb_uart.nl.v(5392): (vopt-2718) [TFMPC] - Missing connection for port 'X'.
+** Warning: D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/G7 Result/GDS_3/runs/wokwi/final/nl/tt_um_hust_apb_uart.nl.v(5393): (vopt-2685) [TFMPC] - Too few port connections for 'clkload1'.  Expected 2, found 1.
+** Warning: D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/G7 Result/GDS_3/runs/wokwi/final/nl/tt_um_hust_apb_uart.nl.v(5393): (vopt-2718) [TFMPC] - Missing connection for port 'X'.
+** Warning: D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/G7 Result/GDS_3/runs/wokwi/final/nl/tt_um_hust_apb_uart.nl.v(5394): (vopt-2685) [TFMPC] - Too few port connections for 'clkload10'.  Expected 2, found 1.
+** Warning: D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/G7 Result/GDS_3/runs/wokwi/final/nl/tt_um_hust_apb_uart.nl.v(5394): (vopt-2718) [TFMPC] - Missing connection for port 'X'.
+** Warning: D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/G7 Result/GDS_3/runs/wokwi/final/nl/tt_um_hust_apb_uart.nl.v(5395): (vopt-2685) [TFMPC] - Too few port connections for 'clkload11'.  Expected 2, found 1.
+** Warning: D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/G7 Result/GDS_3/runs/wokwi/final/nl/tt_um_hust_apb_uart.nl.v(5395): (vopt-2718) [TFMPC] - Missing connection for port 'X'.
+** Warning: D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/G7 Result/GDS_3/runs/wokwi/final/nl/tt_um_hust_apb_uart.nl.v(5396): (vopt-2685) [TFMPC] - Too few port connections for 'clkload12'.  Expected 2, found 1.
+** Warning: D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/G7 Result/GDS_3/runs/wokwi/final/nl/tt_um_hust_apb_uart.nl.v(5396): (vopt-2718) [TFMPC] - Missing connection for port 'X'.
+** Warning: D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/G7 Result/GDS_3/runs/wokwi/final/nl/tt_um_hust_apb_uart.nl.v(5397): (vopt-2685) [TFMPC] - Too few port connections for 'clkload13'.  Expected 2, found 1.
+** Warning: D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/G7 Result/GDS_3/runs/wokwi/final/nl/tt_um_hust_apb_uart.nl.v(5397): (vopt-2718) [TFMPC] - Missing connection for port 'X'.
+** Warning: D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/G7 Result/GDS_3/runs/wokwi/final/nl/tt_um_hust_apb_uart.nl.v(5398): (vopt-2685) [TFMPC] - Too few port connections for 'clkload14'.  Expected 2, found 1.
+** Warning: D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/G7 Result/GDS_3/runs/wokwi/final/nl/tt_um_hust_apb_uart.nl.v(5398): (vopt-2718) [TFMPC] - Missing connection for port 'X'.
+** Warning: D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/G7 Result/GDS_3/runs/wokwi/final/nl/tt_um_hust_apb_uart.nl.v(5399): (vopt-2685) [TFMPC] - Too few port connections for 'clkload2'.  Expected 2, found 1.
+** Warning: D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/G7 Result/GDS_3/runs/wokwi/final/nl/tt_um_hust_apb_uart.nl.v(5399): (vopt-2718) [TFMPC] - Missing connection for port 'X'.
+** Warning: D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/G7 Result/GDS_3/runs/wokwi/final/nl/tt_um_hust_apb_uart.nl.v(5400): (vopt-2685) [TFMPC] - Too few port connections for 'clkload3'.  Expected 2, found 1.
+** Warning: D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/G7 Result/GDS_3/runs/wokwi/final/nl/tt_um_hust_apb_uart.nl.v(5400): (vopt-2718) [TFMPC] - Missing connection for port 'X'.
+** Warning: D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/G7 Result/GDS_3/runs/wokwi/final/nl/tt_um_hust_apb_uart.nl.v(5401): (vopt-2685) [TFMPC] - Too few port connections for 'clkload4'.  Expected 2, found 1.
+** Warning: D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/G7 Result/GDS_3/runs/wokwi/final/nl/tt_um_hust_apb_uart.nl.v(5401): (vopt-2718) [TFMPC] - Missing connection for port 'X'.
+** Warning: D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/G7 Result/GDS_3/runs/wokwi/final/nl/tt_um_hust_apb_uart.nl.v(5402): (vopt-2685) [TFMPC] - Too few port connections for 'clkload5'.  Expected 2, found 1.
+** Warning: D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/G7 Result/GDS_3/runs/wokwi/final/nl/tt_um_hust_apb_uart.nl.v(5402): (vopt-2718) [TFMPC] - Missing connection for port 'Y'.
+** Warning: D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/G7 Result/GDS_3/runs/wokwi/final/nl/tt_um_hust_apb_uart.nl.v(5403): (vopt-2685) [TFMPC] - Too few port connections for 'clkload6'.  Expected 2, found 1.
+** Warning: D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/G7 Result/GDS_3/runs/wokwi/final/nl/tt_um_hust_apb_uart.nl.v(5403): (vopt-2718) [TFMPC] - Missing connection for port 'X'.
+** Warning: D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/G7 Result/GDS_3/runs/wokwi/final/nl/tt_um_hust_apb_uart.nl.v(5404): (vopt-2685) [TFMPC] - Too few port connections for 'clkload7'.  Expected 2, found 1.
+** Warning: D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/G7 Result/GDS_3/runs/wokwi/final/nl/tt_um_hust_apb_uart.nl.v(5404): (vopt-2718) [TFMPC] - Missing connection for port 'X'.
+** Warning: D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/G7 Result/GDS_3/runs/wokwi/final/nl/tt_um_hust_apb_uart.nl.v(5405): (vopt-2685) [TFMPC] - Too few port connections for 'clkload8'.  Expected 2, found 1.
+** Warning: D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/G7 Result/GDS_3/runs/wokwi/final/nl/tt_um_hust_apb_uart.nl.v(5405): (vopt-2718) [TFMPC] - Missing connection for port 'X'.
+** Warning: D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/G7 Result/GDS_3/runs/wokwi/final/nl/tt_um_hust_apb_uart.nl.v(5406): (vopt-2685) [TFMPC] - Too few port connections for 'clkload9'.  Expected 2, found 1.
+** Warning: D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/G7 Result/GDS_3/runs/wokwi/final/nl/tt_um_hust_apb_uart.nl.v(5406): (vopt-2718) [TFMPC] - Missing connection for port 'X'.
+** Warning: D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/G7 Result/GDS_3/runs/wokwi/final/nl/tt_um_hust_apb_uart.nl.v(5879): (vopt-2685) [TFMPC] - Too few port connections for 'tt_um_hust_apb_uart'.  Expected 2, found 1.
+** Warning: D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/G7 Result/GDS_3/runs/wokwi/final/nl/tt_um_hust_apb_uart.nl.v(5879): (vopt-2718) [TFMPC] - Missing connection for port 'HI'.
+** Warning: D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/G7 Result/GDS_3/runs/wokwi/final/nl/tt_um_hust_apb_uart.nl.v(5880): (vopt-2685) [TFMPC] - Too few port connections for 'tt_um_hust_apb_uart_83'.  Expected 2, found 1.
+** Warning: D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/G7 Result/GDS_3/runs/wokwi/final/nl/tt_um_hust_apb_uart.nl.v(5880): (vopt-2718) [TFMPC] - Missing connection for port 'HI'.
+** Warning: D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/G7 Result/GDS_3/runs/wokwi/final/nl/tt_um_hust_apb_uart.nl.v(5881): (vopt-2685) [TFMPC] - Too few port connections for 'tt_um_hust_apb_uart_84'.  Expected 2, found 1.
+** Warning: D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/G7 Result/GDS_3/runs/wokwi/final/nl/tt_um_hust_apb_uart.nl.v(5881): (vopt-2718) [TFMPC] - Missing connection for port 'HI'.
+** Warning: D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/G7 Result/GDS_3/runs/wokwi/final/nl/tt_um_hust_apb_uart.nl.v(5882): (vopt-2685) [TFMPC] - Too few port connections for 'tt_um_hust_apb_uart_85'.  Expected 2, found 1.
+** Warning: D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/G7 Result/GDS_3/runs/wokwi/final/nl/tt_um_hust_apb_uart.nl.v(5882): (vopt-2718) [TFMPC] - Missing connection for port 'HI'.
+** Warning: D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/G7 Result/GDS_3/runs/wokwi/final/nl/tt_um_hust_apb_uart.nl.v(5883): (vopt-2685) [TFMPC] - Too few port connections for 'tt_um_hust_apb_uart_86'.  Expected 2, found 1.
+** Warning: D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/G7 Result/GDS_3/runs/wokwi/final/nl/tt_um_hust_apb_uart.nl.v(5883): (vopt-2718) [TFMPC] - Missing connection for port 'HI'.
+** Warning: D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/G7 Result/GDS_3/runs/wokwi/final/nl/tt_um_hust_apb_uart.nl.v(5884): (vopt-2685) [TFMPC] - Too few port connections for 'tt_um_hust_apb_uart_87'.  Expected 2, found 1.
+** Warning: D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/G7 Result/GDS_3/runs/wokwi/final/nl/tt_um_hust_apb_uart.nl.v(5884): (vopt-2718) [TFMPC] - Missing connection for port 'HI'.
+** Warning: D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/G7 Result/GDS_3/runs/wokwi/final/nl/tt_um_hust_apb_uart.nl.v(5885): (vopt-2685) [TFMPC] - Too few port connections for 'tt_um_hust_apb_uart_88'.  Expected 2, found 1.
+** Warning: D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/G7 Result/GDS_3/runs/wokwi/final/nl/tt_um_hust_apb_uart.nl.v(5885): (vopt-2718) [TFMPC] - Missing connection for port 'HI'.
+** Warning: D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/G7 Result/GDS_3/runs/wokwi/final/nl/tt_um_hust_apb_uart.nl.v(5886): (vopt-2685) [TFMPC] - Too few port connections for 'tt_um_hust_apb_uart_89'.  Expected 2, found 1.
+** Warning: D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/G7 Result/GDS_3/runs/wokwi/final/nl/tt_um_hust_apb_uart.nl.v(5886): (vopt-2718) [TFMPC] - Missing connection for port 'HI'.
+** Warning: D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/G7 Result/GDS_3/runs/wokwi/final/nl/tt_um_hust_apb_uart.nl.v(5887): (vopt-2685) [TFMPC] - Too few port connections for 'tt_um_hust_apb_uart_90'.  Expected 2, found 1.
+** Warning: D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/G7 Result/GDS_3/runs/wokwi/final/nl/tt_um_hust_apb_uart.nl.v(5887): (vopt-2718) [TFMPC] - Missing connection for port 'HI'.
+** Warning: D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/G7 Result/GDS_3/runs/wokwi/final/nl/tt_um_hust_apb_uart.nl.v(5888): (vopt-2685) [TFMPC] - Too few port connections for 'tt_um_hust_apb_uart_91'.  Expected 2, found 1.
+** Warning: D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/G7 Result/GDS_3/runs/wokwi/final/nl/tt_um_hust_apb_uart.nl.v(5888): (vopt-2718) [TFMPC] - Missing connection for port 'HI'.
+** Warning: D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/G7 Result/GDS_3/runs/wokwi/final/nl/tt_um_hust_apb_uart.nl.v(5889): (vopt-2685) [TFMPC] - Too few port connections for 'tt_um_hust_apb_uart_92'.  Expected 2, found 1.
+** Warning: D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/G7 Result/GDS_3/runs/wokwi/final/nl/tt_um_hust_apb_uart.nl.v(5889): (vopt-2718) [TFMPC] - Missing connection for port 'HI'.
+** Warning: D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/G7 Result/GDS_3/runs/wokwi/final/nl/tt_um_hust_apb_uart.nl.v(5890): (vopt-2685) [TFMPC] - Too few port connections for 'tt_um_hust_apb_uart_93'.  Expected 2, found 1.
+** Warning: D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/G7 Result/GDS_3/runs/wokwi/final/nl/tt_um_hust_apb_uart.nl.v(5890): (vopt-2718) [TFMPC] - Missing connection for port 'HI'.
+** Warning: D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/G7 Result/GDS_3/runs/wokwi/final/nl/tt_um_hust_apb_uart.nl.v(5891): (vopt-2685) [TFMPC] - Too few port connections for 'tt_um_hust_apb_uart_94'.  Expected 2, found 1.
+** Warning: D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/G7 Result/GDS_3/runs/wokwi/final/nl/tt_um_hust_apb_uart.nl.v(5891): (vopt-2718) [TFMPC] - Missing connection for port 'HI'.
+** Warning: D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/G7 Result/GDS_3/runs/wokwi/final/nl/tt_um_hust_apb_uart.nl.v(5892): (vopt-2685) [TFMPC] - Too few port connections for 'tt_um_hust_apb_uart_95'.  Expected 2, found 1.
+** Warning: D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/G7 Result/GDS_3/runs/wokwi/final/nl/tt_um_hust_apb_uart.nl.v(5892): (vopt-2718) [TFMPC] - Missing connection for port 'HI'.
+** Warning: D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/G7 Result/GDS_3/runs/wokwi/final/nl/tt_um_hust_apb_uart.nl.v(5893): (vopt-2685) [TFMPC] - Too few port connections for 'tt_um_hust_apb_uart_96'.  Expected 2, found 1.
+** Warning: D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/G7 Result/GDS_3/runs/wokwi/final/nl/tt_um_hust_apb_uart.nl.v(5893): (vopt-2718) [TFMPC] - Missing connection for port 'HI'.
+** Warning: D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/G7 Result/GDS_3/runs/wokwi/final/nl/tt_um_hust_apb_uart.nl.v(5894): (vopt-2685) [TFMPC] - Too few port connections for 'tt_um_hust_apb_uart_97'.  Expected 2, found 1.
+** Warning: D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/G7 Result/GDS_3/runs/wokwi/final/nl/tt_um_hust_apb_uart.nl.v(5894): (vopt-2718) [TFMPC] - Missing connection for port 'HI'.
+** Warning: D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/G7 Result/GDS_3/runs/wokwi/final/nl/tt_um_hust_apb_uart.nl.v(5895): (vopt-2685) [TFMPC] - Too few port connections for 'tt_um_hust_apb_uart_98'.  Expected 2, found 1.
+** Warning: D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/G7 Result/GDS_3/runs/wokwi/final/nl/tt_um_hust_apb_uart.nl.v(5895): (vopt-2718) [TFMPC] - Missing connection for port 'HI'.
+-- Inlining UDP sky130_fd_sc_hd__udp_mux_4to2
+-- Optimizing module sky130_fd_sc_hd__mux4_2(fast)
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(86668): (vopt-2892) Net type of 'X' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(86669): (vopt-2892) Net type of 'A0' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(86670): (vopt-2892) Net type of 'A1' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(86671): (vopt-2892) Net type of 'A2' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(86672): (vopt-2892) Net type of 'A3' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(86673): (vopt-2892) Net type of 'S0' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(86674): (vopt-2892) Net type of 'S1' was not explicitly declared.
+-- Optimizing module tb_tt_um_hust_apb_uart(fast)
+-- Optimizing module sky130_fd_sc_hd__o32a_2(fast)
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(113536): (vopt-2892) Net type of 'X' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(113537): (vopt-2892) Net type of 'A1' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(113538): (vopt-2892) Net type of 'A2' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(113539): (vopt-2892) Net type of 'A3' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(113540): (vopt-2892) Net type of 'B1' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(113541): (vopt-2892) Net type of 'B2' was not explicitly declared.
+-- Optimizing module sky130_fd_sc_hd__a32o_2(fast)
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(12728): (vopt-2892) Net type of 'X' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(12729): (vopt-2892) Net type of 'A1' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(12730): (vopt-2892) Net type of 'A2' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(12731): (vopt-2892) Net type of 'A3' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(12732): (vopt-2892) Net type of 'B1' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(12733): (vopt-2892) Net type of 'B2' was not explicitly declared.
+-- Optimizing module sky130_fd_sc_hd__a221o_2(fast)
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(19606): (vopt-2892) Net type of 'X' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(19607): (vopt-2892) Net type of 'A1' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(19608): (vopt-2892) Net type of 'A2' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(19609): (vopt-2892) Net type of 'B1' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(19610): (vopt-2892) Net type of 'B2' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(19611): (vopt-2892) Net type of 'C1' was not explicitly declared.
+-- Optimizing module sky130_fd_sc_hd__o221ai_2(fast)
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(121588): (vopt-2892) Net type of 'Y' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(121589): (vopt-2892) Net type of 'A1' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(121590): (vopt-2892) Net type of 'A2' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(121591): (vopt-2892) Net type of 'B1' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(121592): (vopt-2892) Net type of 'B2' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(121593): (vopt-2892) Net type of 'C1' was not explicitly declared.
+-- Optimizing module sky130_fd_sc_hd__a41o_2(fast)
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(15134): (vopt-2892) Net type of 'X' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(15135): (vopt-2892) Net type of 'A1' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(15136): (vopt-2892) Net type of 'A2' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(15137): (vopt-2892) Net type of 'A3' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(15138): (vopt-2892) Net type of 'A4' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(15139): (vopt-2892) Net type of 'B1' was not explicitly declared.
+-- Optimizing module sky130_fd_sc_hd__a311o_2(fast)
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(22448): (vopt-2892) Net type of 'X' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(22449): (vopt-2892) Net type of 'A1' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(22450): (vopt-2892) Net type of 'A2' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(22451): (vopt-2892) Net type of 'A3' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(22452): (vopt-2892) Net type of 'B1' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(22453): (vopt-2892) Net type of 'C1' was not explicitly declared.
+-- Optimizing module sky130_fd_sc_hd__a311oi_2(fast)
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(23594): (vopt-2892) Net type of 'Y' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(23595): (vopt-2892) Net type of 'A1' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(23596): (vopt-2892) Net type of 'A2' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(23597): (vopt-2892) Net type of 'A3' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(23598): (vopt-2892) Net type of 'B1' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(23599): (vopt-2892) Net type of 'C1' was not explicitly declared.
+-- Optimizing module sky130_fd_sc_hd__o311a_2(fast)
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(122756): (vopt-2892) Net type of 'X' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(122757): (vopt-2892) Net type of 'A1' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(122758): (vopt-2892) Net type of 'A2' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(122759): (vopt-2892) Net type of 'A3' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(122760): (vopt-2892) Net type of 'B1' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(122761): (vopt-2892) Net type of 'C1' was not explicitly declared.
+-- Optimizing module sky130_fd_sc_hd__a2111o_2(fast)
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(24722): (vopt-2892) Net type of 'X' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(24723): (vopt-2892) Net type of 'A1' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(24724): (vopt-2892) Net type of 'A2' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(24725): (vopt-2892) Net type of 'B1' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(24726): (vopt-2892) Net type of 'C1' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(24727): (vopt-2892) Net type of 'D1' was not explicitly declared.
+-- Optimizing module sky130_fd_sc_hd__a2111oi_2(fast)
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(26202): (vopt-2892) Net type of 'Y' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(26203): (vopt-2892) Net type of 'A1' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(26204): (vopt-2892) Net type of 'A2' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(26205): (vopt-2892) Net type of 'B1' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(26206): (vopt-2892) Net type of 'C1' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(26207): (vopt-2892) Net type of 'D1' was not explicitly declared.
+-- Optimizing module sky130_fd_sc_hd__o22a_2(fast)
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(109096): (vopt-2892) Net type of 'X' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(109097): (vopt-2892) Net type of 'A1' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(109098): (vopt-2892) Net type of 'A2' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(109099): (vopt-2892) Net type of 'B1' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(109100): (vopt-2892) Net type of 'B2' was not explicitly declared.
+-- Optimizing module sky130_fd_sc_hd__a2bb2o_2(fast)
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(1513): (vopt-2892) Net type of 'X' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(1514): (vopt-2892) Net type of 'A1_N' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(1515): (vopt-2892) Net type of 'A2_N' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(1516): (vopt-2892) Net type of 'B1' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(1517): (vopt-2892) Net type of 'B2' was not explicitly declared.
+-- Optimizing module sky130_fd_sc_hd__a22oi_2(fast)
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(9394): (vopt-2892) Net type of 'Y' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(9395): (vopt-2892) Net type of 'A1' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(9396): (vopt-2892) Net type of 'A2' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(9397): (vopt-2892) Net type of 'B1' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(9398): (vopt-2892) Net type of 'B2' was not explicitly declared.
+-- Optimizing module sky130_fd_sc_hd__a22o_2(fast)
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(8278): (vopt-2892) Net type of 'X' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(8279): (vopt-2892) Net type of 'A1' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(8280): (vopt-2892) Net type of 'A2' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(8281): (vopt-2892) Net type of 'B1' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(8282): (vopt-2892) Net type of 'B2' was not explicitly declared.
+-- Optimizing module sky130_fd_sc_hd__o2111a_2(fast)
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(125412): (vopt-2892) Net type of 'X' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(125413): (vopt-2892) Net type of 'A1' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(125414): (vopt-2892) Net type of 'A2' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(125415): (vopt-2892) Net type of 'B1' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(125416): (vopt-2892) Net type of 'C1' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(125417): (vopt-2892) Net type of 'D1' was not explicitly declared.
+-- Optimizing module sky130_fd_sc_hd__a31oi_2(fast)
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(11570): (vopt-2892) Net type of 'Y' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(11571): (vopt-2892) Net type of 'A1' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(11572): (vopt-2892) Net type of 'A2' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(11573): (vopt-2892) Net type of 'A3' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(11574): (vopt-2892) Net type of 'B1' was not explicitly declared.
+-- Optimizing module sky130_fd_sc_hd__a31o_2(fast)
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(10490): (vopt-2892) Net type of 'X' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(10491): (vopt-2892) Net type of 'A1' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(10492): (vopt-2892) Net type of 'A2' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(10493): (vopt-2892) Net type of 'A3' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(10494): (vopt-2892) Net type of 'B1' was not explicitly declared.
+-- Optimizing module sky130_fd_sc_hd__o31ai_2(fast)
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(112388): (vopt-2892) Net type of 'Y' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(112389): (vopt-2892) Net type of 'A1' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(112390): (vopt-2892) Net type of 'A2' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(112391): (vopt-2892) Net type of 'A3' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(112392): (vopt-2892) Net type of 'B1' was not explicitly declared.
+-- Optimizing module sky130_fd_sc_hd__o31a_2(fast)
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(111308): (vopt-2892) Net type of 'X' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(111309): (vopt-2892) Net type of 'A1' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(111310): (vopt-2892) Net type of 'A2' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(111311): (vopt-2892) Net type of 'A3' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(111312): (vopt-2892) Net type of 'B1' was not explicitly declared.
+-- Optimizing module sky130_fd_sc_hd__a211o_2(fast)
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(17402): (vopt-2892) Net type of 'X' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(17403): (vopt-2892) Net type of 'A1' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(17404): (vopt-2892) Net type of 'A2' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(17405): (vopt-2892) Net type of 'B1' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(17406): (vopt-2892) Net type of 'C1' was not explicitly declared.
+-- Optimizing module sky130_fd_sc_hd__o211a_2(fast)
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(118190): (vopt-2892) Net type of 'X' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(118191): (vopt-2892) Net type of 'A1' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(118192): (vopt-2892) Net type of 'A2' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(118193): (vopt-2892) Net type of 'B1' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(118194): (vopt-2892) Net type of 'C1' was not explicitly declared.
+-- Inlining UDP sky130_fd_sc_hd__udp_mux_2to1
+-- Optimizing module sky130_fd_sc_hd__mux2_1(fast)
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(83809): (vopt-2892) Net type of 'X' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(83810): (vopt-2892) Net type of 'A0' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(83811): (vopt-2892) Net type of 'A1' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(83812): (vopt-2892) Net type of 'S' was not explicitly declared.
+-- Inlining UDP sky130_fd_sc_hd__udp_dff$PR_pp$PG$N
+-- Optimizing module sky130_fd_sc_hd__dfrtp_2(fast)
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47619): (vopt-2892) Net type of 'Q' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47620): (vopt-2892) Net type of 'CLK' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47621): (vopt-2892) Net type of 'D' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(47622): (vopt-2892) Net type of 'RESET_B' was not explicitly declared.
+-- Inlining UDP sky130_fd_sc_hd__udp_dff$PS_pp$PG$N
+-- Optimizing module sky130_fd_sc_hd__dfstp_2(fast)
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(49441): (vopt-2892) Net type of 'Q' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(49442): (vopt-2892) Net type of 'CLK' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(49443): (vopt-2892) Net type of 'D' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(49444): (vopt-2892) Net type of 'SET_B' was not explicitly declared.
+-- Optimizing module sky130_fd_sc_hd__a21boi_2(fast)
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(5135): (vopt-2892) Net type of 'Y' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(5136): (vopt-2892) Net type of 'A1' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(5137): (vopt-2892) Net type of 'A2' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(5138): (vopt-2892) Net type of 'B1_N' was not explicitly declared.
+-- Optimizing module sky130_fd_sc_hd__a21o_2(fast)
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(6176): (vopt-2892) Net type of 'X' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(6177): (vopt-2892) Net type of 'A1' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(6178): (vopt-2892) Net type of 'A2' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(6179): (vopt-2892) Net type of 'B1' was not explicitly declared.
+-- Optimizing module sky130_fd_sc_hd__o21bai_2(fast)
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(108005): (vopt-2892) Net type of 'Y' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(108006): (vopt-2892) Net type of 'A1' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(108007): (vopt-2892) Net type of 'A2' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(108008): (vopt-2892) Net type of 'B1_N' was not explicitly declared.
+-- Optimizing module sky130_fd_sc_hd__a21bo_2(fast)
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(3725): (vopt-2892) Net type of 'X' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(3726): (vopt-2892) Net type of 'A1' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(3727): (vopt-2892) Net type of 'A2' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(3728): (vopt-2892) Net type of 'B1_N' was not explicitly declared.
+-- Optimizing module sky130_fd_sc_hd__a21oi_2(fast)
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(7202): (vopt-2892) Net type of 'Y' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(7203): (vopt-2892) Net type of 'A1' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(7204): (vopt-2892) Net type of 'A2' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(7205): (vopt-2892) Net type of 'B1' was not explicitly declared.
+-- Optimizing module sky130_fd_sc_hd__o21ai_2(fast)
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(105914): (vopt-2892) Net type of 'Y' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(105915): (vopt-2892) Net type of 'A1' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(105916): (vopt-2892) Net type of 'A2' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(105917): (vopt-2892) Net type of 'B1' was not explicitly declared.
+-- Optimizing module sky130_fd_sc_hd__o21a_2(fast)
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(104546): (vopt-2892) Net type of 'X' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(104547): (vopt-2892) Net type of 'A1' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(104548): (vopt-2892) Net type of 'A2' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(104549): (vopt-2892) Net type of 'B1' was not explicitly declared.
+-- Optimizing module sky130_fd_sc_hd__and4b_2(fast)
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(32384): (vopt-2892) Net type of 'X' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(32385): (vopt-2892) Net type of 'A_N' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(32386): (vopt-2892) Net type of 'B' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(32387): (vopt-2892) Net type of 'C' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(32388): (vopt-2892) Net type of 'D' was not explicitly declared.
+-- Optimizing module sky130_fd_sc_hd__or4b_2(fast)
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(132704): (vopt-2892) Net type of 'X' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(132705): (vopt-2892) Net type of 'A' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(132706): (vopt-2892) Net type of 'B' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(132707): (vopt-2892) Net type of 'C' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(132708): (vopt-2892) Net type of 'D_N' was not explicitly declared.
+-- Optimizing module sky130_fd_sc_hd__and4bb_2(fast)
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(33398): (vopt-2892) Net type of 'X' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(33399): (vopt-2892) Net type of 'A_N' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(33400): (vopt-2892) Net type of 'B_N' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(33401): (vopt-2892) Net type of 'C' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(33402): (vopt-2892) Net type of 'D' was not explicitly declared.
+-- Optimizing module sky130_fd_sc_hd__nor4b_4(fast)
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(100616): (vopt-2892) Net type of 'Y' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(100617): (vopt-2892) Net type of 'A' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(100618): (vopt-2892) Net type of 'B' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(100619): (vopt-2892) Net type of 'C' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(100620): (vopt-2892) Net type of 'D_N' was not explicitly declared.
+-- Optimizing module sky130_fd_sc_hd__nor4_4(fast)
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(99604): (vopt-2892) Net type of 'Y' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(99605): (vopt-2892) Net type of 'A' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(99606): (vopt-2892) Net type of 'B' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(99607): (vopt-2892) Net type of 'C' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(99608): (vopt-2892) Net type of 'D' was not explicitly declared.
+-- Optimizing module sky130_fd_sc_hd__and4_2(fast)
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(31380): (vopt-2892) Net type of 'X' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(31381): (vopt-2892) Net type of 'A' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(31382): (vopt-2892) Net type of 'B' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(31383): (vopt-2892) Net type of 'C' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(31384): (vopt-2892) Net type of 'D' was not explicitly declared.
+-- Optimizing module sky130_fd_sc_hd__or4_2(fast)
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(131700): (vopt-2892) Net type of 'X' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(131701): (vopt-2892) Net type of 'A' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(131702): (vopt-2892) Net type of 'B' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(131703): (vopt-2892) Net type of 'C' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(131704): (vopt-2892) Net type of 'D' was not explicitly declared.
+-- Optimizing module sky130_fd_sc_hd__and3b_2(fast)
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(30392): (vopt-2892) Net type of 'X' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(30393): (vopt-2892) Net type of 'A_N' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(30394): (vopt-2892) Net type of 'B' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(30395): (vopt-2892) Net type of 'C' was not explicitly declared.
+-- Optimizing module sky130_fd_sc_hd__xnor2_2(fast)
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(147531): (vopt-2892) Net type of 'Y' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(147532): (vopt-2892) Net type of 'A' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(147533): (vopt-2892) Net type of 'B' was not explicitly declared.
+-- Optimizing module sky130_fd_sc_hd__or3b_2(fast)
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(130712): (vopt-2892) Net type of 'X' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(130713): (vopt-2892) Net type of 'A' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(130714): (vopt-2892) Net type of 'B' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(130715): (vopt-2892) Net type of 'C_N' was not explicitly declared.
+-- Optimizing module sky130_fd_sc_hd__nor3b_2(fast)
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(98246): (vopt-2892) Net type of 'Y' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(98247): (vopt-2892) Net type of 'A' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(98248): (vopt-2892) Net type of 'B' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(98249): (vopt-2892) Net type of 'C_N' was not explicitly declared.
+-- Optimizing module sky130_fd_sc_hd__nand3b_2(fast)
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(91010): (vopt-2892) Net type of 'Y' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(91011): (vopt-2892) Net type of 'A_N' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(91012): (vopt-2892) Net type of 'B' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(91013): (vopt-2892) Net type of 'C' was not explicitly declared.
+-- Optimizing module sky130_fd_sc_hd__xor2_2(fast)
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(149517): (vopt-2892) Net type of 'X' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(149518): (vopt-2892) Net type of 'A' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(149519): (vopt-2892) Net type of 'B' was not explicitly declared.
+-- Optimizing module sky130_fd_sc_hd__or3_2(fast)
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(129738): (vopt-2892) Net type of 'X' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(129739): (vopt-2892) Net type of 'A' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(129740): (vopt-2892) Net type of 'B' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(129741): (vopt-2892) Net type of 'C' was not explicitly declared.
+-- Optimizing module sky130_fd_sc_hd__and3_2(fast)
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(29418): (vopt-2892) Net type of 'X' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(29419): (vopt-2892) Net type of 'A' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(29420): (vopt-2892) Net type of 'B' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(29421): (vopt-2892) Net type of 'C' was not explicitly declared.
+-- Optimizing module sky130_fd_sc_hd__nor3_2(fast)
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(97242): (vopt-2892) Net type of 'Y' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(97243): (vopt-2892) Net type of 'A' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(97244): (vopt-2892) Net type of 'B' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(97245): (vopt-2892) Net type of 'C' was not explicitly declared.
+-- Optimizing module sky130_fd_sc_hd__nand3_2(fast)
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(90036): (vopt-2892) Net type of 'Y' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(90037): (vopt-2892) Net type of 'A' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(90038): (vopt-2892) Net type of 'B' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(90039): (vopt-2892) Net type of 'C' was not explicitly declared.
+-- Optimizing module sky130_fd_sc_hd__and2b_2(fast)
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(28460): (vopt-2892) Net type of 'X' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(28461): (vopt-2892) Net type of 'A_N' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(28462): (vopt-2892) Net type of 'B' was not explicitly declared.
+-- Optimizing module sky130_fd_sc_hd__nand2b_2(fast)
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(89078): (vopt-2892) Net type of 'Y' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(89079): (vopt-2892) Net type of 'A_N' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(89080): (vopt-2892) Net type of 'B' was not explicitly declared.
+-- Optimizing module sky130_fd_sc_hd__nand2_2(fast)
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(87824): (vopt-2892) Net type of 'Y' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(87825): (vopt-2892) Net type of 'A' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(87826): (vopt-2892) Net type of 'B' was not explicitly declared.
+-- Optimizing module sky130_fd_sc_hd__nor2_2(fast)
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(94980): (vopt-2892) Net type of 'Y' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(94981): (vopt-2892) Net type of 'A' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(94982): (vopt-2892) Net type of 'B' was not explicitly declared.
+-- Optimizing module sky130_fd_sc_hd__or2_2(fast)
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(127836): (vopt-2892) Net type of 'X' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(127837): (vopt-2892) Net type of 'A' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(127838): (vopt-2892) Net type of 'B' was not explicitly declared.
+-- Optimizing module sky130_fd_sc_hd__and2_2(fast)
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(27516): (vopt-2892) Net type of 'X' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(27517): (vopt-2892) Net type of 'A' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(27518): (vopt-2892) Net type of 'B' was not explicitly declared.
+-- Optimizing module sky130_fd_sc_hd__buf_2(fast)
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(34344): (vopt-2892) Net type of 'X' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(34345): (vopt-2892) Net type of 'A' was not explicitly declared.
+-- Optimizing module sky130_fd_sc_hd__clkbuf_16(fast)
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(38544): (vopt-2892) Net type of 'X' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(38545): (vopt-2892) Net type of 'A' was not explicitly declared.
+-- Optimizing module sky130_fd_sc_hd__clkbuf_8(fast)
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(38244): (vopt-2892) Net type of 'X' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(38245): (vopt-2892) Net type of 'A' was not explicitly declared.
+-- Optimizing module sky130_fd_sc_hd__clkbuf_4(fast)
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(37944): (vopt-2892) Net type of 'X' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(37945): (vopt-2892) Net type of 'A' was not explicitly declared.
+-- Optimizing module sky130_fd_sc_hd__bufinv_16(fast)
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(37044): (vopt-2892) Net type of 'Y' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(37045): (vopt-2892) Net type of 'A' was not explicitly declared.
+-- Optimizing module sky130_fd_sc_hd__clkdlybuf4s25_1(fast)
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(40069): (vopt-2892) Net type of 'X' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(40070): (vopt-2892) Net type of 'A' was not explicitly declared.
+-- Optimizing module sky130_fd_sc_hd__dlygate4sd3_1(fast)
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(59761): (vopt-2892) Net type of 'X' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(59762): (vopt-2892) Net type of 'A' was not explicitly declared.
+-- Optimizing module sky130_fd_sc_hd__clkbuf_4(fast__1)
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(37944): (vopt-2892) Net type of 'X' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(37945): (vopt-2892) Net type of 'A' was not explicitly declared.
+-- Optimizing module sky130_fd_sc_hd__buf_4(fast)
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(34644): (vopt-2892) Net type of 'X' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(34645): (vopt-2892) Net type of 'A' was not explicitly declared.
+-- Optimizing module sky130_fd_sc_hd__clkbuf_2(fast)
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(37644): (vopt-2892) Net type of 'X' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(37645): (vopt-2892) Net type of 'A' was not explicitly declared.
+-- Optimizing module sky130_fd_sc_hd__buf_1(fast)
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(34044): (vopt-2892) Net type of 'X' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(34045): (vopt-2892) Net type of 'A' was not explicitly declared.
+-- Optimizing module sky130_fd_sc_hd__inv_2(fast)
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(70392): (vopt-2892) Net type of 'Y' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(70393): (vopt-2892) Net type of 'A' was not explicitly declared.
+-- Optimizing module sky130_fd_sc_hd__conb_1(fast)
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(43380): (vopt-2892) Net type of 'HI' was not explicitly declared.
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(43381): (vopt-2892) Net type of 'LO' was not explicitly declared.
+-- Optimizing module sky130_fd_sc_hd__diode_2(fast)
+** Warning (downgraded): D:/HUST/EDABK/BaiTapTKS/Cuoi_ki_TKS/build/sta/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v(51739): (vopt-2892) Net type of 'DIODE' was not explicitly declared.
+Optimized design name is wrapper_ff_opt
+End time: 23:55:04 on Nov 30,2026, Elapsed time: 0:00:02
+Errors: 0, Warnings: 345

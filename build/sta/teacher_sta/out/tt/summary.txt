@@ -1,0 +1,1 @@
+CORNER=tt setup_ws=23.2461 setup_tns=0.0000 hold_ws=0.0958 hold_tns=0.0000 max_slew=204 max_cap=1 max_fanout=17

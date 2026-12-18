@@ -1,0 +1,7 @@
+<testsuites name="results">
+  <testsuite name="all" package="all">
+    <property name="random_seed" value="1797438938" />
+    <testcase name="reset_idle" classname="test" file="/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/cocotb_gl/test.py" lineno="7" time="0.01775074005126953" sim_time_ns="761.0" ratio_time="42871.45199591683" />
+    <testcase name="spi_apb_uart_flow" classname="test" file="/home/tuan-kiet/Downloads/tks_final/build/run_all/tmp/cocotb_gl/test.py" lineno="157" time="2.031064987182617" sim_time_ns="993347.0" ratio_time="489076.91593754315" />
+  </testsuite>
+</testsuites>

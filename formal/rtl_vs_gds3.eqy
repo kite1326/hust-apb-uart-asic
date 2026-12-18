@@ -1,0 +1,12 @@
+# rtl_vs_gds3.eqy - phần [script], [strategy] để chứng minh rtl/ hiện tại ≡ RTL đã dùng ra GDS #3 (G7).
+# scripts/run_all.sh (bước g7) tự thêm [gold] = "G7 Result/GDS_3/src/*.v" và [gate] = rtl/*.v.
+# Mục đích: mọi chỉnh sửa RTL sau GDS #3 (comment, lint) không đổi chức năng, nên kết quả G7–G9 của GDS #3 vẫn đúng
+# cho RTL hiện tại. Hai bên có cùng cây module nên eqy tự ghép tên, không cần [match].
+
+[script]
+prep -top tt_um_hust_apb_uart
+
+[strategy sby]
+use sby
+depth 5
+engine smtbmc bitwuzla

@@ -1,0 +1,17 @@
+%Warning-UNUSEDSIGNAL: /home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/tt_um_hust_apb_uart.v:2:23: Bits of signal are not used: 'ui_in'[7:5]
+                                                                                                         : ... note: In instance 'tt_um_hust_apb_uart'
+    2 |     input  wire [7:0] ui_in,
+      |                       ^~~~~
+                       ... For warning description see https://verilator.org/warn/UNUSEDSIGNAL?v=5.044
+                       ... Use "/* verilator lint_off UNUSEDSIGNAL */" and lint_on around source to disable this message.
+%Warning-UNUSEDSIGNAL: /home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/tt_um_hust_apb_uart.v:4:23: Signal is not used: 'uio_in'
+                                                                                                         : ... note: In instance 'tt_um_hust_apb_uart'
+    4 |     input  wire [7:0] uio_in,
+      |                       ^~~~~~
+%Warning-UNUSEDSIGNAL: /home/runner/work/hust-apb-uart-g7/hust-apb-uart-g7/src/tt_um_hust_apb_uart.v:7:23: Signal is not used: 'ena'
+                                                                                                         : ... note: In instance 'tt_um_hust_apb_uart'
+    7 |     input  wire       ena,
+      |                       ^~~
+- V e r i l a t i o n   R e p o r t: Verilator 5.044 2026-01-01 rev v5.040
+- Verilator: Built from 2.770 MB sources in 459 modules, into 0.131 MB in 3 C++ files needing 0.000 MB
+- Verilator: Walltime 0.055 s (elab=0.013, cvt=0.017, bld=0.000); cpu 0.055 s on 1 threads; alloced 29.539 MB

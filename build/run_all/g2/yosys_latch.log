@@ -1,0 +1,490 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.71+50 (git sha1 583f380c6, Release, Clang /usr/bin/clang++ 21.1.8)
+
+-- Running command `read_verilog /home/tuan-kiet/Downloads/tks_final/rtl/apb_uart.v /home/tuan-kiet/Downloads/tks_final/rtl/apb_slave.v /home/tuan-kiet/Downloads/tks_final/rtl/apb_regs.v /home/tuan-kiet/Downloads/tks_final/rtl/baud_gen.v /home/tuan-kiet/Downloads/tks_final/rtl/uart_tx.v /home/tuan-kiet/Downloads/tks_final/rtl/tx_controller.v /home/tuan-kiet/Downloads/tks_final/rtl/tx_datapath.v /home/tuan-kiet/Downloads/tks_final/rtl/uart_rx.v /home/tuan-kiet/Downloads/tks_final/rtl/rx_controller.v /home/tuan-kiet/Downloads/tks_final/rtl/rx_datapath.v /home/tuan-kiet/Downloads/tks_final/rtl/spi2apb.v /home/tuan-kiet/Downloads/tks_final/rtl/tt_um_hust_apb_uart.v; hierarchy -check -top tt_um_hust_apb_uart; proc; flatten; opt_clean;       select -assert-none t:$dlatch t:$adlatch t:$dlatchsr t:$sr; stat' --
+
+1. Executing Verilog-2005 frontend: /home/tuan-kiet/Downloads/tks_final/rtl/apb_uart.v
+Parsing Verilog input from `/home/tuan-kiet/Downloads/tks_final/rtl/apb_uart.v' to AST representation.
+Generating RTLIL representation for module `\apb_uart'.
+Successfully finished Verilog frontend.
+
+2. Executing Verilog-2005 frontend: /home/tuan-kiet/Downloads/tks_final/rtl/apb_slave.v
+Parsing Verilog input from `/home/tuan-kiet/Downloads/tks_final/rtl/apb_slave.v' to AST representation.
+Generating RTLIL representation for module `\apb_slave'.
+Successfully finished Verilog frontend.
+
+3. Executing Verilog-2005 frontend: /home/tuan-kiet/Downloads/tks_final/rtl/apb_regs.v
+Parsing Verilog input from `/home/tuan-kiet/Downloads/tks_final/rtl/apb_regs.v' to AST representation.
+Generating RTLIL representation for module `\apb_regs'.
+Successfully finished Verilog frontend.
+
+4. Executing Verilog-2005 frontend: /home/tuan-kiet/Downloads/tks_final/rtl/baud_gen.v
+Parsing Verilog input from `/home/tuan-kiet/Downloads/tks_final/rtl/baud_gen.v' to AST representation.
+Generating RTLIL representation for module `\baud_gen'.
+Successfully finished Verilog frontend.
+
+5. Executing Verilog-2005 frontend: /home/tuan-kiet/Downloads/tks_final/rtl/uart_tx.v
+Parsing Verilog input from `/home/tuan-kiet/Downloads/tks_final/rtl/uart_tx.v' to AST representation.
+Generating RTLIL representation for module `\uart_tx'.
+Successfully finished Verilog frontend.
+
+6. Executing Verilog-2005 frontend: /home/tuan-kiet/Downloads/tks_final/rtl/tx_controller.v
+Parsing Verilog input from `/home/tuan-kiet/Downloads/tks_final/rtl/tx_controller.v' to AST representation.
+Generating RTLIL representation for module `\tx_controller'.
+Successfully finished Verilog frontend.
+
+7. Executing Verilog-2005 frontend: /home/tuan-kiet/Downloads/tks_final/rtl/tx_datapath.v
+Parsing Verilog input from `/home/tuan-kiet/Downloads/tks_final/rtl/tx_datapath.v' to AST representation.
+Generating RTLIL representation for module `\tx_datapath'.
+Successfully finished Verilog frontend.
+
+8. Executing Verilog-2005 frontend: /home/tuan-kiet/Downloads/tks_final/rtl/uart_rx.v
+Parsing Verilog input from `/home/tuan-kiet/Downloads/tks_final/rtl/uart_rx.v' to AST representation.
+Generating RTLIL representation for module `\uart_rx'.
+Successfully finished Verilog frontend.
+
+9. Executing Verilog-2005 frontend: /home/tuan-kiet/Downloads/tks_final/rtl/rx_controller.v
+Parsing Verilog input from `/home/tuan-kiet/Downloads/tks_final/rtl/rx_controller.v' to AST representation.
+Generating RTLIL representation for module `\rx_controller'.
+Successfully finished Verilog frontend.
+
+10. Executing Verilog-2005 frontend: /home/tuan-kiet/Downloads/tks_final/rtl/rx_datapath.v
+Parsing Verilog input from `/home/tuan-kiet/Downloads/tks_final/rtl/rx_datapath.v' to AST representation.
+Generating RTLIL representation for module `\rx_datapath'.
+Successfully finished Verilog frontend.
+
+11. Executing Verilog-2005 frontend: /home/tuan-kiet/Downloads/tks_final/rtl/spi2apb.v
+Parsing Verilog input from `/home/tuan-kiet/Downloads/tks_final/rtl/spi2apb.v' to AST representation.
+Generating RTLIL representation for module `\spi2apb'.
+Successfully finished Verilog frontend.
+
+12. Executing Verilog-2005 frontend: /home/tuan-kiet/Downloads/tks_final/rtl/tt_um_hust_apb_uart.v
+Parsing Verilog input from `/home/tuan-kiet/Downloads/tks_final/rtl/tt_um_hust_apb_uart.v' to AST representation.
+Generating RTLIL representation for module `\tt_um_hust_apb_uart'.
+Successfully finished Verilog frontend.
+
+13. Executing HIERARCHY pass (managing design hierarchy).
+
+13.1. Analyzing design hierarchy..
+Top module:  \tt_um_hust_apb_uart
+Used module:     \apb_uart
+Used module:         \uart_rx
+Used module:             \rx_datapath
+Used module:             \rx_controller
+Used module:         \uart_tx
+Used module:             \tx_datapath
+Used module:             \tx_controller
+Used module:         \baud_gen
+Used module:         \apb_regs
+Used module:         \apb_slave
+Used module:     \spi2apb
+
+13.2. Analyzing design hierarchy..
+Top module:  \tt_um_hust_apb_uart
+Used module:     \apb_uart
+Used module:         \uart_rx
+Used module:             \rx_datapath
+Used module:             \rx_controller
+Used module:         \uart_tx
+Used module:             \tx_datapath
+Used module:             \tx_controller
+Used module:         \baud_gen
+Used module:         \apb_regs
+Used module:         \apb_slave
+Used module:     \spi2apb
+Removed 0 unused modules.
+
+14. Executing PROC pass (convert processes to netlists).
+
+14.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+14.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 5 switch rules as full_case in process $/home/tuan-kiet/Downloads/tks_final/rtl/spi2apb.v:144$proc$246 in module spi2apb.
+Marked 2 switch rules as full_case in process $/home/tuan-kiet/Downloads/tks_final/rtl/spi2apb.v:109$proc$240 in module spi2apb.
+Marked 2 switch rules as full_case in process $/home/tuan-kiet/Downloads/tks_final/rtl/spi2apb.v:79$proc$228 in module spi2apb.
+Marked 1 switch rules as full_case in process $/home/tuan-kiet/Downloads/tks_final/rtl/spi2apb.v:47$proc$199 in module spi2apb.
+Marked 6 switch rules as full_case in process $/home/tuan-kiet/Downloads/tks_final/rtl/rx_datapath.v:57$proc$175 in module rx_datapath.
+Marked 1 switch rules as full_case in process $/home/tuan-kiet/Downloads/tks_final/rtl/rx_datapath.v:49$proc$172 in module rx_datapath.
+Marked 7 switch rules as full_case in process $/home/tuan-kiet/Downloads/tks_final/rtl/rx_controller.v:45$proc$136 in module rx_controller.
+Marked 2 switch rules as full_case in process $/home/tuan-kiet/Downloads/tks_final/rtl/rx_controller.v:35$proc$134 in module rx_controller.
+Marked 4 switch rules as full_case in process $/home/tuan-kiet/Downloads/tks_final/rtl/tx_datapath.v:44$proc$125 in module tx_datapath.
+Marked 7 switch rules as full_case in process $/home/tuan-kiet/Downloads/tks_final/rtl/tx_controller.v:101$proc$112 in module tx_controller.
+Marked 9 switch rules as full_case in process $/home/tuan-kiet/Downloads/tks_final/rtl/tx_controller.v:55$proc$95 in module tx_controller.
+Marked 2 switch rules as full_case in process $/home/tuan-kiet/Downloads/tks_final/rtl/tx_controller.v:40$proc$93 in module tx_controller.
+Marked 3 switch rules as full_case in process $/home/tuan-kiet/Downloads/tks_final/rtl/baud_gen.v:21$proc$87 in module baud_gen.
+Marked 2 switch rules as full_case in process $/home/tuan-kiet/Downloads/tks_final/rtl/apb_regs.v:142$proc$76 in module apb_regs.
+Marked 3 switch rules as full_case in process $/home/tuan-kiet/Downloads/tks_final/rtl/apb_regs.v:107$proc$72 in module apb_regs.
+Marked 2 switch rules as full_case in process $/home/tuan-kiet/Downloads/tks_final/rtl/apb_regs.v:76$proc$70 in module apb_regs.
+Marked 1 switch rules as full_case in process $/home/tuan-kiet/Downloads/tks_final/rtl/apb_regs.v:62$proc$69 in module apb_regs.
+Marked 1 switch rules as full_case in process $/home/tuan-kiet/Downloads/tks_final/rtl/apb_slave.v:39$proc$1 in module apb_slave.
+Removed a total of 0 dead cases.
+
+14.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 14 redundant assignments.
+Promoted 8 assignments to connections.
+
+14.4. Executing PROC_INIT pass (extract init attributes).
+
+14.5. Executing PROC_ARST pass (detect async resets in processes).
+Found async reset \presetn in `\spi2apb.$/home/tuan-kiet/Downloads/tks_final/rtl/spi2apb.v:144$proc$246'.
+Found async reset \presetn in `\spi2apb.$/home/tuan-kiet/Downloads/tks_final/rtl/spi2apb.v:109$proc$240'.
+Found async reset \presetn in `\spi2apb.$/home/tuan-kiet/Downloads/tks_final/rtl/spi2apb.v:79$proc$228'.
+Found async reset \presetn in `\spi2apb.$/home/tuan-kiet/Downloads/tks_final/rtl/spi2apb.v:47$proc$199'.
+Found async reset \presetn in `\rx_datapath.$/home/tuan-kiet/Downloads/tks_final/rtl/rx_datapath.v:57$proc$175'.
+Found async reset \presetn in `\rx_datapath.$/home/tuan-kiet/Downloads/tks_final/rtl/rx_datapath.v:49$proc$172'.
+Found async reset \presetn in `\rx_controller.$/home/tuan-kiet/Downloads/tks_final/rtl/rx_controller.v:35$proc$134'.
+Found async reset \presetn in `\tx_datapath.$/home/tuan-kiet/Downloads/tks_final/rtl/tx_datapath.v:44$proc$125'.
+Found async reset \presetn in `\tx_controller.$/home/tuan-kiet/Downloads/tks_final/rtl/tx_controller.v:40$proc$93'.
+Found async reset \presetn in `\baud_gen.$/home/tuan-kiet/Downloads/tks_final/rtl/baud_gen.v:21$proc$87'.
+Found async reset \presetn in `\apb_regs.$/home/tuan-kiet/Downloads/tks_final/rtl/apb_regs.v:142$proc$76'.
+Found async reset \presetn in `\apb_regs.$/home/tuan-kiet/Downloads/tks_final/rtl/apb_regs.v:107$proc$72'.
+Found async reset \presetn in `\apb_regs.$/home/tuan-kiet/Downloads/tks_final/rtl/apb_regs.v:76$proc$70'.
+
+14.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~70 debug messages>
+
+14.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\spi2apb.$/home/tuan-kiet/Downloads/tks_final/rtl/spi2apb.v:144$proc$246'.
+     1/1: $0\miso_bit[0:0]
+Creating decoders for process `\spi2apb.$/home/tuan-kiet/Downloads/tks_final/rtl/spi2apb.v:109$proc$240'.
+     1/6: $0\apb_error[0:0]
+     2/6: $0\read_data[31:0]
+     3/6: $0\apb_state[1:0]
+     4/6: $0\pwdata[31:0]
+     5/6: $0\paddr[11:0]
+     6/6: $0\pwrite[0:0]
+Creating decoders for process `\spi2apb.$/home/tuan-kiet/Downloads/tks_final/rtl/spi2apb.v:79$proc$228'.
+     1/6: $0\frame_addr[3:0]
+     2/6: $0\cmd_err[0:0]
+     3/6: $0\frame_write[0:0]
+     4/6: $0\write_prefix[30:0]
+     5/6: $0\cmd_prefix[6:0]
+     6/6: $0\bit_count[5:0]
+Creating decoders for process `\spi2apb.$/home/tuan-kiet/Downloads/tks_final/rtl/spi2apb.v:47$proc$199'.
+     1/4: $0\sclk_prev[0:0]
+     2/4: $0\mosi_sync[1:0]
+     3/4: $0\sclk_sync[1:0]
+     4/4: $0\cs_n_sync[1:0]
+Creating decoders for process `\rx_datapath.$/home/tuan-kiet/Downloads/tks_final/rtl/rx_datapath.v:57$proc$175'.
+     1/14: $4$lookahead\rx_data$174[7:0]$186
+     2/14: $3$bitselwrite$pos$/home/tuan-kiet/Downloads/tks_final/rtl/rx_datapath.v:97$161[2:0]$185
+     3/14: $3$lookahead\rx_data$174[7:0]$184
+     4/14: $0\rx_valid[0:0]
+     5/14: $2$lookahead\rx_data$174[7:0]$182
+     6/14: $2$bitselwrite$pos$/home/tuan-kiet/Downloads/tks_final/rtl/rx_datapath.v:97$161[2:0]$181
+     7/14: $1$lookahead\rx_data$174[7:0]$180
+     8/14: $1$bitselwrite$pos$/home/tuan-kiet/Downloads/tks_final/rtl/rx_datapath.v:97$161[2:0]$179
+     9/14: $0\rx_previous_tick[0:0]
+    10/14: $0\first_stop_done[0:0]
+    11/14: $0\bit_idx[2:0]
+    12/14: $0\tick_cnt[3:0]
+    13/14: $0\rx_frame_err[0:0]
+    14/14: $0\rx_parity_err[0:0]
+Creating decoders for process `\rx_datapath.$/home/tuan-kiet/Downloads/tks_final/rtl/rx_datapath.v:49$proc$172'.
+     1/1: $0\rx_sync[1:0]
+Creating decoders for process `\rx_controller.$/home/tuan-kiet/Downloads/tks_final/rtl/rx_controller.v:45$proc$136'.
+     1/7: $7\next_state[2:0]
+     2/7: $6\next_state[2:0]
+     3/7: $5\next_state[2:0]
+     4/7: $4\next_state[2:0]
+     5/7: $3\next_state[2:0]
+     6/7: $2\next_state[2:0]
+     7/7: $1\next_state[2:0]
+Creating decoders for process `\rx_controller.$/home/tuan-kiet/Downloads/tks_final/rtl/rx_controller.v:35$proc$134'.
+     1/1: $0\state[2:0]
+Creating decoders for process `\tx_datapath.$/home/tuan-kiet/Downloads/tks_final/rtl/tx_datapath.v:44$proc$125'.
+     1/6: $0\tx[0:0]
+     2/6: $0\first_stop_done[0:0]
+     3/6: $0\data_latched[7:0]
+     4/6: $0\bit_idx[2:0]
+     5/6: $0\tick_cnt[3:0]
+     6/6: $0\parity_bit[0:0]
+Creating decoders for process `\tx_controller.$/home/tuan-kiet/Downloads/tks_final/rtl/tx_controller.v:101$proc$112'.
+     1/7: $7\next_tx[0:0]
+     2/7: $6\next_tx[0:0]
+     3/7: $5\next_tx[0:0]
+     4/7: $4\next_tx[0:0]
+     5/7: $3\next_tx[0:0]
+     6/7: $2\next_tx[0:0]
+     7/7: $1\next_tx[0:0]
+Creating decoders for process `\tx_controller.$/home/tuan-kiet/Downloads/tks_final/rtl/tx_controller.v:55$proc$95'.
+     1/9: $9\next_state[2:0]
+     2/9: $8\next_state[2:0]
+     3/9: $7\next_state[2:0]
+     4/9: $6\next_state[2:0]
+     5/9: $5\next_state[2:0]
+     6/9: $4\next_state[2:0]
+     7/9: $3\next_state[2:0]
+     8/9: $2\next_state[2:0]
+     9/9: $1\next_state[2:0]
+Creating decoders for process `\tx_controller.$/home/tuan-kiet/Downloads/tks_final/rtl/tx_controller.v:40$proc$93'.
+     1/2: $0\state[2:0]
+     2/2: $0\cts_sync[1:0]
+Creating decoders for process `\baud_gen.$/home/tuan-kiet/Downloads/tks_final/rtl/baud_gen.v:21$proc$87'.
+     1/3: $0\tick[0:0]
+     2/3: $0\cnt[11:0]
+     3/3: $0\acc[3:0]
+Creating decoders for process `\apb_regs.$/home/tuan-kiet/Downloads/tks_final/rtl/apb_regs.v:142$proc$76'.
+     1/2: $0\irq[0:0]
+     2/2: $0\rts_reset_hold[0:0]
+Creating decoders for process `\apb_regs.$/home/tuan-kiet/Downloads/tks_final/rtl/apb_regs.v:107$proc$72'.
+     1/5: $0\overrun[0:0]
+     2/5: $0\frame_err[0:0]
+     3/5: $0\rxdata_reg[7:0]
+     4/5: $0\parity_err[0:0]
+     5/5: $0\rx_done[0:0]
+Creating decoders for process `\apb_regs.$/home/tuan-kiet/Downloads/tks_final/rtl/apb_regs.v:76$proc$70'.
+     1/6: $0\div_int[11:0] [11:8]
+     2/6: $0\div_int[11:0] [7:0]
+     3/6: $0\div_frac[3:0]
+     4/6: $0\ier[2:0]
+     5/6: $0\cfg[6:0]
+     6/6: $0\tx_data[7:0]
+Creating decoders for process `\apb_regs.$/home/tuan-kiet/Downloads/tks_final/rtl/apb_regs.v:62$proc$69'.
+     1/1: $1\reg_rdata[31:0]
+Creating decoders for process `\apb_slave.$/home/tuan-kiet/Downloads/tks_final/rtl/apb_slave.v:39$proc$1'.
+     1/1: $1\reg_sel[2:0]
+
+14.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `\rx_controller.\next_state' from process `\rx_controller.$/home/tuan-kiet/Downloads/tks_final/rtl/rx_controller.v:45$proc$136'.
+No latch inferred for signal `\tx_controller.\next_tx' from process `\tx_controller.$/home/tuan-kiet/Downloads/tks_final/rtl/tx_controller.v:101$proc$112'.
+No latch inferred for signal `\tx_controller.\next_state' from process `\tx_controller.$/home/tuan-kiet/Downloads/tks_final/rtl/tx_controller.v:55$proc$95'.
+No latch inferred for signal `\apb_regs.\reg_rdata' from process `\apb_regs.$/home/tuan-kiet/Downloads/tks_final/rtl/apb_regs.v:62$proc$69'.
+No latch inferred for signal `\apb_slave.\reg_sel' from process `\apb_slave.$/home/tuan-kiet/Downloads/tks_final/rtl/apb_slave.v:39$proc$1'.
+
+14.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\spi2apb.\miso_bit' using process `\spi2apb.$/home/tuan-kiet/Downloads/tks_final/rtl/spi2apb.v:144$proc$246'.
+  created $adff cell `$procdff$867' with positive edge clock and positive level reset.
+Creating register for signal `\spi2apb.\pwrite' using process `\spi2apb.$/home/tuan-kiet/Downloads/tks_final/rtl/spi2apb.v:109$proc$240'.
+  created $adff cell `$procdff$872' with positive edge clock and positive level reset.
+Creating register for signal `\spi2apb.\paddr' using process `\spi2apb.$/home/tuan-kiet/Downloads/tks_final/rtl/spi2apb.v:109$proc$240'.
+  created $adff cell `$procdff$877' with positive edge clock and positive level reset.
+Creating register for signal `\spi2apb.\pwdata' using process `\spi2apb.$/home/tuan-kiet/Downloads/tks_final/rtl/spi2apb.v:109$proc$240'.
+  created $adff cell `$procdff$882' with positive edge clock and positive level reset.
+Creating register for signal `\spi2apb.\apb_state' using process `\spi2apb.$/home/tuan-kiet/Downloads/tks_final/rtl/spi2apb.v:109$proc$240'.
+  created $adff cell `$procdff$887' with positive edge clock and positive level reset.
+Creating register for signal `\spi2apb.\read_data' using process `\spi2apb.$/home/tuan-kiet/Downloads/tks_final/rtl/spi2apb.v:109$proc$240'.
+  created $adff cell `$procdff$892' with positive edge clock and positive level reset.
+Creating register for signal `\spi2apb.\apb_error' using process `\spi2apb.$/home/tuan-kiet/Downloads/tks_final/rtl/spi2apb.v:109$proc$240'.
+  created $adff cell `$procdff$897' with positive edge clock and positive level reset.
+Creating register for signal `\spi2apb.\bit_count' using process `\spi2apb.$/home/tuan-kiet/Downloads/tks_final/rtl/spi2apb.v:79$proc$228'.
+  created $adff cell `$procdff$902' with positive edge clock and positive level reset.
+Creating register for signal `\spi2apb.\cmd_prefix' using process `\spi2apb.$/home/tuan-kiet/Downloads/tks_final/rtl/spi2apb.v:79$proc$228'.
+  created $adff cell `$procdff$907' with positive edge clock and positive level reset.
+Creating register for signal `\spi2apb.\write_prefix' using process `\spi2apb.$/home/tuan-kiet/Downloads/tks_final/rtl/spi2apb.v:79$proc$228'.
+  created $adff cell `$procdff$912' with positive edge clock and positive level reset.
+Creating register for signal `\spi2apb.\frame_write' using process `\spi2apb.$/home/tuan-kiet/Downloads/tks_final/rtl/spi2apb.v:79$proc$228'.
+  created $adff cell `$procdff$917' with positive edge clock and positive level reset.
+Creating register for signal `\spi2apb.\cmd_err' using process `\spi2apb.$/home/tuan-kiet/Downloads/tks_final/rtl/spi2apb.v:79$proc$228'.
+  created $adff cell `$procdff$922' with positive edge clock and positive level reset.
+Creating register for signal `\spi2apb.\frame_addr' using process `\spi2apb.$/home/tuan-kiet/Downloads/tks_final/rtl/spi2apb.v:79$proc$228'.
+  created $adff cell `$procdff$927' with positive edge clock and positive level reset.
+Creating register for signal `\spi2apb.\cs_n_sync' using process `\spi2apb.$/home/tuan-kiet/Downloads/tks_final/rtl/spi2apb.v:47$proc$199'.
+  created $adff cell `$procdff$932' with positive edge clock and positive level reset.
+Creating register for signal `\spi2apb.\sclk_sync' using process `\spi2apb.$/home/tuan-kiet/Downloads/tks_final/rtl/spi2apb.v:47$proc$199'.
+  created $adff cell `$procdff$937' with positive edge clock and positive level reset.
+Creating register for signal `\spi2apb.\mosi_sync' using process `\spi2apb.$/home/tuan-kiet/Downloads/tks_final/rtl/spi2apb.v:47$proc$199'.
+  created $adff cell `$procdff$942' with positive edge clock and positive level reset.
+Creating register for signal `\spi2apb.\sclk_prev' using process `\spi2apb.$/home/tuan-kiet/Downloads/tks_final/rtl/spi2apb.v:47$proc$199'.
+  created $adff cell `$procdff$947' with positive edge clock and positive level reset.
+Creating register for signal `\rx_datapath.\rx_data' using process `\rx_datapath.$/home/tuan-kiet/Downloads/tks_final/rtl/rx_datapath.v:57$proc$175'.
+  created $adff cell `$procdff$952' with positive edge clock and positive level reset.
+Creating register for signal `\rx_datapath.\rx_valid' using process `\rx_datapath.$/home/tuan-kiet/Downloads/tks_final/rtl/rx_datapath.v:57$proc$175'.
+  created $adff cell `$procdff$957' with positive edge clock and positive level reset.
+Creating register for signal `\rx_datapath.\rx_parity_err' using process `\rx_datapath.$/home/tuan-kiet/Downloads/tks_final/rtl/rx_datapath.v:57$proc$175'.
+  created $adff cell `$procdff$962' with positive edge clock and positive level reset.
+Creating register for signal `\rx_datapath.\rx_frame_err' using process `\rx_datapath.$/home/tuan-kiet/Downloads/tks_final/rtl/rx_datapath.v:57$proc$175'.
+  created $adff cell `$procdff$967' with positive edge clock and positive level reset.
+Creating register for signal `\rx_datapath.\tick_cnt' using process `\rx_datapath.$/home/tuan-kiet/Downloads/tks_final/rtl/rx_datapath.v:57$proc$175'.
+  created $adff cell `$procdff$972' with positive edge clock and positive level reset.
+Creating register for signal `\rx_datapath.\bit_idx' using process `\rx_datapath.$/home/tuan-kiet/Downloads/tks_final/rtl/rx_datapath.v:57$proc$175'.
+  created $adff cell `$procdff$977' with positive edge clock and positive level reset.
+Creating register for signal `\rx_datapath.\first_stop_done' using process `\rx_datapath.$/home/tuan-kiet/Downloads/tks_final/rtl/rx_datapath.v:57$proc$175'.
+  created $adff cell `$procdff$982' with positive edge clock and positive level reset.
+Creating register for signal `\rx_datapath.\rx_previous_tick' using process `\rx_datapath.$/home/tuan-kiet/Downloads/tks_final/rtl/rx_datapath.v:57$proc$175'.
+  created $adff cell `$procdff$987' with positive edge clock and positive level reset.
+Creating register for signal `\rx_datapath.$bitselwrite$pos$/home/tuan-kiet/Downloads/tks_final/rtl/rx_datapath.v:97$161' using process `\rx_datapath.$/home/tuan-kiet/Downloads/tks_final/rtl/rx_datapath.v:57$proc$175'.
+  created $adff cell `$procdff$992' with positive edge clock and positive level reset.
+Creating register for signal `\rx_datapath.$lookahead\rx_data$174' using process `\rx_datapath.$/home/tuan-kiet/Downloads/tks_final/rtl/rx_datapath.v:57$proc$175'.
+  created $adff cell `$procdff$997' with positive edge clock and positive level reset.
+Creating register for signal `\rx_datapath.\rx_sync' using process `\rx_datapath.$/home/tuan-kiet/Downloads/tks_final/rtl/rx_datapath.v:49$proc$172'.
+  created $adff cell `$procdff$1002' with positive edge clock and positive level reset.
+Creating register for signal `\rx_controller.\state' using process `\rx_controller.$/home/tuan-kiet/Downloads/tks_final/rtl/rx_controller.v:35$proc$134'.
+  created $adff cell `$procdff$1007' with positive edge clock and positive level reset.
+Creating register for signal `\tx_datapath.\tx' using process `\tx_datapath.$/home/tuan-kiet/Downloads/tks_final/rtl/tx_datapath.v:44$proc$125'.
+  created $adff cell `$procdff$1012' with positive edge clock and positive level reset.
+Creating register for signal `\tx_datapath.\parity_bit' using process `\tx_datapath.$/home/tuan-kiet/Downloads/tks_final/rtl/tx_datapath.v:44$proc$125'.
+  created $adff cell `$procdff$1017' with positive edge clock and positive level reset.
+Creating register for signal `\tx_datapath.\tick_cnt' using process `\tx_datapath.$/home/tuan-kiet/Downloads/tks_final/rtl/tx_datapath.v:44$proc$125'.
+  created $adff cell `$procdff$1022' with positive edge clock and positive level reset.
+Creating register for signal `\tx_datapath.\bit_idx' using process `\tx_datapath.$/home/tuan-kiet/Downloads/tks_final/rtl/tx_datapath.v:44$proc$125'.
+  created $adff cell `$procdff$1027' with positive edge clock and positive level reset.
+Creating register for signal `\tx_datapath.\data_latched' using process `\tx_datapath.$/home/tuan-kiet/Downloads/tks_final/rtl/tx_datapath.v:44$proc$125'.
+  created $adff cell `$procdff$1032' with positive edge clock and positive level reset.
+Creating register for signal `\tx_datapath.\first_stop_done' using process `\tx_datapath.$/home/tuan-kiet/Downloads/tks_final/rtl/tx_datapath.v:44$proc$125'.
+  created $adff cell `$procdff$1037' with positive edge clock and positive level reset.
+Creating register for signal `\tx_controller.\state' using process `\tx_controller.$/home/tuan-kiet/Downloads/tks_final/rtl/tx_controller.v:40$proc$93'.
+  created $adff cell `$procdff$1042' with positive edge clock and positive level reset.
+Creating register for signal `\tx_controller.\cts_sync' using process `\tx_controller.$/home/tuan-kiet/Downloads/tks_final/rtl/tx_controller.v:40$proc$93'.
+  created $adff cell `$procdff$1047' with positive edge clock and positive level reset.
+Creating register for signal `\baud_gen.\tick' using process `\baud_gen.$/home/tuan-kiet/Downloads/tks_final/rtl/baud_gen.v:21$proc$87'.
+  created $adff cell `$procdff$1052' with positive edge clock and positive level reset.
+Creating register for signal `\baud_gen.\cnt' using process `\baud_gen.$/home/tuan-kiet/Downloads/tks_final/rtl/baud_gen.v:21$proc$87'.
+  created $adff cell `$procdff$1057' with positive edge clock and positive level reset.
+Creating register for signal `\baud_gen.\acc' using process `\baud_gen.$/home/tuan-kiet/Downloads/tks_final/rtl/baud_gen.v:21$proc$87'.
+  created $adff cell `$procdff$1062' with positive edge clock and positive level reset.
+Creating register for signal `\apb_regs.\irq' using process `\apb_regs.$/home/tuan-kiet/Downloads/tks_final/rtl/apb_regs.v:142$proc$76'.
+  created $adff cell `$procdff$1067' with positive edge clock and positive level reset.
+Creating register for signal `\apb_regs.\rts_reset_hold' using process `\apb_regs.$/home/tuan-kiet/Downloads/tks_final/rtl/apb_regs.v:142$proc$76'.
+  created $adff cell `$procdff$1072' with positive edge clock and positive level reset.
+Creating register for signal `\apb_regs.\rx_done' using process `\apb_regs.$/home/tuan-kiet/Downloads/tks_final/rtl/apb_regs.v:107$proc$72'.
+  created $adff cell `$procdff$1077' with positive edge clock and positive level reset.
+Creating register for signal `\apb_regs.\parity_err' using process `\apb_regs.$/home/tuan-kiet/Downloads/tks_final/rtl/apb_regs.v:107$proc$72'.
+  created $adff cell `$procdff$1082' with positive edge clock and positive level reset.
+Creating register for signal `\apb_regs.\rxdata_reg' using process `\apb_regs.$/home/tuan-kiet/Downloads/tks_final/rtl/apb_regs.v:107$proc$72'.
+  created $adff cell `$procdff$1087' with positive edge clock and positive level reset.
+Creating register for signal `\apb_regs.\frame_err' using process `\apb_regs.$/home/tuan-kiet/Downloads/tks_final/rtl/apb_regs.v:107$proc$72'.
+  created $adff cell `$procdff$1092' with positive edge clock and positive level reset.
+Creating register for signal `\apb_regs.\overrun' using process `\apb_regs.$/home/tuan-kiet/Downloads/tks_final/rtl/apb_regs.v:107$proc$72'.
+  created $adff cell `$procdff$1097' with positive edge clock and positive level reset.
+Creating register for signal `\apb_regs.\tx_data' using process `\apb_regs.$/home/tuan-kiet/Downloads/tks_final/rtl/apb_regs.v:76$proc$70'.
+  created $adff cell `$procdff$1102' with positive edge clock and positive level reset.
+Creating register for signal `\apb_regs.\cfg' using process `\apb_regs.$/home/tuan-kiet/Downloads/tks_final/rtl/apb_regs.v:76$proc$70'.
+  created $adff cell `$procdff$1107' with positive edge clock and positive level reset.
+Creating register for signal `\apb_regs.\div_int' using process `\apb_regs.$/home/tuan-kiet/Downloads/tks_final/rtl/apb_regs.v:76$proc$70'.
+  created $adff cell `$procdff$1112' with positive edge clock and positive level reset.
+Creating register for signal `\apb_regs.\div_frac' using process `\apb_regs.$/home/tuan-kiet/Downloads/tks_final/rtl/apb_regs.v:76$proc$70'.
+  created $adff cell `$procdff$1117' with positive edge clock and positive level reset.
+Creating register for signal `\apb_regs.\ier' using process `\apb_regs.$/home/tuan-kiet/Downloads/tks_final/rtl/apb_regs.v:76$proc$70'.
+  created $adff cell `$procdff$1122' with positive edge clock and positive level reset.
+
+14.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+14.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 5 empty switches in `\spi2apb.$/home/tuan-kiet/Downloads/tks_final/rtl/spi2apb.v:144$proc$246'.
+Removing empty process `spi2apb.$/home/tuan-kiet/Downloads/tks_final/rtl/spi2apb.v:144$proc$246'.
+Found and cleaned up 4 empty switches in `\spi2apb.$/home/tuan-kiet/Downloads/tks_final/rtl/spi2apb.v:109$proc$240'.
+Removing empty process `spi2apb.$/home/tuan-kiet/Downloads/tks_final/rtl/spi2apb.v:109$proc$240'.
+Found and cleaned up 5 empty switches in `\spi2apb.$/home/tuan-kiet/Downloads/tks_final/rtl/spi2apb.v:79$proc$228'.
+Removing empty process `spi2apb.$/home/tuan-kiet/Downloads/tks_final/rtl/spi2apb.v:79$proc$228'.
+Removing empty process `spi2apb.$/home/tuan-kiet/Downloads/tks_final/rtl/spi2apb.v:47$proc$199'.
+Found and cleaned up 8 empty switches in `\rx_datapath.$/home/tuan-kiet/Downloads/tks_final/rtl/rx_datapath.v:57$proc$175'.
+Removing empty process `rx_datapath.$/home/tuan-kiet/Downloads/tks_final/rtl/rx_datapath.v:57$proc$175'.
+Removing empty process `rx_datapath.$/home/tuan-kiet/Downloads/tks_final/rtl/rx_datapath.v:49$proc$172'.
+Found and cleaned up 7 empty switches in `\rx_controller.$/home/tuan-kiet/Downloads/tks_final/rtl/rx_controller.v:45$proc$136'.
+Removing empty process `rx_controller.$/home/tuan-kiet/Downloads/tks_final/rtl/rx_controller.v:45$proc$136'.
+Found and cleaned up 1 empty switch in `\rx_controller.$/home/tuan-kiet/Downloads/tks_final/rtl/rx_controller.v:35$proc$134'.
+Removing empty process `rx_controller.$/home/tuan-kiet/Downloads/tks_final/rtl/rx_controller.v:35$proc$134'.
+Found and cleaned up 6 empty switches in `\tx_datapath.$/home/tuan-kiet/Downloads/tks_final/rtl/tx_datapath.v:44$proc$125'.
+Removing empty process `tx_datapath.$/home/tuan-kiet/Downloads/tks_final/rtl/tx_datapath.v:44$proc$125'.
+Found and cleaned up 7 empty switches in `\tx_controller.$/home/tuan-kiet/Downloads/tks_final/rtl/tx_controller.v:101$proc$112'.
+Removing empty process `tx_controller.$/home/tuan-kiet/Downloads/tks_final/rtl/tx_controller.v:101$proc$112'.
+Found and cleaned up 9 empty switches in `\tx_controller.$/home/tuan-kiet/Downloads/tks_final/rtl/tx_controller.v:55$proc$95'.
+Removing empty process `tx_controller.$/home/tuan-kiet/Downloads/tks_final/rtl/tx_controller.v:55$proc$95'.
+Found and cleaned up 1 empty switch in `\tx_controller.$/home/tuan-kiet/Downloads/tks_final/rtl/tx_controller.v:40$proc$93'.
+Removing empty process `tx_controller.$/home/tuan-kiet/Downloads/tks_final/rtl/tx_controller.v:40$proc$93'.
+Found and cleaned up 2 empty switches in `\baud_gen.$/home/tuan-kiet/Downloads/tks_final/rtl/baud_gen.v:21$proc$87'.
+Removing empty process `baud_gen.$/home/tuan-kiet/Downloads/tks_final/rtl/baud_gen.v:21$proc$87'.
+Found and cleaned up 1 empty switch in `\apb_regs.$/home/tuan-kiet/Downloads/tks_final/rtl/apb_regs.v:142$proc$76'.
+Removing empty process `apb_regs.$/home/tuan-kiet/Downloads/tks_final/rtl/apb_regs.v:142$proc$76'.
+Found and cleaned up 4 empty switches in `\apb_regs.$/home/tuan-kiet/Downloads/tks_final/rtl/apb_regs.v:107$proc$72'.
+Removing empty process `apb_regs.$/home/tuan-kiet/Downloads/tks_final/rtl/apb_regs.v:107$proc$72'.
+Found and cleaned up 8 empty switches in `\apb_regs.$/home/tuan-kiet/Downloads/tks_final/rtl/apb_regs.v:76$proc$70'.
+Removing empty process `apb_regs.$/home/tuan-kiet/Downloads/tks_final/rtl/apb_regs.v:76$proc$70'.
+Found and cleaned up 1 empty switch in `\apb_regs.$/home/tuan-kiet/Downloads/tks_final/rtl/apb_regs.v:62$proc$69'.
+Removing empty process `apb_regs.$/home/tuan-kiet/Downloads/tks_final/rtl/apb_regs.v:62$proc$69'.
+Found and cleaned up 1 empty switch in `\apb_slave.$/home/tuan-kiet/Downloads/tks_final/rtl/apb_slave.v:39$proc$1'.
+Removing empty process `apb_slave.$/home/tuan-kiet/Downloads/tks_final/rtl/apb_slave.v:39$proc$1'.
+Cleaned up 70 empty switches.
+
+14.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module tt_um_hust_apb_uart.
+<suppressed ~1 debug messages>
+Optimizing module spi2apb.
+<suppressed ~44 debug messages>
+Optimizing module rx_datapath.
+<suppressed ~22 debug messages>
+Optimizing module rx_controller.
+<suppressed ~5 debug messages>
+Optimizing module uart_rx.
+Optimizing module tx_datapath.
+<suppressed ~12 debug messages>
+Optimizing module tx_controller.
+<suppressed ~11 debug messages>
+Optimizing module uart_tx.
+Optimizing module baud_gen.
+<suppressed ~6 debug messages>
+Optimizing module apb_regs.
+<suppressed ~26 debug messages>
+Optimizing module apb_slave.
+<suppressed ~4 debug messages>
+Optimizing module apb_uart.
+
+15. Executing FLATTEN pass (flatten design).
+Deleting now unused module spi2apb.
+Deleting now unused module rx_datapath.
+Deleting now unused module rx_controller.
+Deleting now unused module uart_rx.
+Deleting now unused module tx_datapath.
+Deleting now unused module tx_controller.
+Deleting now unused module uart_tx.
+Deleting now unused module baud_gen.
+Deleting now unused module apb_regs.
+Deleting now unused module apb_slave.
+Deleting now unused module apb_uart.
+<suppressed ~11 debug messages>
+
+16. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \tt_um_hust_apb_uart..
+Removed 74 unused cells and 431 unused wires.
+<suppressed ~76 debug messages>
+
+17. Printing statistics.
+
+=== tt_um_hust_apb_uart ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      711 wires
+     2365 wire bits
+      306 public wires
+     1155 public wire bits
+        8 ports
+       43 port bits
+      526 cells
+        9   $add
+       50   $adff
+        2   $and
+       87   $eq
+        2   $ge
+        1   $le
+       73   $logic_and
+       47   $logic_not
+       25   $logic_or
+        3   $lt
+      187   $mux
+        1   $ne
+        2   $neg
+        1   $not
+        1   $or
+        8   $pmux
+        2   $reduce_bool
+        3   $reduce_or
+        2   $reduce_xor
+       11   $scopeinfo
+        2   $shift
+        2   $shiftx
+        1   $shr
+        3   $sub
+        1   $xor
+
+End of script. Logfile hash: 9000475e5f, time: 0.03s, user: 0.03s, system: 0.01s, MEM: 23.12 MB peak
+Yosys 0.71+50 (git sha1 583f380c6, Release, Clang /usr/bin/clang++ 21.1.8)
+Time spent: 51% 13x read_verilog (0 sec), 13% 1x flatten (0 sec), ...
